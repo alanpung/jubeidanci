@@ -12,6 +12,15 @@ Pre-built courses at CEFR levels A1, A2, B1, B2, C1, C2:
 - Chinese → English translation with accepted variants and SRS word tagging
 - Progressive difficulty and thematic units (work, travel, academic, etc.)
 
+### Grammar Courses
+
+Structured grammar lessons organized by CEFR levels A1, A2, B1, B2, C1, C2:
+
+- Comprehensive grammar rules with examples
+- Interactive exercises for grammar practice
+- Integration with SRS system for grammar word reinforcement
+- Progressive difficulty and thematic units (present tense, past tense, conditional, etc.)
+
 ### Spaced Repetition (SRS)
 
 - SRS cards progress from New (N)→ Learning (L)→ Mastered (M).
@@ -28,6 +37,19 @@ Pre-built courses at CEFR levels A1, A2, B1, B2, C1, C2:
 - Word order
 - Listening (TTS)
 - Speaking (STT)
+
+## How to Push Changes to GitHub
+
+To push your changes to GitHub, run these commands in your terminal:
+
+```bash
+cd "D:/AI Tools/jubeidanci"
+
+git add -A
+git status        # Should show all modified files
+git commit -m "Update README with grammar course information"
+git push origin main
+```
 
 ## License
 
