@@ -65,6 +65,13 @@ export function FeedbackViewer({ initialMessages }: FeedbackViewerProps) {
     }
   };
 
+  const shortenMessage = (message: string, maxLength: number = 200) => {
+    if (message.length <= maxLength) {
+      return message;
+    }
+    return message.substring(0, maxLength - 3) + "...";
+  };
+
   return (
     <div className="space-y-6">
       {/* Search and stats header */}
@@ -182,7 +189,16 @@ export function FeedbackViewer({ initialMessages }: FeedbackViewerProps) {
 
               {/* Message Content */}
               <div className="text-lingo-text text-sm whitespace-pre-wrap leading-relaxed font-normal bg-lingo-bg/50 p-4 rounded-xl border border-lingo-border/40">
-                {msg.message}
+                {shortenMessage(msg.message) !== msg.message ? (
+                  <div className="relative group">
+                    {shortenMessage(msg.message)}
+                    <div className="absolute bottom-full left-0 mb-2 px-3 py-2 bg-gray-900 text-white text-xs rounded-lg opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none w-80 z-10 break-words">
+                      {msg.message}
+                    </div>
+                  </div>
+                ) : (
+                  msg.message
+                )}
               </div>
             </div>
           ))}
