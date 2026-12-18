@@ -1,5 +1,5 @@
 ---
-unitTitle: "Unit 2: 中英翻译"
+unitTitle: "Unit 2: Social Theory, Justice & Mind"
 description: "Unit 2 — C2 Translation Practice"
 icon: "📕"
 color: "#F59E0B"
