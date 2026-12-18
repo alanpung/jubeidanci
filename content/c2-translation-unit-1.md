@@ -1,5 +1,5 @@
 ---
-unitTitle: "Unit 1: 中英翻译"
+unitTitle: "Unit 1: Metaphysics, Epistemology & Ideology"
 description: "Unit 1 — C2 Translation Practice"
 icon: "📕"
 color: "#F59E0B"
