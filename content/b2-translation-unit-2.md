@@ -11,1101 +11,551 @@ questionType: "translation"
 ---
 
 ---
-lessonTitle: "Lesson 1: Cognitive Science & the Brain"
-description: "Exploring neuroscience, memory and intelligence"
-icon: "🧬"
-color: "#1A237E"
----
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "神经可塑性使大脑能够在受损后进行自我重组和修复。"
-answer: "Neuroplasticity allows the brain to reorganise and repair itself after damage."
-srsWords: "neuroplasticity" "brain" "reorganise" "repair" "damage"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "工作记忆的容量限制对人类的认知处理能力有深刻影响。"
-answer: "The capacity limitations of working memory have a profound impact on human cognitive processing ability."
-srsWords: "capacity" "limitation" "working" "memory" "profound" "cognitive" "process"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "意识的本质至今仍是神经科学和哲学领域最深刻的未解之谜。"
-answer: "The nature of consciousness remains one of the most profound unsolved mysteries in neuroscience and philosophy."
-srsWords: "nature" "consciousness" "remains" "profound" "unsolved" "mystery" "neuroscience" "philosophy"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "长期压力会导致海马体萎缩，进而损害记忆功能。"
-answer: "Chronic stress can cause the hippocampus to shrink, which in turn impairs memory function."
-srsWords: "chronic" "stress" "hippocampus" "shrink" "impair" "memory" "function"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "这项研究挑战了智力完全由遗传因素决定的传统观点。"
-answer: "This study challenges the traditional view that intelligence is entirely determined by genetic factors."
-srsWords: "challenge" "traditional" "view" "intelligence" "entirely" "determined" "genetic" "factor"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "情绪与认知之间的相互作用比以往认为的更加复杂。"
-answer: "The interaction between emotion and cognition is more complex than previously thought."
-srsWords: "interaction" "emotion" "cognition" "complex" "previously"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "多巴胺系统在奖励机制和成瘾行为中扮演着核心角色。"
-answer: "The dopamine system plays a central role in reward mechanisms and addictive behaviour."
-srsWords: "dopamine" "system" "central" "role" "reward" "mechanism" "addictive" "behaviour"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "双语者在某些认知任务上表现出比单语者更强的执行控制能力。"
-answer: "Bilinguals demonstrate stronger executive control abilities than monolinguals in certain cognitive tasks."
-srsWords: "bilingual" "demonstrate" "strong" "executive" "control" "ability" "monolinguals" "cognitive" "task"
-
----
-lessonTitle: "Lesson 2: Climate Science"
-description: "Discussing climate data, models and projections"
-icon: "🌡️"
-color: "#1B5E20"
----
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "气候模型预测，到本世纪末全球平均气温将上升超过两摄氏度。"
-answer: "Climate models predict that global average temperatures will rise by more than two degrees Celsius by the end of this century."
-srsWords: "climate" "model" "predict" "global" "average" "temperature" "rise" "Celsius" "century"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "海平面上升对低洼沿海地区构成了生死存亡的威胁。"
-answer: "Rising sea levels pose an existential threat to low-lying coastal areas."
-srsWords: "rise" "sea" "level" "pose" "existential" "threat" "low-lying" "coastal"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "冰芯样本为科学家重建数十万年前的气候历史提供了珍贵依据。"
-answer: "Ice core samples provide scientists with precious evidence for reconstructing the climate history of hundreds of thousands of years ago."
-srsWords: "ice" "core" "sample" "precious" "evidence" "reconstruct" "climate" "history"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "温室气体浓度的持续上升正在以前所未有的速度改变大气层。"
-answer: "The continued rise in greenhouse gas concentrations is changing the atmosphere at an unprecedented rate."
-srsWords: "greenhouse" "gas" "concentration" "atmosphere" "unprecedented" "rate"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "气候临界点一旦被触发，其后果将是不可逆转的。"
-answer: "Once climate tipping points are triggered, the consequences will be irreversible."
-srsWords: "climate" "tip" "point" "trigger" "consequence" "irreversible"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "城市热岛效应加剧了气候变化对城市居民的不利影响。"
-answer: "The urban heat island effect exacerbates the adverse impact of climate change on urban residents."
-srsWords: "urban" "heat" "island" "effect" "exacerbate" "adverse" "impact" "resident"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "气候适应策略与减缓策略同样重要，不可偏废。"
-answer: "Climate adaptation strategies are just as important as mitigation strategies and neither should be neglected."
-srsWords: "adaptation" "strategy" "mitigation" "neglect"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "海洋酸化对珊瑚礁生态系统造成了难以估量的破坏。"
-answer: "Ocean acidification has caused incalculable damage to coral reef ecosystems."
-srsWords: "ocean" "acidification" "incalculable" "damage" "coral" "reef" "ecosystem"
-
----
-lessonTitle: "Lesson 3: Artificial Intelligence & Ethics"
-description: "Examining AI development, bias and societal impact"
-icon: "🤖"
-color: "#4A148C"
----
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "大型语言模型的涌现能力引发了人们对人工智能安全性的深层担忧。"
-answer: "The emergent capabilities of large language models have raised deep concerns about artificial intelligence safety."
-srsWords: "emergent" "capability" "language" "model" "raise" "concern" "artificial" "intelligence" "safety"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "算法系统中嵌入的偏见可能会在社会层面产生深远的歧视性影响。"
-answer: "Biases embedded in algorithmic systems can have far-reaching discriminatory effects at the societal level."
-srsWords: "bias" "embed" "algorithmic" "system" "far-reaching" "discriminatory" "effect" "societal"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "人工智能的可解释性问题对医疗和司法等高风险领域尤为重要。"
-answer: "The interpretability of artificial intelligence is particularly important for high-risk fields such as healthcare and the judiciary."
-srsWords: "interpretability" "artificial" "intelligence" "particularly" "high-risk" "healthcare" "judiciary"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "自主武器系统的开发引发了关于战争伦理的深刻争论。"
-answer: "The development of autonomous weapons systems has sparked profound debate about the ethics of warfare."
-srsWords: "development" "autonomous" "weapon" "system" "spark" "profound" "debate" "ethics" "warfare"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "深度伪造技术对信息真实性和社会信任构成了前所未有的挑战。"
-answer: "Deepfake technology poses an unprecedented challenge to information authenticity and social trust."
-srsWords: "deepfake" "technology" "pose" "unprecedented" "challenge" "information" "authenticity" "social" "trust"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "人工智能监控系统的普及引发了对公民隐私权的严重侵蚀。"
-answer: "The proliferation of AI surveillance systems has led to a serious erosion of citizens' right to privacy."
-srsWords: "proliferation" "surveillance" "system" "serious" "erosion" "citizen" "privacy"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "通用人工智能的实现在技术和哲学层面都面临着巨大的不确定性。"
-answer: "The realisation of artificial general intelligence faces enormous uncertainty at both the technical and philosophical levels."
-srsWords: "realisation" "artificial" "general" "intelligence" "face" "enormous" "uncertainty" "technical" "philosophical"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "人工智能监管框架的构建需要在促进创新与防范风险之间寻求平衡。"
-answer: "The construction of an AI regulatory framework requires finding a balance between promoting innovation and preventing risks."
-srsWords: "construction" "regulatory" "framework" "require" "promote" "innovation" "prevent" "risk"
-
----
-lessonTitle: "Lesson 4: Public Health Policy"
-description: "Examining health systems, pandemics and policy responses"
-icon: "🏥"
-color: "#B71C1C"
----
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "全球大流行病暴露了许多国家公共卫生系统的深层脆弱性。"
-answer: "The global pandemic exposed deep vulnerabilities in the public health systems of many countries."
-srsWords: "global" "pandemic" "expose" "deep" "vulnerability" "public" "health" "system"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "疫苗犹豫现象阻碍了群体免疫目标的实现。"
-answer: "Vaccine hesitancy has hindered the achievement of herd immunity targets."
-srsWords: "vaccine" "hesitancy" "hinder" "achievement" "herd" "immunity" "target"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "健康的社会决定因素对个体健康结果的影响往往超过医疗干预本身。"
-answer: "Social determinants of health often have a greater influence on individual health outcomes than medical interventions themselves."
-srsWords: "social" "determinant" "health" "influence" "individual" "outcome" "medical" "intervention"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "抗生素的过度使用加速了超级细菌的出现和传播。"
-answer: "The overuse of antibiotics has accelerated the emergence and spread of superbugs."
-srsWords: "overuse" "antibiotic" "accelerate" "emergence" "spread" "superbugs"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "心理健康服务的可及性在许多国家仍然严重不足。"
-answer: "The accessibility of mental health services remains seriously inadequate in many countries."
-srsWords: "accessibility" "mental" "health" "service" "remains" "seriously" "inadequate"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "非传染性疾病已取代传染病成为全球疾病负担的主要来源。"
-answer: "Non-communicable diseases have replaced infectious diseases as the primary source of the global disease burden."
-srsWords: "non-communicable" "disease" "replace" "infectious" "primary" "source" "global" "burden"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "公共卫生政策的制定需要在个人自由与集体利益之间进行艰难权衡。"
-answer: "The formulation of public health policy requires difficult trade-offs between individual freedom and collective interests."
-srsWords: "formulation" "public" "health" "policy" "require" "trade-offs" "individual" "freedom" "collective" "interest"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "全球卫生治理框架的改革刻不容缓，以应对未来的大流行病威胁。"
-answer: "Reform of the global health governance framework is urgently needed to address future pandemic threats."
-srsWords: "reform" "global" "health" "governance" "framework" "urgently" "address" "pandemic" "threat"
-
----
-lessonTitle: "Lesson 5: Migration & Identity"
-description: "Exploring diaspora, displacement and belonging"
-icon: "✈️"
-color: "#004D40"
----
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "强迫移民对个体的心理健康和身份认同造成了深刻创伤。"
-answer: "Forced migration has caused profound trauma to individuals' mental health and sense of identity."
-srsWords: "force" "migration" "profound" "trauma" "individual" "mental" "health" "sense" "identity"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "海外侨民社区在维系母国文化认同方面发挥着重要作用。"
-answer: "Diaspora communities play an important role in maintaining cultural identity with their home countries."
-srsWords: "diaspora" "community" "maintain" "cultural" "identity" "home" "country"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "国际难民法对庇护申请者的权利保护面临着越来越大的挑战。"
-answer: "International refugee law faces increasingly great challenges in protecting the rights of asylum seekers."
-srsWords: "international" "refugee" "law" "face" "increasingly" "challenge" "protect" "right" "asylum" "seeker"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "跨国身份认同使第二代移民在文化归属上面临独特的张力。"
-answer: "Transnational identity places second-generation immigrants under unique tension regarding cultural belonging."
-srsWords: "transnational" "identity" "second-generation" "immigrant" "unique" "tension" "cultural" "belonging"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "移民融合政策的成效在很大程度上取决于接收社会的包容程度。"
-answer: "The effectiveness of immigrant integration policies largely depends on the level of acceptance of the receiving society."
-srsWords: "effectiveness" "immigrant" "integration" "policy" "largely" "depend" "acceptance" "receive" "society"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "气候难民问题预计将成为本世纪最大的人道主义挑战之一。"
-answer: "The issue of climate refugees is expected to become one of the greatest humanitarian challenges of this century."
-srsWords: "climate" "refugee" "expected" "great" "humanitarian" "challenge" "century"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "人口贩卖是一种严重侵犯人类尊严和基本权利的犯罪行为。"
-answer: "Human trafficking is a serious criminal act that violates human dignity and fundamental rights."
-srsWords: "human" "traffic" "serious" "criminal" "act" "violate" "dignity" "fundamental" "right"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "移民对接收国劳动力市场的净影响是一个复杂的实证问题。"
-answer: "The net impact of immigration on the labour market of receiving countries is a complex empirical question."
-srsWords: "net" "impact" "immigration" "labour" "market" "receive" "complex" "empirical" "question"
-
----
-lessonTitle: "Lesson 6: Financial Markets"
-description: "Discussing investment, risk and financial systems"
-icon: "💹"
-color: "#37474F"
----
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "系统性金融风险的积累往往在危机爆发之前难以察觉。"
-answer: "The accumulation of systemic financial risk is often difficult to detect before a crisis erupts."
-srsWords: "accumulation" "systemic" "financial" "risk" "difficult" "detect" "crisis" "erupt"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "量化宽松政策在刺激经济复苏方面的长期效果仍存在争议。"
-answer: "The long-term effectiveness of quantitative easing in stimulating economic recovery remains controversial."
-srsWords: "long-term" "effectiveness" "quantitative" "ease" "stimulate" "economic" "recovery" "controversial"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "金融衍生品的复杂性使普通投资者难以准确评估其潜在风险。"
-answer: "The complexity of financial derivatives makes it difficult for ordinary investors to accurately assess their potential risks."
-srsWords: "complexity" "financial" "derivative" "ordinary" "investor" "accurately" "assess" "potential" "risk"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "资本市场的波动性反映了投资者对宏观经济前景的不确定预期。"
-answer: "The volatility of capital markets reflects investors' uncertain expectations about macroeconomic prospects."
-srsWords: "volatility" "capital" "market" "reflect" "investor" "uncertain" "expectation" "macroeconomic" "prospect"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "影子银行体系的扩张加大了金融监管的复杂性和难度。"
-answer: "The expansion of the shadow banking system has increased the complexity and difficulty of financial regulation."
-srsWords: "expansion" "shadow" "banking" "system" "increase" "complexity" "difficulty" "financial" "regulation"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "中央银行的货币政策工具在应对非传统经济冲击时面临局限性。"
-answer: "The monetary policy tools of central banks face limitations when dealing with unconventional economic shocks."
-srsWords: "monetary" "policy" "tool" "central" "bank" "limitation" "unconventional" "economic" "shock"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "企业的信用评级直接影响其在资本市场上的融资成本。"
-answer: "A company's credit rating directly affects its cost of financing in capital markets."
-srsWords: "credit" "rating" "directly" "affect" "finance" "capital" "market"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "对冲基金通过复杂的杠杆策略寻求超额市场回报。"
-answer: "Hedge funds seek excess market returns through complex leverage strategies."
-srsWords: "hedge" "fund" "seek" "excess" "market" "return" "complex" "leverage" "strategy"
-
----
-lessonTitle: "Lesson 7: Education & Critical Pedagogy"
-description: "Examining learning theory, curriculum and social justice in education"
-icon: "🎓"
-color: "#880E4F"
----
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "批判性教学法认为，教育应当成为解放而非压迫的工具。"
-answer: "Critical pedagogy holds that education should be a tool of liberation rather than oppression."
-srsWords: "critical" "pedagogy" "hold" "education" "tool" "liberation" "oppression"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "标准化测试受到批评，因为它未能全面衡量学生的多元智能。"
-answer: "Standardised testing is criticised for failing to comprehensively measure students' multiple intelligences."
-srsWords: "standardised" "test" "criticise" "failing" "comprehensively" "measure" "multiple" "intelligences"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "教育体制中的隐性课程往往在无意识中传递社会的主流价值观。"
-answer: "The hidden curriculum in the education system often unconsciously transmits the mainstream values of society."
-srsWords: "hidden" "curriculum" "education" "system" "unconsciously" "transmit" "mainstream" "value" "society"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "翻转课堂模式颠覆了传统的知识传递方式，强调学生的主动参与。"
-answer: "The flipped classroom model overturns the traditional way of transmitting knowledge, emphasising active student participation."
-srsWords: "flip" "classroom" "model" "overturn" "traditional" "transmit" "knowledge" "emphasise" "active" "participation"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "高等教育的商业化趋势引发了对学术独立性的广泛担忧。"
-answer: "The commercialisation trend in higher education has raised widespread concerns about academic independence."
-srsWords: "commercialisation" "trend" "high" "education" "raise" "widespread" "concern" "academic" "independence"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "元认知能力的培养有助于学生成为更加自主和高效的学习者。"
-answer: "Developing metacognitive abilities helps students become more autonomous and efficient learners."
-srsWords: "developing" "metacognitive" "ability" "student" "autonomous" "efficient" "learner"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "教育公平不仅意味着机会均等，更要求结果上的公正。"
-answer: "Educational equity not only means equal opportunity but also requires fairness in outcomes."
-srsWords: "educational" "equity" "means" "equal" "opportunity" "require" "fairness" "outcome"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "技术融入教育的过程中，教师的专业发展支持至关重要。"
-answer: "Professional development support for teachers is crucial in the process of integrating technology into education."
-srsWords: "professional" "development" "support" "teacher" "crucial" "integrate" "technology" "education"
-
----
-lessonTitle: "Lesson 8: Urban Poverty & Housing"
-description: "Discussing homelessness, inequality and urban regeneration"
-icon: "🏘️"
-color: "#BF360C"
----
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "城市贫困的根源深植于结构性的经济不平等和社会排斥之中。"
-answer: "The roots of urban poverty are deeply embedded in structural economic inequality and social exclusion."
-srsWords: "root" "urban" "poverty" "deeply" "embed" "structural" "economic" "inequality" "social" "exclusion"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "可负担住房的严重短缺是许多全球城市面临的迫切危机。"
-answer: "A serious shortage of affordable housing is an urgent crisis facing many global cities."
-srsWords: "serious" "shortage" "affordable" "housing" "urgent" "crisis" "global" "city"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "贫民窟改造项目往往在改善居住条件与保留社区认同之间产生张力。"
-answer: "Slum redevelopment projects often create tension between improving living conditions and preserving community identity."
-srsWords: "slum" "redevelopment" "project" "tension" "improve" "living" "condition" "preserve" "community" "identity"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "无家可归不仅仅是个人失败的结果，更是系统性社会政策缺失的体现。"
-answer: "Homelessness is not merely the result of individual failure but is a manifestation of the absence of systemic social policy."
-srsWords: "homelessness" "merely" "result" "individual" "failure" "manifestation" "absence" "systemic" "social" "policy"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "租金管制政策的效果在经济学界至今仍存在激烈争论。"
-answer: "The effectiveness of rent control policies is still fiercely debated in the field of economics."
-srsWords: "effectiveness" "rent" "control" "policy" "fiercely" "debate" "economics"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "社区主导的城市更新模式更能有效回应居民的真实需求。"
-answer: "Community-led urban renewal models are more effective at responding to the genuine needs of residents."
-srsWords: "community-led" "urban" "renewal" "model" "effective" "respond" "genuine" "need" "resident"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "公共住房政策的长期忽视加剧了城市中的空间不平等。"
-answer: "The long-term neglect of public housing policy has exacerbated spatial inequality in cities."
-srsWords: "long-term" "neglect" "public" "housing" "policy" "exacerbate" "spatial" "inequality" "city"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "将无家可归者重新融入社会需要综合性的支持服务体系。"
-answer: "Reintegrating homeless people into society requires a comprehensive system of support services."
-srsWords: "reintegrating" "homeless" "society" "require" "comprehensive" "system" "support" "service"
-
----
-lessonTitle: "Lesson 9: Democracy & Civil Society"
-description: "Analysing democratic backsliding, activism and civic participation"
-icon: "🗳️"
-color: "#1A237E"
----
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "民主倒退现象在全球范围内引发了对自由秩序未来的深切忧虑。"
-answer: "The phenomenon of democratic backsliding has raised deep concerns worldwide about the future of the liberal order."
-srsWords: "phenomenon" "democratic" "backsliding" "raise" "concern" "worldwide" "future" "liberal" "order"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "公民社会组织在制衡国家权力和推动政策改革方面不可或缺。"
-answer: "Civil society organisations are indispensable in balancing state power and driving policy reform."
-srsWords: "civil" "society" "organisation" "indispensable" "balance" "state" "power" "drive" "policy" "reform"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "选举制度的设计对政治代表性和政策结果有着深远影响。"
-answer: "The design of electoral systems has a profound impact on political representation and policy outcomes."
-srsWords: "design" "electoral" "system" "profound" "impact" "political" "representation" "policy" "outcome"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "政治两极化使立法机构越来越难以达成有效的跨党派共识。"
-answer: "Political polarisation makes it increasingly difficult for legislative bodies to reach effective cross-party consensus."
-srsWords: "political" "polarisation" "increasingly" "difficult" "legislative" "body" "effective" "cross-party" "consensus"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "公众对政治机构的不信任正在侵蚀民主体制的合法性基础。"
-answer: "Public distrust of political institutions is eroding the legitimacy foundations of democratic systems."
-srsWords: "public" "distrust" "political" "institution" "erode" "legitimacy" "foundation" "democratic" "system"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "社会运动通过集体行动推动了历史上许多重大的制度性变革。"
-answer: "Social movements have driven many major institutional changes throughout history through collective action."
-srsWords: "social" "movement" "drive" "major" "institutional" "change" "history" "collective" "action"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "网络空间已成为现代政治动员和公众讨论的重要平台。"
-answer: "Cyberspace has become an important platform for modern political mobilisation and public discourse."
-srsWords: "cyberspace" "platform" "modern" "political" "mobilisation" "public" "discourse"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "审议民主理论强调理性公共讨论在政策制定中的核心地位。"
-answer: "Deliberative democracy theory emphasises the central role of rational public deliberation in policy-making."
-srsWords: "deliberative" "democracy" "theory" "emphasise" "central" "role" "rational" "deliberation" "policy-making"
-
----
-lessonTitle: "Lesson 10: Geopolitics & Security"
-description: "Examining power dynamics, conflict and global order"
-icon: "🌐"
-color: "#37474F"
----
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "多极化国际秩序的形成正在深刻重塑全球权力格局。"
-answer: "The formation of a multipolar international order is profoundly reshaping the global power structure."
-srsWords: "formation" "multipolar" "international" "order" "profoundly" "reshaping" "global" "power" "structure"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "混合战争策略模糊了传统战争与和平之间的界限。"
-answer: "Hybrid warfare strategies blur the boundaries between traditional war and peace."
-srsWords: "hybrid" "warfare" "strategy" "blur" "boundary" "traditional" "war" "peace"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "核威慑理论的稳定性在新兴技术面前面临严峻考验。"
-answer: "The stability of nuclear deterrence theory faces a severe test in the face of emerging technologies."
-srsWords: "stability" "nuclear" "deterrence" "theory" "face" "severe" "test" "emerge" "technology"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "网络空间已成为大国战略竞争的新前沿。"
-answer: "Cyberspace has become the new frontier of strategic competition among major powers."
-srsWords: "cyberspace" "frontier" "strategic" "competition" "major" "power"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "能源资源的地缘政治博弈深刻影响着国际关系的走向。"
-answer: "The geopolitical game over energy resources profoundly influences the direction of international relations."
-srsWords: "geopolitical" "game" "energy" "resource" "profoundly" "influence" "direction" "international" "relation"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "非国家行为者在当代冲突中的作用日益凸显。"
-answer: "The role of non-state actors in contemporary conflicts is becoming increasingly prominent."
-srsWords: "non-state" "actor" "contemporary" "conflict" "increasingly" "prominent"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "集体安全机制在应对新型威胁时显示出明显的局限性。"
-answer: "Collective security mechanisms have shown obvious limitations when dealing with new types of threats."
-srsWords: "collective" "security" "mechanism" "obvious" "limitation" "dealing" "threat"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "国家主权原则与保护责任之间的张力是当代国际法的核心矛盾。"
-answer: "The tension between the principle of state sovereignty and the responsibility to protect is a core contradiction in contemporary international law."
-srsWords: "tension" "principle" "state" "sovereignty" "responsibility" "protect" "core" "contradiction" "contemporary" "international" "law"
-
----
-lessonTitle: "Lesson 11: Linguistics & Language Policy"
-description: "Examining language power, policy and endangered languages"
-icon: "🗺️"
-color: "#006064"
----
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "语言政策反映了国家在统一性与多样性之间的深层政治取向。"
-answer: "Language policy reflects a country's deep political orientation between unity and diversity."
-srsWords: "language" "policy" "reflect" "political" "orientation" "unity" "diversity"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "英语作为全球通用语的主导地位引发了对语言多样性消亡的忧虑。"
-answer: "The dominant position of English as a global lingua franca has raised concerns about the disappearance of linguistic diversity."
-srsWords: "dominant" "position" "global" "lingua franca" "raise" "concern" "disappearance" "linguistic" "diversity"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "语言权利是少数族群文化生存权的重要组成部分。"
-answer: "Language rights are an important component of the cultural survival rights of minority groups."
-srsWords: "language" "right" "component" "cultural" "survival" "minority" "group"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "语码转换现象揭示了双语者在不同社会情境下的身份协商。"
-answer: "The phenomenon of code-switching reveals the identity negotiation of bilinguals in different social contexts."
-srsWords: "phenomenon" "code-switching" "reveal" "identity" "negotiation" "bilingual" "social" "context"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "语言的灭绝意味着一种独特的认知世界方式的永久消亡。"
-answer: "The extinction of a language means the permanent disappearance of a unique way of perceiving the world."
-srsWords: "extinction" "language" "means" "permanent" "disappearance" "unique" "perceive" "world"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "方言复兴运动是地方文化认同意识觉醒的重要体现。"
-answer: "Dialect revival movements are an important manifestation of the awakening of local cultural identity consciousness."
-srsWords: "dialect" "revival" "movement" "manifestation" "awakening" "local" "cultural" "identity" "consciousness"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "沃尔夫假说探讨了语言结构是否影响使用者的思维方式。"
-answer: "The Sapir-Whorf hypothesis explores whether the structure of language influences the way its users think."
-srsWords: "Sapir-Whorf" "hypothesis" "explore" "structure" "language" "influence"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "全球化背景下，语言接触加速了词汇借用和语法演变。"
-answer: "In the context of globalisation, language contact has accelerated lexical borrowing and grammatical evolution."
-srsWords: "globalisation" "language" "contact" "accelerate" "lexical" "borrowing" "grammatical" "evolution"
-
----
-lessonTitle: "Lesson 12: Bioethics & Genetics"
-description: "Discussing genetic engineering, cloning and medical ethics"
-icon: "🧬"
-color: "#880E4F"
----
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "基因组编辑技术在治愈遗传疾病方面展现了巨大潜力，但引发了深刻的伦理争议。"
-answer: "Genome editing technology has demonstrated enormous potential in curing genetic diseases, but has sparked profound ethical controversy."
-srsWords: "genome" "edit" "technology" "demonstrate" "enormous" "potential" "cure" "genetic" "disease" "spark" "profound" "ethical" "controversy"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "设计婴儿的可能性触及了人类对自然生殖边界的根本性干预。"
-answer: "The possibility of designer babies touches on a fundamental intervention in the natural boundaries of human reproduction."
-srsWords: "possibility" "designer" "baby" "touch" "fundamental" "intervention" "natural" "boundary" "human" "reproduction"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "基因歧视的风险要求建立严格的法律保护机制。"
-answer: "The risk of genetic discrimination requires the establishment of strict legal protection mechanisms."
-srsWords: "risk" "genetic" "discrimination" "require" "establishment" "strict" "legal" "protection" "mechanism"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "克隆技术的伦理争议集中在对人类尊严和个体独特性的影响上。"
-answer: "The ethical controversy over cloning technology centres on its impact on human dignity and individual uniqueness."
-srsWords: "ethical" "controversy" "clone" "technology" "centre" "impact" "human" "dignity" "individual" "uniqueness"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "知情同意原则是生物医学研究伦理的基石。"
-answer: "The principle of informed consent is the cornerstone of biomedical research ethics."
-srsWords: "principle" "informed" "consent" "cornerstone" "biomedical" "research" "ethics"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "合成生物学的快速发展模糊了自然与人工之间的传统界限。"
-answer: "The rapid development of synthetic biology has blurred the traditional boundaries between the natural and the artificial."
-srsWords: "rapid" "development" "synthetic" "biology" "blur" "traditional" "boundary" "natural" "artificial"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "基因专利制度在鼓励创新与确保公众获取之间存在深层矛盾。"
-answer: "The gene patent system has a deep contradiction between encouraging innovation and ensuring public access."
-srsWords: "gene" "patent" "system" "deep" "contradiction" "encouraging" "innovation" "ensure" "public" "access"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "表观遗传学研究揭示了环境因素如何在不改变DNA序列的情况下影响基因表达。"
-answer: "Epigenetic research reveals how environmental factors can influence gene expression without changing the DNA sequence."
-srsWords: "epigenetic" "research" "reveal" "environmental" "factor" "influence" "gene" "expression" "DNA" "sequence"
-
----
-lessonTitle: "Lesson 13: Globalisation & Development"
-description: "Examining economic development, inequality and global trade"
-icon: "🌏"
-color: "#1B5E20"
----
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "全球化在促进经济增长的同时也加剧了国家内部的不平等。"
-answer: "While globalisation has promoted economic growth, it has also exacerbated inequality within countries."
-srsWords: "globalisation" "promote" "economic" "growth" "exacerbate" "inequality" "country"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "依附理论认为，全球经济体系的结构性特征使发展中国家处于从属地位。"
-answer: "Dependency theory argues that the structural characteristics of the global economic system place developing countries in a subordinate position."
-srsWords: "dependency" "theory" "argue" "structural" "characteristic" "global" "economic" "system" "developing" "subordinate" "position"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "可持续发展目标试图在经济增长、社会包容和环境保护之间寻求平衡。"
-answer: "The Sustainable Development Goals seek to strike a balance between economic growth, social inclusion and environmental protection."
-srsWords: "Sustainable" "Development" "goal" "seek" "strike" "balance" "economic" "growth" "social" "inclusion" "environmental" "protection"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "跨国供应链的重组正在重新定义全球制造业的地理格局。"
-answer: "The reorganisation of transnational supply chains is redefining the geographical landscape of global manufacturing."
-srsWords: "reorganisation" "transnational" "supply" "chain" "redefine" "geographical" "landscape" "global" "manufacturing"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "微型金融机构通过向贫困人口提供小额贷款来促进经济包容性。"
-answer: "Microfinance institutions promote economic inclusion by providing small loans to people living in poverty."
-srsWords: "microfinance" "institution" "promote" "economic" "inclusion" "provide" "small" "loan" "poverty"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "贸易条款对发展中国家的不利影响是南北经济关系的核心争议。"
-answer: "The unfavourable impact of terms of trade on developing countries is the core dispute in North-South economic relations."
-srsWords: "unfavourable" "impact" "term" "trade" "developing" "country" "core" "dispute" "North-South" "economic" "relation"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "跨国公司的利润转移行为削减了发展中国家的税收基础。"
-answer: "The profit-shifting behaviour of multinational corporations erodes the tax base of developing countries."
-srsWords: "profit-shifting" "behaviour" "multinational" "corporation" "erode" "tax" "base" "developing" "country"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "数字经济的发展为发展中国家提供了跨越式发展的历史机遇。"
-answer: "The development of the digital economy has provided developing countries with a historic opportunity for leapfrog development."
-srsWords: "digital" "economy" "provided" "developing" "country" "historic" "opportunity" "leapfrog" "development"
-
----
-lessonTitle: "Lesson 14: Philosophy of Science"
-description: "Examining scientific knowledge, paradigms and truth"
-icon: "🔭"
-color: "#4A148C"
----
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "库恩的范式转换理论颠覆了科学知识线性积累的传统观念。"
-answer: "Kuhn's theory of paradigm shifts overturned the traditional notion of the linear accumulation of scientific knowledge."
-srsWords: "paradigm" "shift" "overturn" "traditional" "notion" "linear" "accumulation" "scientific" "knowledge"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "可证伪性被波普尔视为区分科学与伪科学的核心标准。"
-answer: "Falsifiability is considered by Popper to be the core criterion for distinguishing science from pseudoscience."
-srsWords: "falsifiability" "Popper" "core" "criterion" "distinguish" "science" "pseudoscience"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "科学实在论认为，成功的科学理论近似地描述了独立于心智存在的现实。"
-answer: "Scientific realism holds that successful scientific theories approximately describe a reality that exists independently of the mind."
-srsWords: "scientific" "realism" "hold" "successful" "theory" "approximately" "describe" "reality" "exist" "independently" "mind"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "科学知识的社会建构性揭示了知识生产过程中的权力关系。"
-answer: "The social constructedness of scientific knowledge reveals the power relations in the process of knowledge production."
-srsWords: "social" "constructedness" "scientific" "knowledge" "reveal" "power" "relation" "process" "production"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "归纳推理的局限性对科学知识的确定性提出了根本性的哲学挑战。"
-answer: "The limitations of inductive reasoning pose a fundamental philosophical challenge to the certainty of scientific knowledge."
-srsWords: "limitation" "inductive" "reasoning" "pose" "fundamental" "philosophical" "challenge" "certainty" "scientific" "knowledge"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "还原论与整体论之间的张力贯穿了科学哲学的核心争论。"
-answer: "The tension between reductionism and holism runs through the core debates of the philosophy of science."
-srsWords: "tension" "reductionism" "holism" "run" "core" "debate" "philosophy" "science"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "测量不确定性是所有实验科学不可回避的认识论问题。"
-answer: "Measurement uncertainty is an unavoidable epistemological issue in all experimental sciences."
-srsWords: "measurement" "uncertainty" "unavoidable" "epistemological" "issue" "experimental" "science"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "科学共识的形成是一个复杂的社会认知过程，而非单纯的逻辑推导。"
-answer: "The formation of scientific consensus is a complex socio-cognitive process, rather than a purely logical deduction."
-srsWords: "formation" "scientific" "consensus" "complex" "socio-cognitive" "process" "purely" "logical" "deduction"
-
----
-lessonTitle: "Lesson 15: Media Literacy & Disinformation"
-description: "Understanding propaganda, fact-checking and information warfare"
-icon: "📡"
-color: "#B71C1C"
----
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "虚假信息生态系统的形成是多种技术、经济和政治力量共同作用的结果。"
-answer: "The formation of a disinformation ecosystem is the result of multiple technological, economic and political forces working together."
-srsWords: "formation" "disinformation" "ecosystem" "result" "multiple" "technological" "economic" "political" "force"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "认知战略将信息操纵作为影响敌方社会认知和行为的核心工具。"
-answer: "Cognitive warfare uses information manipulation as a core tool for influencing the cognitive processes and behaviour of adversarial societies."
-srsWords: "cognitive" "warfare" "information" "manipulation" "core" "tool" "influence" "process" "behaviour" "adversarial" "society"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "社交媒体平台的推荐算法强化了用户的确认偏误和信息茧房效应。"
-answer: "The recommendation algorithms of social media platforms reinforce users' confirmation bias and echo chamber effects."
-srsWords: "recommendation" "algorithm" "social" "media" "platform" "reinforce" "confirmation" "bias" "echo" "chamber" "effect"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "媒体素养教育的核心在于培养批判性评估信息来源的能力。"
-answer: "The core of media literacy education lies in cultivating the ability to critically evaluate sources of information."
-srsWords: "media" "literacy" "education" "cultivate" "ability" "critically" "evaluate" "source" "information"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "宣传与说服之间的边界在数字化信息时代变得愈发模糊。"
-answer: "The boundary between propaganda and persuasion has become increasingly blurred in the digital information age."
-srsWords: "boundary" "propaganda" "persuasion" "increasingly" "blur" "digital" "information" "age"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "事实核查机构在应对虚假信息扩散方面面临资源和规模上的严重限制。"
-answer: "Fact-checking organisations face serious resource and scale limitations in addressing the spread of misinformation."
-srsWords: "fact-checking" "organisation" "serious" "resource" "scale" "limitation" "address" "spread" "misinformation"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "平台治理与言论自由之间的矛盾是数字民主时代最棘手的困境之一。"
-answer: "The contradiction between platform governance and freedom of speech is one of the most difficult dilemmas of the digital democratic era."
-srsWords: "contradiction" "platform" "governance" "freedom" "speech" "difficult" "dilemma" "digital" "democratic" "era"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "信息真实性的验证需要综合运用多种交叉核实技术和工具。"
-answer: "Verifying the authenticity of information requires the integrated use of multiple cross-verification techniques and tools."
-srsWords: "verify" "authenticity" "information" "require" "integrate" "multiple" "cross-verification" "technique" "tool"
-
----
-lessonTitle: "Lesson 16: Art & Social Commentary"
-description: "Exploring how art reflects and challenges society"
-icon: "🎨"
-color: "#006064"
----
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "艺术作为社会批评的媒介，在历史上曾多次挑战权力结构。"
-answer: "Art as a medium of social criticism has repeatedly challenged power structures throughout history."
-srsWords: "art" "medium" "social" "criticism" "repeatedly" "challenge" "power" "structure" "history"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "先锋艺术运动通过颠覆传统美学规范来表达对社会现状的不满。"
-answer: "Avant-garde art movements express dissatisfaction with the social status quo by subverting traditional aesthetic norms."
-srsWords: "avant-garde" "art" "movement" "express" "dissatisfaction" "social" "status" "subvert" "traditional" "aesthetic" "norms"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "这位艺术家的作品通过挪用大众文化符号对消费主义进行了尖锐批判。"
-answer: "This artist's work offers a sharp critique of consumerism by appropriating mass culture symbols."
-srsWords: "artist" "work" "sharp" "critique" "consumerism" "appropriate" "mass" "culture" "symbol"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "艺术机构的资金来源往往会微妙地影响其展示和推广的内容取向。"
-answer: "The funding sources of art institutions often subtly influence the content orientation of what they exhibit and promote."
-srsWords: "fund" "source" "art" "institution" "subtly" "influence" "content" "orientation" "exhibit" "promote"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "街头艺术通过占据公共空间来民主化艺术欣赏和参与的渠道。"
-answer: "Street art democratises channels for artistic appreciation and participation by occupying public spaces."
-srsWords: "street" "art" "democratises" "channel" "artistic" "appreciation" "participation" "occupy" "public" "space"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "数字艺术的兴起模糊了原作与复制品之间的传统价值区分。"
-answer: "The rise of digital art has blurred the traditional value distinction between original works and reproductions."
-srsWords: "rise" "digital" "art" "blur" "traditional" "value" "distinction" "original" "work" "reproduction"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "后殖民艺术通过重新诠释历史叙事来重构被殖民民族的主体性。"
-answer: "Postcolonial art reconstructs the subjectivity of colonised peoples by reinterpreting historical narratives."
-srsWords: "postcolonial" "art" "reconstruct" "subjectivity" "colonised" "people" "reinterpreting" "historical" "narrative"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "艺术审查制度的边界反映了一个社会对异见与多元表达的容忍程度。"
-answer: "The boundaries of art censorship reflect the degree of tolerance a society has for dissent and diverse expression."
-srsWords: "boundary" "art" "censorship" "reflect" "degree" "tolerance" "society" "dissent" "diverse" "expression"
-
----
-lessonTitle: "Lesson 17: Space & Cosmology"
-description: "Discussing space exploration, cosmology and humanity's future"
-icon: "🚀"
-color: "#1A237E"
----
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "宇宙学标准模型无法解释暗物质和暗能量的本质。"
-answer: "The standard cosmological model cannot explain the nature of dark matter and dark energy."
-srsWords: "standard" "cosmological" "model" "explain" "nature" "dark" "matter" "energy"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "商业航天公司的崛起正在彻底重塑太空探索的经济模式。"
-answer: "The rise of commercial space companies is completely reshaping the economic model of space exploration."
-srsWords: "rise" "commercial" "space" "company" "completely" "reshaping" "economic" "model" "exploration"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "费米悖论提出了为何在如此广阔的宇宙中我们尚未发现其他文明的问题。"
-answer: "The Fermi Paradox raises the question of why, in such a vast universe, we have not yet discovered other civilisations."
-srsWords: "Fermi" "Paradox" "raise" "question" "vast" "universe" "discover" "civilisation"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "太空殖民化计划引发了关于人类扩张主义和星际伦理的深刻讨论。"
-answer: "Space colonisation plans have sparked profound discussions about human expansionism and interstellar ethics."
-srsWords: "space" "colonisation" "plan" "spark" "profound" "discussion" "human" "expansionism" "interstellar" "ethics"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "引力波的首次直接探测开启了天文学观测的全新窗口。"
-answer: "The first direct detection of gravitational waves opened a new window for astronomical observation."
-srsWords: "first" "direct" "detection" "gravitational" "wave" "open" "new" "window" "astronomical" "observation"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "太空资源的开采和主权归属问题在国际法层面仍属空白。"
-answer: "The extraction of space resources and the question of sovereignty remain a blank in international law."
-srsWords: "extraction" "space" "resource" "question" "sovereignty" "remain" "blank" "international" "law"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "寻找系外行星上生命迹象的科学探索正在进入关键阶段。"
-answer: "The scientific exploration of searching for signs of life on exoplanets is entering a critical stage."
-srsWords: "scientific" "exploration" "search" "sign" "life" "exoplanets" "enter" "critical" "stage"
-
-[translation]
-text: "把下面的句子翻译成英文"
-sentence: "人类成为多行星物种的愿景与当前地球可持续发展的迫切需求之间存在优先级冲突。"
-answer: "There is a priority conflict between the vision of humanity becoming a multi-planetary species and the urgent need for sustainable development on Earth."
-srsWords: "priority" "conflict" "vision" "humanity" "multi-planetary" "species" "urgent" "need" "sustainable" "development" "Earth"
-
----
-lessonTitle: "Lesson 18: Philosophy of Mind"
-description: "Examining consciousness, identity and the nature of the self"
-icon: "💭"
+lessonTitle: "Lesson 1: Literature & Language"
+description: "Analysing literary works and language use"
+icon: "📚"
 color: "#4E342E"
 ---
 
 [translation]
 text: "把下面的句子翻译成英文"
-sentence: "心身问题探讨的是物质性的大脑如何产生主观的意识体验。"
-answer: "The mind-body problem explores how the material brain gives rise to subjective conscious experience."
-srsWords: "mind-body" "problem" "explore" "material" "brain" "give" "rise" "subjective" "conscious" "experience"
+sentence: "这部小说通过隐喻手法深刻揭示了人性的复杂性。"
+answer: "This novel profoundly reveals the complexity of human nature through the use of metaphor."
+srsWords: "novel" "profoundly" "reveal" "complexity" "human" "nature" "metaphor"
 
 [translation]
 text: "把下面的句子翻译成英文"
-sentence: "强人工智能是否能真正拥有意识是当代哲学与认知科学的核心争论。"
-answer: "Whether strong artificial intelligence can truly possess consciousness is a central debate in contemporary philosophy and cognitive science."
-srsWords: "strong" "artificial" "intelligence" "truly" "possess" "consciousness" "central" "debate" "contemporary" "philosophy" "cognitive" "science"
+sentence: "作者运用意识流的叙事手法展现了主人公的内心世界。"
+answer: "The author uses the stream of consciousness narrative technique to reveal the inner world of the protagonist."
+srsWords: "author" "stream" "consciousness" "narrative" "technique" "reveal" "protagonist"
 
 [translation]
 text: "把下面的句子翻译成英文"
-sentence: "个人身份认同的连续性是一个跨越时间和变化的形而上学难题。"
-answer: "The continuity of personal identity is a metaphysical puzzle that spans time and change."
-srsWords: "continuity" "personal" "identity" "metaphysical" "puzzle" "span" "time" "change"
+sentence: "这首诗通过对自然景物的描绘表达了诗人对故乡的深切眷恋。"
+answer: "This poem expresses the poet's deep nostalgia for their hometown through descriptions of natural scenery."
+srsWords: "poem" "express" "deep" "nostalgia" "hometown" "description" "natural" "scenery"
 
 [translation]
 text: "把下面的句子翻译成英文"
-sentence: "现象学方法通过第一人称视角来研究意识经验的本质结构。"
-answer: "The phenomenological method studies the essential structures of conscious experience from a first-person perspective."
-srsWords: "phenomenological" "method" "study" "essential" "structure" "conscious" "experience" "first-person" "perspective"
+sentence: "这部作品的主题围绕着身份认同与归属感展开。"
+answer: "The theme of this work revolves around identity and a sense of belonging."
+srsWords: "theme" "work" "revolve" "identity" "sense" "belonging"
 
 [translation]
 text: "把下面的句子翻译成英文"
-sentence: "功能主义认为，心理状态是由其功能角色而非其物理基底来定义的。"
-answer: "Functionalism holds that mental states are defined by their functional role rather than their physical substrate."
-srsWords: "functionalism" "hold" "mental" "state" "define" "functional" "role" "physical" "substrate"
+sentence: "后殖民主义文学作品往往探讨权力关系与文化认同。"
+answer: "Postcolonial literary works often explore power relations and cultural identity."
+srsWords: "postcolonial" "literary" "work" "explore" "power" "relation" "cultural" "identity"
 
 [translation]
 text: "把下面的句子翻译成英文"
-sentence: "自由意志与决定论之间的哲学张力对道德责任的归属产生了深刻影响。"
-answer: "The philosophical tension between free will and determinism has a profound impact on the attribution of moral responsibility."
-srsWords: "philosophical" "tension" "free" "will" "determinism" "profound" "impact" "attribution" "moral" "responsibility"
+sentence: "这位作家的语言风格以简洁有力而著称。"
+answer: "This writer's language style is known for being concise and powerful."
+srsWords: "writer" "language" "style" "known" "concise" "powerful"
 
 [translation]
 text: "把下面的句子翻译成英文"
-sentence: "感受质的存在挑战了纯粹物理主义对意识的完整解释。"
-answer: "The existence of qualia challenges a purely physicalist account of consciousness."
-srsWords: "existence" "qualia" "challenge" "purely" "physicalist" "account" "consciousness"
+sentence: "文学批评需要对文本进行细致入微的分析。"
+answer: "Literary criticism requires a meticulous and nuanced analysis of the text."
+srsWords: "literary" "criticism" "require" "meticulous" "nuance" "analysis" "text"
 
 [translation]
 text: "把下面的句子翻译成英文"
-sentence: "模拟假说提出了我们的现实可能是一种计算机模拟的惊人可能性。"
-answer: "The simulation hypothesis raises the startling possibility that our reality may be a computer simulation."
-srsWords: "simulation" "hypothesis" "raise" "startling" "possibility" "reality" "computer"
+sentence: "这部作品的叙事结构非线性，为读者提供了多种解读空间。"
+answer: "The narrative structure of this work is non-linear, providing readers with multiple spaces for interpretation."
+srsWords: "narrative" "structure" "non-linear" "provide" "reader" "multiple" "interpretation"
 
 ---
-lessonTitle: "Lesson 19: Economic Inequality & Redistribution"
-description: "Examining wealth, taxation and welfare policy"
+lessonTitle: "Lesson 2: Sociology & Social Change"
+description: "Understanding society, inequality and social movements"
+icon: "👥"
+color: "#BF360C"
+---
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "社会流动性的下降表明阶层固化问题日趋严重。"
+answer: "The decline in social mobility indicates that class stratification is becoming an increasingly serious problem."
+srsWords: "decline" "social" "mobility" "indicate" "class" "stratification" "increasingly" "serious"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "这场社会运动挑战了根深蒂固的制度性歧视。"
+answer: "This social movement challenged deeply entrenched institutional discrimination."
+srsWords: "social" "movement" "challenge" "deeply" "entrench" "institutional" "discrimination"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "性别不平等在职场和教育领域中依然普遍存在。"
+answer: "Gender inequality remains widespread in the workplace and in education."
+srsWords: "gender" "inequality" "remains" "widespread" "workplace" "education"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "移民对接收国的社会结构产生了深远的影响。"
+answer: "Immigration has had a profound impact on the social structure of receiving countries."
+srsWords: "immigration" "profound" "impact" "social" "structure" "receive" "country"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "社会规范通过非正式的压力机制来约束个人行为。"
+answer: "Social norms constrain individual behaviour through informal pressure mechanisms."
+srsWords: "social" "norms" "constrain" "individual" "behaviour" "informal" "pressure" "mechanism"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "这项政策旨在消除系统性障碍，实现更大程度的社会包容。"
+answer: "This policy aims to remove systemic barriers and achieve greater social inclusion."
+srsWords: "policy" "aim" "remove" "systemic" "barrier" "achieve" "social" "inclusion"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "大众媒体对社会集体意识的形成具有不可忽视的影响。"
+answer: "Mass media has an undeniable influence on the formation of collective social consciousness."
+srsWords: "mass" "media" "undeniable" "influence" "formation" "collective" "consciousness"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "人口老龄化正在给许多国家的福利制度带来巨大压力。"
+answer: "Population ageing is placing enormous pressure on the welfare systems of many countries."
+srsWords: "population" "age" "place" "enormous" "pressure" "welfare" "system"
+
+---
+lessonTitle: "Lesson 3: Urban Planning & Architecture"
+description: "Discussing cities, design and urban development"
+icon: "🏙️"
+color: "#006064"
+---
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "可持续城市规划将环境友好性纳入设计的核心考量。"
+answer: "Sustainable urban planning incorporates environmental friendliness as a core consideration in design."
+srsWords: "sustainable" "urban" "planning" "incorporate" "environmental" "friendliness" "core" "consideration" "design"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "这座建筑的设计完美融合了现代美学与传统文化元素。"
+answer: "The design of this building perfectly integrates modern aesthetics with traditional cultural elements."
+srsWords: "design" "building" "perfectly" "integrate" "modern" "aesthetics" "traditional" "cultural" "element"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "城市扩张带来了土地资源过度消耗的问题。"
+answer: "Urban expansion has brought about the problem of excessive consumption of land resources."
+srsWords: "urban" "expansion" "bring" "excessive" "consumption" "land" "resource"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "紧凑型城市设计有助于减少居民对私家车的依赖。"
+answer: "Compact city design helps to reduce residents' dependence on private cars."
+srsWords: "compact" "city" "design" "reduce" "resident" "dependence" "private"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "历史街区的保护与城市现代化发展之间存在内在张力。"
+answer: "There is an inherent tension between the preservation of historic districts and the modernisation of cities."
+srsWords: "inherent" "tension" "preservation" "historic" "district" "modernisation" "city"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "公共空间的设计应当充分考虑不同群体的使用需求。"
+answer: "The design of public spaces should fully take into account the usage needs of different groups."
+srsWords: "public" "space" "fully" "account" "usage" "need" "group"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "这座城市正在推行以步行为导向的社区发展模式。"
+answer: "This city is promoting a pedestrian-oriented model of community development."
+srsWords: "promote" "pedestrian" "pedestrian-oriented" "model" "community" "development"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "绿色建筑标准的推广有助于降低建筑业的碳足迹。"
+answer: "The promotion of green building standards helps to reduce the carbon footprint of the construction industry."
+srsWords: "promotion" "green" "building" "standard" "reduce" "carbon" "footprint" "construction" "industry"
+
+---
+lessonTitle: "Lesson 4: International Relations"
+description: "Geopolitics, diplomacy and global affairs"
+icon: "🌐"
+color: "#1A237E"
+---
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "地缘政治竞争正在重塑全球权力格局。"
+answer: "Geopolitical competition is reshaping the global power structure."
+srsWords: "geopolitical" "competition" "reshaping" "global" "power" "structure"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "多边主义是解决全球性问题的最有效途径之一。"
+answer: "Multilateralism is one of the most effective approaches to resolving global issues."
+srsWords: "multilateralism" "effective" "approach" "resolve" "global" "issue"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "这项双边协议将显著促进两国之间的经贸往来。"
+answer: "This bilateral agreement will significantly promote economic and trade exchanges between the two countries."
+srsWords: "bilateral" "agreement" "significantly" "promote" "economic" "trade" "exchange"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "国家主权原则是现代国际法的基石之一。"
+answer: "The principle of national sovereignty is one of the cornerstones of modern international law."
+srsWords: "principle" "national" "sovereignty" "cornerstone" "modern" "international" "law"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "这场外交危机考验了两国领导人的智慧和克制力。"
+answer: "This diplomatic crisis tested the wisdom and restraint of the leaders of both countries."
+srsWords: "diplomatic" "crisis" "test" "wisdom" "restraint" "leader"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "国际制裁作为一种外交工具，其实际效果存在争议。"
+answer: "International sanctions as a diplomatic tool remain a subject of controversy regarding their actual effectiveness."
+srsWords: "international" "sanction" "diplomatic" "tool" "controversy" "actual" "effectiveness"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "这个地区的紧张局势源于长期积累的历史矛盾。"
+answer: "The tensions in this region stem from long-accumulated historical contradictions."
+srsWords: "tension" "region" "stem" "long-accumulated" "historical" "contradiction"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "人道主义援助在冲突地区扮演着至关重要的角色。"
+answer: "Humanitarian aid plays a crucial role in conflict zones."
+srsWords: "humanitarian" "aid" "crucial" "role" "conflict" "zone"
+
+---
+lessonTitle: "Lesson 5: Cultural Identity & Diversity"
+description: "Exploring identity, multiculturalism and belonging"
+icon: "🌍"
+color: "#4A148C"
+---
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "文化多元主义主张不同文化群体可以和谐共存。"
+answer: "Cultural pluralism advocates that different cultural groups can coexist harmoniously."
+srsWords: "cultural" "pluralism" "advocate" "different" "group" "coexist" "harmoniously"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "全球化的冲击使许多传统文化面临被同质化的威胁。"
+answer: "The impact of globalisation has left many traditional cultures facing the threat of homogenisation."
+srsWords: "impact" "globalisation" "traditional" "culture" "face" "threat" "homogenisation"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "文化挪用与文化欣赏之间的界限往往难以清晰界定。"
+answer: "The boundary between cultural appropriation and cultural appreciation is often difficult to define clearly."
+srsWords: "boundary" "cultural" "appropriation" "appreciation" "difficult" "define" "clearly"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "语言是文化身份认同中最重要的载体之一。"
+answer: "Language is one of the most important carriers of cultural identity."
+srsWords: "language" "important" "carrier" "cultural" "identity"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "跨文化能力已成为现代全球化职场中的核心竞争力。"
+answer: "Intercultural competence has become a core competitive advantage in the modern globalised workplace."
+srsWords: "intercultural" "competence" "core" "competitive" "advantage" "modern" "globalised" "workplace"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "这部电影深刻探讨了移民第二代的身份认同困境。"
+answer: "This film deeply explores the identity dilemma faced by the second generation of immigrants."
+srsWords: "film" "deeply" "explore" "identity" "dilemma" "generation" "immigrant"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "包容性政策的推行有助于营造更加公平的社会环境。"
+answer: "The implementation of inclusive policies helps to create a fairer social environment."
+srsWords: "implementation" "inclusive" "policy" "create" "fair" "social" "environment"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "少数民族语言的保护是维护文化多样性的重要举措。"
+answer: "The protection of minority languages is an important measure for preserving cultural diversity."
+srsWords: "protection" "minority" "language" "measure" "preserve" "cultural" "diversity"
+
+---
+lessonTitle: "Lesson 6: Science & Ethics"
+description: "Ethical dimensions of scientific progress"
+icon: "🔬"
+color: "#B71C1C"
+---
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "科学研究必须遵循严格的伦理审查程序。"
+answer: "Scientific research must comply with rigorous ethical review procedures."
+srsWords: "scientific" "research" "comply" "rigorous" "ethical" "review" "procedure"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "基因技术的滥用可能带来难以预料的生物伦理风险。"
+answer: "The misuse of genetic technology may bring about unpredictable bioethical risks."
+srsWords: "misuse" "genetic" "technology" "unpredictable" "bioethical" "risk"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "人工智能的决策机制缺乏透明度，引发了公众的广泛关注。"
+answer: "The lack of transparency in artificial intelligence decision-making mechanisms has drawn widespread public concern."
+srsWords: "lack" "transparency" "artificial" "intelligence" "decision-making" "mechanism" "draw" "widespread" "concern"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "科学共同体有责任确保研究成果不被误用或歪曲。"
+answer: "The scientific community has a responsibility to ensure that research findings are not misused or distorted."
+srsWords: "scientific" "community" "responsibility" "ensure" "finding" "misuse" "distort"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "动物实验在医学研究中的使用引发了持续的伦理争议。"
+answer: "The use of animal experiments in medical research has sparked ongoing ethical controversy."
+srsWords: "animal" "experiment" "medical" "research" "spark" "ongoing" "ethical" "controversy"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "这项技术的双重用途潜力引起了安全专家的高度警觉。"
+answer: "The dual-use potential of this technology has raised serious alarm among security experts."
+srsWords: "dual-use" "potential" "technology" "raise" "serious" "alarm" "security" "expert"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "知情同意原则是医学研究伦理的基本准则之一。"
+answer: "The principle of informed consent is one of the fundamental guidelines of medical research ethics."
+srsWords: "principle" "informed" "consent" "fundamental" "guideline" "medical" "research" "ethics"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "科学进步与伦理约束之间的张力是现代社会持续面临的议题。"
+answer: "The tension between scientific progress and ethical constraints is an issue that modern society continuously faces."
+srsWords: "tension" "scientific" "progress" "ethical" "constraint" "issue" "modern" "society" "continuously"
+
+---
+lessonTitle: "Lesson 7: Law & Human Rights"
+description: "Human rights, legal systems and justice"
 icon: "⚖️"
-color: "#2E7D32"
+color: "#0D47A1"
 ---
 
 [translation]
 text: "把下面的句子翻译成英文"
-sentence: "皮凯蒂的研究揭示了资本回报率长期高于经济增长率所导致的财富集中趋势。"
-answer: "Piketty's research reveals the trend of wealth concentration caused by the long-term rate of return on capital exceeding the economic growth rate."
-srsWords: "research" "reveal" "trend" "wealth" "concentration" "cause" "long-term" "rate" "return" "capital" "exceed" "economic" "growth"
+sentence: "法治原则要求所有人，包括政府，都必须遵守法律。"
+answer: "The rule of law principle requires that all people, including the government, must comply with the law."
+srsWords: "rule" "law" "principle" "require" "including" "government" "comply"
 
 [translation]
 text: "把下面的句子翻译成英文"
-sentence: "累进税制被认为是缓解经济不平等的重要再分配工具。"
-answer: "Progressive taxation is considered an important redistributive tool for alleviating economic inequality."
-srsWords: "progressive" "taxation" "consider" "important" "redistributive" "tool" "alleviate" "economic" "inequality"
+sentence: "国际人权法为各国保护公民权利提供了基本框架。"
+answer: "International human rights law provides a basic framework for countries to protect the rights of their citizens."
+srsWords: "international" "human" "right" "law" "provide" "framework" "protect" "citizen"
 
 [translation]
 text: "把下面的句子翻译成英文"
-sentence: "普遍基本收入方案在经济学界引发了关于其可行性和效果的激烈辩论。"
-answer: "Universal basic income proposals have sparked fierce debate in economics about their feasibility and effectiveness."
-srsWords: "universal" "basic" "income" "proposal" "spark" "fierce" "debate" "economics" "feasibility" "effectiveness"
+sentence: "司法独立是防止权力滥用的重要保障。"
+answer: "Judicial independence is an important safeguard against the abuse of power."
+srsWords: "judicial" "independence" "safeguard" "abuse" "power"
 
 [translation]
 text: "把下面的句子翻译成英文"
-sentence: "财富代际传递机制固化了社会阶层，阻碍了向上流动的可能性。"
-answer: "The intergenerational wealth transmission mechanism solidifies social classes and hinders the possibility of upward mobility."
-srsWords: "intergenerational" "wealth" "transmission" "mechanism" "solidify" "social" "class" "hinder" "possibility" "upward" "mobility"
+sentence: "这项法律的模糊性给执法带来了相当大的困难。"
+answer: "The ambiguity of this law has created considerable difficulties for law enforcement."
+srsWords: "ambiguity" "law" "create" "considerable" "difficulty" "enforcement"
 
 [translation]
 text: "把下面的句子翻译成英文"
-sentence: "离岸避税天堂的存在严重侵蚀了各国政府的税收基础。"
-answer: "The existence of offshore tax havens seriously erodes the tax bases of governments around the world."
-srsWords: "existence" "offshore" "tax" "haven" "seriously" "erode" "base" "government"
+sentence: "无罪推定原则是公正审判的核心基础。"
+answer: "The presumption of innocence is the core foundation of a fair trial."
+srsWords: "presumption" "innocence" "core" "foundation" "fair" "trial"
 
 [translation]
 text: "把下面的句子翻译成英文"
-sentence: "社会流动性的衰退是对机会平等这一民主承诺的根本性背叛。"
-answer: "The decline of social mobility is a fundamental betrayal of the democratic promise of equal opportunity."
-srsWords: "decline" "social" "mobility" "fundamental" "betrayal" "democratic" "promise" "equal" "opportunity"
+sentence: "这些难民依据国际法有权申请政治庇护。"
+answer: "These refugees have the right under international law to apply for political asylum."
+srsWords: "refugee" "right" "international" "law" "apply" "political" "asylum"
 
 [translation]
 text: "把下面的句子翻译成英文"
-sentence: "福利国家模式在应对老龄化社会带来的财政压力时面临可持续性危机。"
-answer: "The welfare state model faces a sustainability crisis when dealing with the fiscal pressures brought about by an ageing society."
-srsWords: "welfare" "state" "model" "face" "sustainability" "crisis" "dealing" "fiscal" "pressure" "age" "society"
+sentence: "修复性司法模式注重通过调解来弥合受害者与施害者之间的关系。"
+answer: "The restorative justice model focuses on using mediation to repair the relationship between victims and offenders."
+srsWords: "restorative" "justice" "model" "focus" "mediation" "repair" "relationship" "victim" "offender"
 
 [translation]
 text: "把下面的句子翻译成英文"
-sentence: "财富不平等与政治不平等之间的相互强化形成了民主失灵的恶性循环。"
-answer: "The mutual reinforcement between wealth inequality and political inequality forms a vicious cycle of democratic failure."
-srsWords: "mutual" "reinforcement" "wealth" "inequality" "political" "form" "vicious" "cycle" "democratic" "failure"
+sentence: "言论自由并不意味着可以散布仇恨言论或煽动暴力。"
+answer: "Freedom of speech does not mean that one can spread hate speech or incite violence."
+srsWords: "freedom" "speech" "spread" "hate" "incite" "violence"
 
 ---
-lessonTitle: "Lesson 20: The Future of Humanity"
-description: "Exploring transhumanism, existential risk and long-term thinking"
-icon: "🌌"
-color: "#4527A0"
+lessonTitle: "Lesson 8: Energy & Sustainability"
+description: "The future of energy and sustainable practices"
+icon: "⚡"
+color: "#1B5E20"
 ---
 
 [translation]
 text: "把下面的句子翻译成英文"
-sentence: "超人类主义设想通过技术手段从根本上增强人类的认知、身体和道德能力。"
-answer: "Transhumanism envisions fundamentally enhancing human cognitive, physical and moral capabilities through technological means."
-srsWords: "transhumanism" "envision" "fundamentally" "enhance" "human" "cognitive" "physical" "moral" "capability" "technological" "means"
+sentence: "向可再生能源的过渡需要大规模的基础设施投资。"
+answer: "The transition to renewable energy requires large-scale infrastructure investment."
+srsWords: "transition" "renewable" "energy" "require" "large-scale" "infrastructure" "investment"
 
 [translation]
 text: "把下面的句子翻译成英文"
-sentence: "存在性风险的研究要求我们以超越当代政治周期的长远视野来思考人类未来。"
-answer: "The study of existential risks requires us to think about humanity's future with a long-term vision that transcends contemporary political cycles."
-srsWords: "study" "existential" "risk" "require" "humanity" "future" "long-term" "vision" "transcend" "contemporary" "political" "cycle"
+sentence: "核能作为低碳能源的潜力在科学界存在分歧意见。"
+answer: "The potential of nuclear energy as a low-carbon energy source is a matter of divided opinion in the scientific community."
+srsWords: "potential" "nuclear" "energy" "low-carbon" "source" "divided" "opinion" "scientific" "community"
 
 [translation]
 text: "把下面的句子翻译成英文"
-sentence: "技术加速主义认为，解决人类问题的根本出路在于不断推进技术进步。"
-answer: "Techno-accelerationism holds that the fundamental solution to human problems lies in continuously advancing technological progress."
-srsWords: "techno-accelerationism" "hold" "fundamental" "solution" "human" "problem" "continuously" "advance" "technological" "progress"
+sentence: "能源效率的提升是减少碳排放最具成本效益的方式之一。"
+answer: "Improving energy efficiency is one of the most cost-effective ways to reduce carbon emissions."
+srsWords: "improve" "energy" "efficiency" "cost-effective" "reduce" "carbon" "emission"
 
 [translation]
 text: "把下面的句子翻译成英文"
-sentence: "长期主义伦理要求我们将未来世代的福祉纳入当代决策的考量之中。"
-answer: "Longtermist ethics requires us to incorporate the wellbeing of future generations into the considerations of contemporary decision-making."
-srsWords: "longtermist" "ethics" "require" "incorporate" "wellbeing" "future" "generation" "consideration" "contemporary" "decision-making"
+sentence: "这项技术能够将废弃物转化为可用的清洁能源。"
+answer: "This technology is able to convert waste into usable clean energy."
+srsWords: "technology" "convert" "waste" "usable" "clean" "energy"
 
 [translation]
 text: "把下面的句子翻译成英文"
-sentence: "意识上传的技术可能性引发了关于数字永生和人格同一性的深刻哲学问题。"
-answer: "The technical possibility of consciousness uploading raises profound philosophical questions about digital immortality and personal identity."
-srsWords: "technical" "possibility" "consciousness" "upload" "raise" "profound" "philosophical" "question" "digital" "immortality" "personal" "identity"
+sentence: "能源贫困问题在许多发展中国家依然十分严峻。"
+answer: "Energy poverty remains a very serious problem in many developing countries."
+srsWords: "energy" "poverty" "remains" "serious" "developing" "country"
 
 [translation]
 text: "把下面的句子翻译成英文"
-sentence: "有效利他主义运动试图将道德直觉与严格的证据推理相结合来最大化善的影响。"
-answer: "The effective altruism movement attempts to combine moral intuition with rigorous evidence-based reasoning to maximise positive impact."
-srsWords: "effective" "altruism" "movement" "attempt" "combine" "moral" "intuition" "rigorous" "evidence-based" "reasoning" "maximise" "positive" "impact"
+sentence: "储能技术的突破是大规模推广可再生能源的关键。"
+answer: "A breakthrough in energy storage technology is key to the large-scale deployment of renewable energy."
+srsWords: "breakthrough" "energy" "storage" "technology" "large-scale" "deployment" "renewable"
 
 [translation]
 text: "把下面的句子翻译成英文"
-sentence: "大过滤器假说试图解释为何高度发达的文明在宇宙中极为罕见。"
-answer: "The Great Filter hypothesis attempts to explain why highly advanced civilisations are extremely rare in the universe."
-srsWords: "Great" "Filter" "hypothesis" "attempt" "explain" "highly" "advanced" "civilisation" "extremely" "rare" "universe"
+sentence: "循环经济模式旨在最大限度地减少资源浪费。"
+answer: "The circular economy model aims to minimise resource waste to the greatest extent possible."
+srsWords: "circular" "economy" "model" "aim" "minimise" "resource" "waste" "extent"
 
 [translation]
 text: "把下面的句子翻译成英文"
-sentence: "人类世的概念标志着人类活动已成为塑造地球系统的主要地质力量。"
-answer: "The concept of the Anthropocene marks the fact that human activity has become the primary geological force shaping the Earth's systems."
-srsWords: "concept" "Anthropocene" "mark" "human" "activity" "primary" "geological" "force" "shape" "Earth" "system"
+sentence: "政府补贴在推动清洁能源行业发展方面发挥了关键作用。"
+answer: "Government subsidies have played a key role in driving the development of the clean energy industry."
+srsWords: "government" "subsidy" "play" "key" "role" "drive" "development" "clean" "industry"
+
+---
+lessonTitle: "Lesson 9: Migration & Identity"
+description: "Exploring migration, belonging and cultural adjustment"
+icon: "✈️"
+color: "#4E342E"
+---
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "移民往往面临着在原有文化身份和新文化之间寻求平衡的挑战。"
+answer: "Migrants often face the challenge of seeking a balance between their original cultural identity and the new culture."
+srsWords: "migrant" "face" "challenge" "seek" "balance" "original" "cultural" "identity"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "融合政策的成功与否取决于移民社区和接收社会双方的共同努力。"
+answer: "The success of integration policies depends on the joint efforts of both the migrant community and the receiving society."
+srsWords: "success" "integration" "policy" "depend" "joint" "effort" "migrant" "community" "receive" "society"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "文化冲击是许多新移民在适应新环境时普遍经历的现象。"
+answer: "Culture shock is a phenomenon commonly experienced by many new migrants when adapting to a new environment."
+srsWords: "culture" "shock" "phenomenon" "commonly" "experienced" "migrant" "adapt" "adaptation" "environment"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "跨国家庭在维系文化传承和适应当地社会之间承受着独特的压力。"
+answer: "Transnational families face unique pressures between maintaining cultural heritage and adapting to local society."
+srsWords: "transnational" "family" "unique" "pressure" "maintain" "cultural" "heritage" "adapt" "local" "society"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "对难民的人道主义援助应当优先考虑其尊严和基本权利。"
+answer: "Humanitarian aid to refugees should prioritise their dignity and basic rights."
+srsWords: "humanitarian" "aid" "refugee" "prioritise" "dignity" "basic" "right"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "劳工移民对许多发达国家的经济增长做出了不可忽视的贡献。"
+answer: "Labour migrants have made an undeniable contribution to the economic growth of many developed countries."
+srsWords: "labour" "migrant" "undeniable" "contribution" "economic" "growth" "developed" "country"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "移民政策的收紧引发了有关人道主义责任的激烈辩论。"
+answer: "The tightening of immigration policies has sparked fierce debate about humanitarian responsibilities."
+srsWords: "tighten" "immigration" "policy" "spark" "fierce" "debate" "humanitarian" "responsibility"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "归属感的缺失是许多移民长期面临的心理挑战。"
+answer: "The lack of a sense of belonging is a psychological challenge that many migrants face over the long term."
+srsWords: "lack" "sense" "belonging" "psychological" "challenge" "migrant" "long" "term"
+
+---
+lessonTitle: "Lesson 10: Future of Work"
+description: "Automation, skills and the evolving workplace"
+icon: "🚀"
+color: "#880E4F"
+---
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "人工智能和自动化将从根本上改变未来的就业格局。"
+answer: "Artificial intelligence and automation will fundamentally change the future employment landscape."
+srsWords: "artificial" "intelligence" "automation" "fundamentally" "change" "future" "employment" "landscape"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "终身学习的能力将成为未来职场中最关键的竞争优势。"
+answer: "The ability to engage in lifelong learning will become the most critical competitive advantage in the future workplace."
+srsWords: "ability" "engage" "lifelong" "learning" "critical" "competitive" "advantage" "workplace"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "零工经济的崛起正在挑战传统的雇佣关系模式。"
+answer: "The rise of the gig economy is challenging traditional models of employment relationships."
+srsWords: "rise" "gig" "economy" "challenging" "traditional" "model" "employment" "relationship"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "跨学科能力将比单一专业技能更受未来雇主的青睐。"
+answer: "Interdisciplinary competencies will be more valued by future employers than single professional skills."
+srsWords: "interdisciplinary" "competency" "value" "future" "employer" "professional" "skill"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "远程工作的普及重新定义了工作场所的边界与含义。"
+answer: "The widespread adoption of remote work has redefined the boundaries and meaning of the workplace."
+srsWords: "widespread" "adoption" "remote" "work" "redefine" "boundary" "meaning" "workplace"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "政府需要通过再培训项目帮助因自动化而失业的工人。"
+answer: "Governments need to help workers displaced by automation through retraining programmes."
+srsWords: "government" "worker" "displace" "automation" "retraining" "programme"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "创造力和批判性思维是机器难以取代的人类核心能力。"
+answer: "Creativity and critical thinking are core human capabilities that machines are unlikely to replace."
+srsWords: "creativity" "critical" "think" "core" "human" "capability" "machine" "unlikely" "replace"
+
+[translation]
+text: "把下面的句子翻译成英文"
+sentence: "企业文化的包容性对于吸引和留住多元化人才至关重要。"
+answer: "The inclusivity of corporate culture is crucial for attracting and retaining diverse talent."
+srsWords: "inclusivity" "corporate" "culture" "crucial" "attract" "retain" "diverse" "talent"
