@@ -2,12 +2,12 @@
 
 Same pattern as A1/A2 **中英翻译**:
 
-| Level | Course title (suggested) | Units | Lessons/unit | Sentences |
-|-------|--------------------------|-------|--------------|-----------|
-| B1 | B1 中英翻译 | 10 | 10 | 1000 |
-| B2 | B2 中英翻译 | 10 | 10 | 1000 |
-| C1 | C1 中英翻译 | 10 | 10 | 1000 |
-| C2 | C2 中英翻译 | 10 | 10 | 1000 |
+| Level | Course title (suggested) | Units | Lessons/unit | Questions/unit | Questions/course |
+|-------|--------------------------|-------|--------------|----------------|------------------|
+| B1 | B1 中英翻译 | 4 | 10 | 80 | 320 |
+| B2 | B2 中英翻译 | 4 | 10 | 80 | 320 |
+| C1 | C1 中英翻译 | 4 | 10 | 80 | 320 |
+| C2 | C2 中英翻译 | 4 | 10 | 80 | 320 |
 
 ## Unit themes
 
@@ -21,7 +21,7 @@ Same pattern as A1/A2 **中英翻译**:
 Courses live in the **database** as unit markdown (not static files in git). To load:
 
 1. **Create course** for each level (`zh` → `en`, level = B1/B2/C1/C2).
-2. For each of the 10 units, create a unit (question type **translation**) and paste the unit markdown into the editor / `/markdown` admin flow.
+2. For each of the 4 units, create a unit (question type **translation**) and paste the unit markdown into the editor / `/markdown` admin flow.
 3. Attach units to the course and publish.
 
 Generated unit markdown packs are produced offline (agent artifacts: `translation-courses/B1|B2|C1|C2/unit-XX.md`). Ask the agent for a re-export if you need the files again.
