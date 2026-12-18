@@ -1,5 +1,5 @@
 ---
-unitTitle: "Unit 3: 中英翻译"
+unitTitle: "Unit 3: Ontology, Language & Aesthetics"
 description: "Unit 3 — C2 Translation Practice"
 icon: "📕"
 color: "#F59E0B"

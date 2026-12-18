@@ -1,5 +1,5 @@
 ---
-unitTitle: "Unit 4: 中英翻译"
+unitTitle: "Unit 4: Philosophy, Art & Global Governance"
 description: "Unit 4 — C1 Translation Practice"
 icon: "📙"
 color: "#EC4899"

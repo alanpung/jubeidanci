@@ -1,5 +1,5 @@
 ---
-unitTitle: "Unit 2: 中英翻译"
+unitTitle: "Unit 2: Systems, Science & Critical Theory"
 description: "Unit 2 — C1 Translation Practice"
 icon: "📙"
 color: "#EC4899"

@@ -1,5 +1,5 @@
 ---
-unitTitle: "Unit 3: 中英翻译"
+unitTitle: "Unit 3: Science, Technology & Global Challenges"
 description: "Unit 3 — B2 Translation Practice"
 icon: "📘"
 color: "#8B5CF6"

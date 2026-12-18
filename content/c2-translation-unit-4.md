@@ -1,5 +1,5 @@
 ---
-unitTitle: "Unit 4: 中英翻译"
+unitTitle: "Unit 4: Normativity, Aesthetics & Mind"
 description: "Unit 4 — C2 Translation Practice"
 icon: "📕"
 color: "#F59E0B"
