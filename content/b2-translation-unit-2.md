@@ -1,5 +1,5 @@
 ---
-unitTitle: "Unit 2: 中英翻译"
+unitTitle: "Unit 2: Culture, Society & International Affairs"
 description: "Unit 2 — B2 Translation Practice"
 icon: "📘"
 color: "#8B5CF6"
