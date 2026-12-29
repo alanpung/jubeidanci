@@ -10,6 +10,8 @@ interface ExerciseResult {
   userAnswer: string;
   /** Translation-exercise score (0–100). Undefined for non-scored exercises. */
   score?: number;
+  /** Sentence-mode grading: which target words the learner used. */
+  targetWords?: { word: string; used: boolean }[];
 }
 
 interface UseLessonReturn {
@@ -23,7 +25,12 @@ interface UseLessonReturn {
    *  Translation free-navigation mode remember which cards were already opened
    *  so swiping back shows the answer instead of a blank input. */
   revealed: boolean[];
-  recordResult: (correct: boolean, userAnswer: string, score?: number) => void;
+  recordResult: (
+    correct: boolean,
+    userAnswer: string,
+    score?: number,
+    targetWords?: { word: string; used: boolean }[],
+  ) => void;
   revealCurrent: () => void;
   advance: () => void;
   /** Jump to an absolute exercise index; out-of-range (>= length) finishes. */
@@ -49,7 +56,12 @@ export function useLesson(exercises: Exercise[]): UseLessonReturn {
   // swipes back and forwards again) replaces the prior entry instead of
   // stacking duplicates — this is what keeps mistakeCount honest.
   const recordResult = useCallback(
-    (correct: boolean, userAnswer: string, score?: number) => {
+    (
+      correct: boolean,
+      userAnswer: string,
+      score?: number,
+      targetWords?: { word: string; used: boolean }[],
+    ) => {
       setResults((prev) => {
         const entry: ExerciseResult = {
           exerciseIndex: currentIndex,
@@ -57,6 +69,7 @@ export function useLesson(exercises: Exercise[]): UseLessonReturn {
           correct,
           userAnswer,
           score,
+          targetWords,
         };
         const existing = prev.findIndex((r) => r.exerciseIndex === currentIndex);
         if (existing >= 0) {

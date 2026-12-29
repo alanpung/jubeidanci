@@ -62,7 +62,12 @@ function renderStars(stars: 0 | 1 | 2 | 3): string {
 
 interface Props {
   exercise: TranslationExercise;
-  onResult: (correct: boolean, answer: string, score?: number) => void;
+  onResult: (
+    correct: boolean,
+    answer: string,
+    score?: number,
+    targetWords?: { word: string; used: boolean }[],
+  ) => void;
   onContinue: () => void;
   onPrev: () => void;
   canGoPrev: boolean;
@@ -114,6 +119,13 @@ export function Translation({
   level,
 }: Props) {
   const sentenceMode = isSentenceModeLevel(level);
+  // The target vocabulary for this exercise — the words the lesson is teaching.
+  // In sentence mode the grader checks these explicitly.
+  const targetWords = useMemo(() => {
+    const raw = exercise.srsWords;
+    const list = Array.isArray(raw) ? raw : raw ? [raw] : [];
+    return list.map((w) => w.toLowerCase().trim()).filter(Boolean);
+  }, [exercise.srsWords]);
   const [analysis, setAnalysis] = useState<SentenceAnalysisData | null>(null);
   const [submitted, setSubmitted] = useState(false);
   // Pre-submit hint toggle: reveals the Chinese gloss under every word box so
@@ -304,13 +316,18 @@ export function Translation({
     if (submitted) return;
     if (sentenceMode) {
       const typed = sentenceInput.trim();
-      const result = markTranslationSentence(typed, allAnswers);
+      const result = markTranslationSentence(typed, allAnswers, targetWords);
       setMarking(result);
       setSubmitted(true);
       // Drop focus so the global "Enter advances" handler (which ignores
       // events coming from an input) can pick up the next Enter.
       sentenceInputRef.current?.blur();
-      onResult(result.passed, typed || exercise.answer, result.score);
+      onResult(
+        result.passed,
+        typed || exercise.answer,
+        result.score,
+        result.targetWords?.map((t) => ({ word: t.word, used: t.used })),
+      );
       if (!exercise.noAudio?.includes("answer")) {
         play(exercise.answer, "en");
       }
@@ -328,6 +345,7 @@ export function Translation({
     submitted,
     sentenceMode,
     sentenceInput,
+    targetWords,
     userInputs,
     allAnswers,
     onResult,
@@ -624,10 +642,71 @@ export function Translation({
               aria-label="Type your English translation"
             />
 
-            {/* After submitting: the model answer, plus the learner's own
-                sentence with typos highlighted. */}
+            {/* After submitting: target-word checklist, model answer, and the
+                grammar issues the sentence triggered. */}
             {submitted && (
               <div className="mt-3 space-y-2">
+                {marking?.targetWords && marking.targetWords.length > 0 && (
+                  <div className="rounded-2xl border-2 border-sky-200 bg-sky-50/60 p-3 sm:p-4">
+                    <span className="mb-1.5 block text-[11px] font-bold uppercase tracking-wider text-sky-700">
+                      目标词汇 · {marking.targetWords.filter((t) => t.used).length}/
+                      {marking.targetWords.length} 已使用
+                    </span>
+                    <div className="flex flex-wrap gap-1.5">
+                      {marking.targetWords.map((t) => (
+                        <span
+                          key={t.word}
+                          className={`rounded-full border px-2.5 py-0.5 text-[11px] sm:text-xs font-semibold ${
+                            t.used
+                              ? "border-emerald-300 bg-emerald-100 text-emerald-800"
+                              : t.typo
+                                ? "border-amber-300 bg-amber-100 text-amber-800"
+                                : "border-rose-300 bg-rose-100 text-rose-800"
+                          }`}
+                          title={
+                            t.used
+                              ? `已使用：${t.matched ?? t.word}`
+                              : t.typo
+                                ? `拼写错误：${t.typo}`
+                                : "未使用"
+                          }
+                        >
+                          {t.used ? "✓ " : t.typo ? "✗ " : "✗ "}
+                          {t.word}
+                          {t.typo && (
+                            <span className="ml-1 font-normal opacity-70">
+                              ({t.typo})
+                            </span>
+                          )}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
+                {marking?.grammarIssues && marking.grammarIssues.length > 0 && (
+                  <div className="rounded-2xl border-2 border-rose-200 bg-rose-50/60 p-3 sm:p-4">
+                    <span className="mb-1.5 block text-[11px] font-bold uppercase tracking-wider text-rose-700">
+                      语法问题
+                    </span>
+                    <ul className="space-y-1">
+                      {marking.grammarIssues.map((g) => (
+                        <li
+                          key={g.id}
+                          className="text-xs sm:text-sm font-medium text-rose-900"
+                        >
+                          <span className="font-bold">{g.label}</span>
+                          {g.detail && (
+                            <span className="ml-1.5 text-rose-700">
+                              {g.detail}
+                            </span>
+                          )}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+
                 <div className="rounded-2xl border-2 border-emerald-200 bg-emerald-50/60 p-3 sm:p-4">
                   <span className="mb-1 block text-[11px] font-bold uppercase tracking-wider text-emerald-700">
                     Model answer
