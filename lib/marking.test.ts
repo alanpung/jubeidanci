@@ -1,6 +1,7 @@
 import { describe, expect, test } from "bun:test";
 import {
   markTranslation,
+  markTranslationSentence,
   scoreToQuality,
   PASS_LINE,
   type MarkingResult,
@@ -173,5 +174,116 @@ describe("markTranslation", () => {
     expect(r.deductions[0].kind).toBe("extra");
     expect(r.deductions[0].count).toBe(2);
     expect(r.deductions[0].points).toBe(24);
+  });
+});
+
+// ---------------------------------------------------------------------------
+// Sentence-mode grader (C1 / C2)
+//
+// Advanced translation has many acceptable wordings, so the grader scores on
+// meaning coverage rather than exact words: a faithful paraphrase must pass,
+// an answer that drops most of the content must fail, and an unrelated
+// sentence must score near zero.
+// ---------------------------------------------------------------------------
+
+describe("markTranslationSentence (C1/C2 sentence mode)", () => {
+  const MODEL =
+    "The study integrates quantitative, qualitative and ethnographic data through triangulation to enhance the validity of its conclusions.";
+
+  test("an exact answer scores 100 with no deductions", () => {
+    const r = markTranslationSentence(MODEL, [MODEL]);
+    expect(r.score).toBe(100);
+    expect(r.passed).toBe(true);
+    expect(r.deductions).toEqual([]);
+  });
+
+  test("a faithful paraphrase passes even when it swaps words the synonym list does not know", () => {
+    const r = markTranslationSentence(
+      "The study combines quantitative, qualitative and ethnographic data through triangulation to improve the validity of its conclusions.",
+      [MODEL],
+    );
+    expect(r.passed).toBe(true);
+    expect(r.score).toBeGreaterThanOrEqual(90);
+  });
+
+  test("a heavily reworded but complete translation still passes", () => {
+    const r = markTranslationSentence(
+      "By means of triangulation, the study brings together quantitative, qualitative and ethnographic data so as to strengthen the validity of its conclusions.",
+      [MODEL],
+    );
+    expect(r.passed).toBe(true);
+    expect(r.score).toBeGreaterThanOrEqual(85);
+  });
+
+  test("a fronted adverbial (word-order change) is not treated as an error", () => {
+    const r = markTranslationSentence(
+      "Through triangulation, the study integrates quantitative, qualitative and ethnographic data to enhance the validity of its conclusions.",
+      [MODEL],
+    );
+    expect(r.passed).toBe(true);
+    expect(r.score).toBeGreaterThanOrEqual(85);
+  });
+
+  test("an answer covering only half the content fails", () => {
+    const r = markTranslationSentence(
+      "The study integrates quantitative and qualitative data.",
+      [MODEL],
+    );
+    expect(r.passed).toBe(false);
+    expect(r.score).toBeLessThan(PASS_LINE);
+  });
+
+  test("an unrelated sentence scores near zero", () => {
+    const r = markTranslationSentence(
+      "The weather in Beijing is very nice today and I like it.",
+      [MODEL],
+    );
+    expect(r.passed).toBe(false);
+    expect(r.score).toBeLessThan(50);
+  });
+
+  test("empty input scores 0 and fails", () => {
+    const r = markTranslationSentence("", [MODEL]);
+    expect(r.score).toBe(0);
+    expect(r.passed).toBe(false);
+    expect(r.slots).toEqual([]);
+  });
+
+  test("sentence mode never emits per-word slots", () => {
+    const r = markTranslationSentence(MODEL, [MODEL]);
+    expect(r.slots).toEqual([]);
+  });
+
+  test("a single typo costs only a few points", () => {
+    const r = markTranslationSentence(
+      "The study integrates quantitative, qualititive and ethnographic data through triangulation to enhance the validity of its conclusions.",
+      [MODEL],
+    );
+    expect(r.passed).toBe(true);
+    expect(r.score).toBeGreaterThanOrEqual(90);
+  });
+
+  test("picks the best-matching accepted answer", () => {
+    const r = markTranslationSentence(
+      "Pluralism recognises irreducible conflicts between values.",
+      [
+        "The weather is nice today.",
+        "Pluralism acknowledges irreducible conflicts between values.",
+      ],
+    );
+    expect(r.passed).toBe(true);
+  });
+
+  test("short sentences are graded the same way", () => {
+    const good = markTranslationSentence(
+      "Liberty is the absence of arbitrary interference.",
+      ["Liberty is absence of arbitrary interference."],
+    );
+    expect(good.passed).toBe(true);
+    const bad = markTranslationSentence(
+      "The government passed a new tax law last week.",
+      ["Liberty is absence of arbitrary interference."],
+    );
+    expect(bad.passed).toBe(false);
   });
 });

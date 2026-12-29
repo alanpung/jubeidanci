@@ -540,3 +540,241 @@ export function markWriting(
     deductions,
   };
 }
+
+// ---------------------------------------------------------------------------
+// Sentence-mode translation grading (C1 / C2)
+// ---------------------------------------------------------------------------
+//
+// At C1/C2 the learner types the whole English sentence into one box, so the
+// per-word-box grader above is the wrong tool: it charges "extra" for every
+// word that is not in the model answer, which is exactly what a legitimate
+// paraphrase is made of. An advanced translation almost never has one right
+// wording — "The study integrates quantitative, qualitative and ethnographic
+// data through triangulation" can be rendered faithfully in a dozen ways.
+//
+// The rubric here therefore flips from "did you reproduce the model's words"
+// to "did you cover the model's ideas, and is your English sound":
+//
+//   - coverage  : how much of the model answer's content the learner actually
+//                 expressed — measured with the same synonym/lemma-aware
+//                 matching (`isEquivalentToken`), but scored as a *ratio* so
+//                 a paraphrase that drops nothing is not punished for wording.
+//   - order     : a light word-order penalty, capped, only when the learner
+//                 used exactly as many words as the model (so omissions do not
+//                 cascade into phantom scramble penalties).
+//   - typo      : spelling / inflection slips, same idea as the strict grader.
+//
+// "extra" is deliberately free: adding a synonym, an article or a phrase the
+// model did not use is never an error when the meaning is covered. That is the
+// whole point of sentence mode.
+
+export const SENTENCE_RULES = {
+  /** Points lost per fraction of model content that is missing (max 60). */
+  coverage: { cap: 60 },
+  /** Word-order slips (only when word counts match). */
+  displaced: { per: 2, cap: 10, label: "词序错位" },
+  /** Spelling / morphology slips. */
+  typo: { per: 3, cap: 12, label: "拼写/形态" },
+} as const;
+
+/**
+ * Function words that carry no topic meaning. Coverage is measured over the
+ * *content* words only — otherwise any English sentence would "cover" a third
+ * of the model just by containing "the", "of" and "to", and an unrelated
+ * answer would score like a partial paraphrase.
+ */
+const STOPWORDS = new Set([
+  "a", "an", "the", "of", "to", "in", "on", "at", "by", "for", "with", "from",
+  "as", "and", "or", "but", "nor", "so", "yet", "that", "this", "these",
+  "those", "it", "its", "is", "are", "was", "were", "be", "been", "being",
+  "am", "do", "does", "did", "has", "have", "had", "will", "would", "shall",
+  "should", "can", "could", "may", "might", "must", "not", "no", "than",
+  "then", "there", "their", "they", "them", "he", "she", "his", "her", "him",
+  "we", "our", "us", "you", "your", "i", "my", "me", "which", "who", "whom",
+  "whose", "what", "when", "where", "why", "how", "if", "into", "onto", "upon",
+  "about", "over", "under", "between", "through", "during", "before", "after",
+  "above", "below", "up", "down", "out", "off", "again", "further", "once",
+  "here", "all", "any", "both", "each", "few", "more", "most", "other", "some",
+  "such", "only", "own", "same", "too", "very", "just", "also", "while",
+  "because", "although", "though", "since", "until", "unless", "whether",
+  "either", "neither", "per", "via", "etc",
+]);
+
+function isContentWord(token: string): boolean {
+  const n = normalize(token).replace(/[^a-z0-9'-]/g, "");
+  return n.length > 1 && !STOPWORDS.has(n);
+}
+
+/**
+ * Grade a full typed sentence against one or more acceptable model answers.
+ *
+ * Returns the same `MarkingResult` shape as `markTranslation` so the exercise
+ * UI, the lesson pipeline and the SRS quality mapping all keep working
+ * unchanged. `slots` is empty (there are no per-word boxes in sentence mode);
+ * `userTokens` carries the learner's own tokens with their states so a
+ * highlighter can still mark typos.
+ */
+export function markTranslationSentence(
+  userText: string,
+  acceptedAnswers: string[],
+): MarkingResult {
+  const userTokens = tokenize(userText);
+
+  // Nothing typed at all → total fail.
+  if (userTokens.length === 0) {
+    return {
+      score: 0,
+      slots: [],
+      userTokens: [],
+      ...deriveBand(0),
+      deductions: [],
+    };
+  }
+
+  // Grade against the best of the accepted answers — a paraphrase may match
+  // one alternative far better than the primary, and the learner should get
+  // credit for whichever is closest.
+  let best: MarkingResult | null = null;
+  for (const answer of acceptedAnswers) {
+    const candidate = gradeSentenceAgainst(userTokens, answer);
+    if (!best || candidate.score > best.score) best = candidate;
+  }
+  if (!best) {
+    return {
+      score: 0,
+      slots: [],
+      userTokens: userTokens.map((token) => ({ token, state: "blank" as UserTokenState })),
+      ...deriveBand(0),
+      deductions: [],
+    };
+  }
+  return best;
+}
+
+/** Grade one learner sentence against a single model answer. */
+function gradeSentenceAgainst(
+  userTokens: string[],
+  modelAnswer: string,
+): MarkingResult {
+  const modelTokens = tokenize(modelAnswer);
+
+  // Re-use the shared alignment to find which model words are covered. We only
+  // read the aggregate counts; the per-slot states are irrelevant here.
+  const a = alignTokens(userTokens, [modelAnswer]);
+
+  // Coverage is measured over the model's CONTENT words only. Function words
+  // ("the", "of", "to", …) are shared by almost every English sentence, so
+  // counting them would let an unrelated answer look like a partial paraphrase.
+  const contentModelTokens = modelTokens.filter(isContentWord);
+  const modelCount = Math.max(1, contentModelTokens.length);
+
+  // How many of those content words did the learner express? We count the
+  // covered ones by re-checking each model content token against the learner's
+  // tokens with the same synonym/lemma-aware equivalence the aligner uses, so
+  // the number is independent of position and of any extra paraphrase words.
+  const userNormalized = userTokens.map((t) => t);
+  let covered = 0;
+  const usedUserForCoverage = new Array<boolean>(userTokens.length).fill(false);
+  for (const modelTok of contentModelTokens) {
+    for (let j = 0; j < userNormalized.length; j++) {
+      if (usedUserForCoverage[j]) continue;
+      const u = userNormalized[j];
+      const equivalent = isEquivalentToken(u, modelTok);
+      const closeEnough = charSim(u, modelTok) >= 0.72;
+      if (equivalent || closeEnough) {
+        usedUserForCoverage[j] = true;
+        covered++;
+        break;
+      }
+    }
+  }
+  const coverage = Math.min(1, covered / modelCount);
+
+  // Coverage curve. A faithful paraphrase routinely swaps a couple of words for
+  // synonyms the dictionary does not know ("integrates" → "combines"), so a
+  // small proportional gap is free. Beyond that the penalty grows with the
+  // missing fraction: a genuine paraphrase of the whole sentence stays in the
+  // 90s, while an answer that only covers half the ideas falls below the pass
+  // line.
+  const FREE_MISSING_RATIO = 0.1; // tolerate ~1 in 10 content words reworded
+  const missingCount = Math.max(0, modelCount - covered);
+  const freeWords = Math.max(1, Math.round(modelCount * FREE_MISSING_RATIO));
+  const chargeableMissing = Math.max(0, missingCount - freeWords);
+  // Squaring the chargeable share makes a small gap cheap and a large one
+  // expensive — the difference between "swapped two synonyms" and "wrote half
+  // the sentence".
+  const chargeableShare = chargeableMissing / Math.max(1, modelCount);
+  const coveragePenalty = Math.min(
+    SENTENCE_RULES.coverage.cap,
+    Math.round(Math.pow(chargeableShare, 1.5) * SENTENCE_RULES.coverage.cap * 2.2),
+  );
+
+  // Word order: at C1/C2 a fronted adverbial ("Through triangulation, the study
+  // …") is a stylistic choice, not an error, so the penalty is light and only
+  // applies when the learner used the same number of words as the model.
+  const userContentCount = userTokens.filter(isContentWord).length;
+  const countsEqual = userContentCount === modelCount;
+  const displacedPenalty = countsEqual
+    ? Math.min(
+        SENTENCE_RULES.displaced.cap,
+        a.displacedCount * SENTENCE_RULES.displaced.per,
+      )
+    : 0;
+
+  const typoPenalty = Math.min(
+    SENTENCE_RULES.typo.cap,
+    a.typoCount * SENTENCE_RULES.typo.per,
+  );
+
+  const score = Math.max(
+    0,
+    100 - (coveragePenalty + displacedPenalty + typoPenalty),
+  );
+
+  const deductions: MarkingDeduction[] = [];
+  if (coveragePenalty > 0) {
+    deductions.push({
+      kind: "missing",
+      label: "内容覆盖不足",
+      count: Math.max(0, modelCount - covered),
+      points: coveragePenalty,
+    });
+  }
+  if (displacedPenalty > 0) {
+    deductions.push({
+      kind: "displaced",
+      label: SENTENCE_RULES.displaced.label,
+      count: a.displacedCount,
+      points: displacedPenalty,
+    });
+  }
+  if (typoPenalty > 0) {
+    deductions.push({
+      kind: "typo",
+      label: SENTENCE_RULES.typo.label,
+      count: a.typoCount,
+      points: typoPenalty,
+    });
+  }
+
+  // Sentence mode has no per-word boxes, so `slots` stays empty. The learner's
+  // own tokens keep their states so a highlighter can still mark typos, while
+  // "extra" words (legitimate paraphrase) are neutralised to "hit" — they are
+  // never an error in this mode.
+  const userTokensReported = a.reportUserTokens().map((u) => ({
+    token: u.token,
+    state:
+      u.state === "extra" || u.state === "moved"
+        ? ("hit" as UserTokenState)
+        : u.state,
+  }));
+
+  return {
+    score,
+    slots: [],
+    userTokens: userTokensReported,
+    ...deriveBand(score),
+    deductions,
+  };
+}
+

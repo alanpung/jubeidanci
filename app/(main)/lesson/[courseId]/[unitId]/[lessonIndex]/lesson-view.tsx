@@ -35,6 +35,8 @@ interface LessonViewProps {
   targetLanguage: string;
   /** Course name for the breadcrumb; omitted for standalone units. */
   courseTitle?: string | null;
+  /** CEFR level (e.g. "C1") — C1/C2 switch translation to sentence mode. */
+  level?: string | null;
 }
 
 export function LessonView({
@@ -48,6 +50,7 @@ export function LessonView({
   unitTitle,
   targetLanguage,
   courseTitle,
+  level,
 }: LessonViewProps) {
   const router = useRouter();
   const [showComplete, setShowComplete] = useState(false);
@@ -237,6 +240,7 @@ export function LessonView({
           totalExercises={totalExercises}
           direction={direction}
           language={targetLanguage}
+          level={level}
         />
       )}
 
@@ -259,6 +263,7 @@ function ExerciseRenderer({
   totalExercises,
   direction,
   language,
+  level,
 }: {
   exercise: Exercise;
   onResult: (correct: boolean, answer: string, score?: number) => void;
@@ -269,6 +274,7 @@ function ExerciseRenderer({
   totalExercises?: number;
   direction?: "forward" | "backward" | null;
   language: string;
+  level?: string | null;
 }) {
   const parsed = exerciseSchema.safeParse(exercise);
   if (!parsed.success) {
@@ -299,6 +305,7 @@ function ExerciseRenderer({
           totalExercises={totalExercises ?? 1}
           direction={direction ?? null}
           language={language}
+          level={level}
         />
       );
     case "writing":
