@@ -32,6 +32,12 @@ interface CompleteLessonInput {
     userAnswer: string;
     /** Translation score (0–100); absent for non-scored exercises. */
     score?: number;
+    /**
+     * Sentence-mode grading: which target words the learner actually used.
+     * Lets each word in the sentence get its own SM-2 quality instead of one
+     * blanket quality for the whole sentence.
+     */
+    targetWords?: { word: string; used: boolean }[];
   }[];
   mistakeCount: number;
 }
@@ -95,11 +101,26 @@ export async function completeLesson(input: CompleteLessonInput) {
       if (words.length === 0) zeroWordExercises++;
       // Translation exercises ship a whole-sentence score; convert it to an
       // SM-2 quality so each word in the sentence is graded, not just marked
-      // right/wrong. Other exercise types leave `quality` undefined and fall
-      // back to the binary path in recordWordPracticeBatch.
-      const quality =
+      // right/wrong. When the result also carries per-target-word usage, use
+      // that: a word the learner actually produced gets the sentence quality,
+      // a word they missed gets a failed quality — so the SRS schedule follows
+      // the vocabulary the learner really knows.
+      const sentenceQuality =
         result.score !== undefined ? scoreToQuality(result.score) : undefined;
+      const targetMap = new Map<string, boolean>();
+      if (result.targetWords) {
+        for (const t of result.targetWords) {
+          targetMap.set(t.word.toLowerCase().trim(), t.used);
+        }
+      }
       for (const w of words) {
+        let quality = sentenceQuality;
+        if (sentenceQuality !== undefined && targetMap.size > 0) {
+          const key = w.toLowerCase().trim();
+          if (targetMap.has(key)) {
+            quality = targetMap.get(key) ? sentenceQuality : 1;
+          }
+        }
         practicesToRecord.push({ word: w, correct: result.correct, quality });
       }
     }
