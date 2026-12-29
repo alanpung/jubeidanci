@@ -53,13 +53,15 @@ export function UnitCard({
     ? ` (${srsWordCount.toLocaleString("en-US")} words)`
     : "";
   const heading = (
-    <h3 className="min-w-0 flex-1 truncate text-sm font-bold text-lingo-text">
+    <h3 className="min-w-0 flex-1 truncate text-base font-bold text-lingo-text sm:text-lg">
       {showNumber && (
         <span className="text-lingo-text-light">Unit {unitNumber}: </span>
       )}
       {titleWithoutLabel}
       {wordSuffix && (
-        <span className="font-semibold text-lingo-text-light">{wordSuffix}</span>
+        <span className="text-sm font-semibold text-lingo-text-light sm:text-base">
+          {wordSuffix}
+        </span>
       )}
     </h3>
   );
