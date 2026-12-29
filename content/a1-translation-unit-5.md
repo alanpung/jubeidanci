@@ -1,8 +1,8 @@
 ---
-unitTitle: "Unit 5: People, Relationships, Nature & Environment"
+unitTitle: "Unit 5: 交通、旅行与问路"
 description: "A1 Translation Practice"
-icon: "🤝"
-color: "#EC4899"
+icon: "🚌"
+color: "#10B981"
 targetLanguage: "en"
 sourceLanguage: "zh"
 level: "A1"
@@ -10,1563 +10,781 @@ courseId: "a1-translation"
 questionType: "translation"
 ---
 
-
 ---
-lessonTitle: "Lesson 1: Friends"
-description: "Translate A1 sentences about Friends"
-icon: "🤝"
-color: "#EC4899"
----
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "他是我的朋友。"
-answer: "He is my friend."
-acceptAlso: "He is a friend of mine."
-srsWords: "friend"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我们认识很久。"
-answer: "We have known each other long."
-acceptAlso: "We are old friends."
-srsWords: "known" "long"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "请介绍你的朋友。"
-answer: "Please introduce your friend."
-acceptAlso: "Introduce your friend, please."
-srsWords: "please" "introduce" "friend"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "朋友来家里。"
-answer: "A friend came over."
-acceptAlso: "A friend visited."
-srsWords: "friend" "come"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我们去看电影。"
-answer: "We went to a movie."
-acceptAlso: "We saw a film."
-srsWords: "go" "movie"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "她很可靠。"
-answer: "She is reliable."
-acceptAlso: "She is trustworthy."
-srsWords: "reliable"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我信任他。"
-answer: "I trust him."
-acceptAlso: "I have faith in him."
-srsWords: "trust"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "朋友之间要诚实。"
-answer: "Friends should be honest."
-acceptAlso: "Be honest with friends."
-srsWords: "friend" "honest"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我们常联系。"
-answer: "We keep in touch."
-acceptAlso: "We stay in contact."
-srsWords: "keep" "touch"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "谢谢你，朋友。"
-answer: "Thank you, friend."
-acceptAlso: "Thanks, my friend."
-srsWords: "thank" "friend"
-
-
----
-lessonTitle: "Lesson 2: Family Members"
-description: "Translate A1 sentences about Family Members"
-icon: "👨‍👩‍👧"
-color: "#EC4899"
+lessonTitle: "Lesson 1: 乘公交车"
+description: "Translate A1 sentences about By Bus"
+icon: "🚌"
+color: "#10B981"
 ---
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "这是我的姐姐。"
-answer: "This is my older sister."
-acceptAlso: "This is my sister."
-srsWords: "old" "sister"
+text: "把下面的句子翻译成英文"
+sentence: "我坐公交车上学。"
+answer: "I take the bus to school."
+acceptAlso: "I go to school by bus."
+srsWords: "take" "bus" "school"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "弟弟在上学。"
-answer: "My younger brother is at school."
-acceptAlso: "My brother is in school."
-srsWords: "young" "brother" "school"
+text: "把下面的句子翻译成英文"
+sentence: "公交车晚点了。"
+answer: "The bus is late."
+acceptAlso: "The bus is delayed."
+srsWords: "bus" "late"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "祖父母住乡下。"
-answer: "Grandparents live in the countryside."
-acceptAlso: "Grandparents live rural."
-srsWords: "grandparent" "live" "countryside"
+text: "把下面的句子翻译成英文"
+sentence: "下一班几点来？"
+answer: "When does the next one come."
+acceptAlso: "When is the next bus?"
+srsWords: "next" "one" "come"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "叔叔来了。"
-answer: "Uncle came."
-acceptAlso: "My uncle visited."
-srsWords: "uncle" "come"
+text: "把下面的句子翻译成英文"
+sentence: "请在前一站下车。"
+answer: "Please get off at the stop before."
+acceptAlso: "Get off one stop early."
+srsWords: "please" "get" "stop"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "表妹很可爱。"
-answer: "My cousin is cute."
-acceptAlso: "My cousin is lovely."
-srsWords: "cousin" "cute"
+text: "把下面的句子翻译成英文"
+sentence: "车费是两元。"
+answer: "The fare is two yuan."
+acceptAlso: "The ticket is two yuan."
+srsWords: "fare" "two" "yuan"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我们全家合影。"
-answer: "We took a family photo."
-acceptAlso: "We posed as a family."
-srsWords: "take" "family" "photo"
+text: "把下面的句子翻译成英文"
+sentence: "我错过了公交车。"
+answer: "I missed the bus."
+acceptAlso: "I didn't catch the bus."
+srsWords: "miss" "bus"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "家和万事兴。"
-answer: "Harmony at home brings success."
-acceptAlso: "Family peace matters."
-srsWords: "harmony" "home" "bring" "success"
+text: "把下面的句子翻译成英文"
+sentence: "请让一让。"
+answer: "Please make way."
+acceptAlso: "Move aside, please."
+srsWords: "please" "make" "way"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "他像他爸爸。"
-answer: "He looks like his father."
-acceptAlso: "He takes after his dad."
-srsWords: "look" "like" "father"
+text: "把下面的句子翻译成英文"
+sentence: "公交车很挤。"
+answer: "The bus is crowded."
+acceptAlso: "The bus is full."
+srsWords: "bus" "crowded"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "妈妈做饭香。"
-answer: "Mom cooks delicious food."
-acceptAlso: "Mother's food is tasty."
-srsWords: "mom" "cook" "delicious" "food"
+text: "把下面的句子翻译成英文"
+sentence: "到站请提醒我。"
+answer: "Please remind me when we arrive."
+acceptAlso: "Tell me when we get there."
+srsWords: "please" "remind" "arrive"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "家人最重要。"
-answer: "Family is the most important."
-acceptAlso: "Family comes first."
-srsWords: "family" "important"
-
-
----
-lessonTitle: "Lesson 3: Neighbors"
-description: "Translate A1 sentences about Neighbors"
-icon: "🏘️"
-color: "#EC4899"
----
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "邻居很友好。"
-answer: "The neighbor is friendly."
-acceptAlso: "The neighbour is kind."
-srsWords: "neighbor" "friendly"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我们互相帮助。"
-answer: "We help each other."
-acceptAlso: "We assist one another."
-srsWords: "help"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "借我一杯糖。"
-answer: "Borrow a cup of sugar."
-acceptAlso: "Lend me some sugar."
-srsWords: "borrow" "cup" "sugar"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "太吵了。"
-answer: "It is too noisy."
-acceptAlso: "It is loud."
-srsWords: "noisy"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "新搬来的。"
-answer: "Recently moved in."
-acceptAlso: "Newly arrived."
-srsWords: "recently" "move"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "请小声点。"
-answer: "Please be quieter."
-acceptAlso: "Lower your voice."
-srsWords: "please" "quiet"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "邮包在你那。"
-answer: "The parcel is with you."
-acceptAlso: "Your package is here."
-srsWords: "parcel"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "门铃响了。"
-answer: "The doorbell rang."
-acceptAlso: "Someone rang."
-srsWords: "doorbell" "ring"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我们打招呼。"
-answer: "We say hello."
-acceptAlso: "We greet each other."
-srsWords: "say" "hello"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "好邻居是福。"
-answer: "A good neighbor is a blessing."
-acceptAlso: "Good neighbours are lucky."
-srsWords: "good" "neighbor" "blessing"
+text: "把下面的句子翻译成英文"
+sentence: "我换乘地铁。"
+answer: "I transfer to the subway."
+acceptAlso: "I change to the metro."
+srsWords: "transfer" "subway"
 
 
 ---
-lessonTitle: "Lesson 4: Meeting People"
-description: "Translate A1 sentences about Meeting People"
-icon: "🙋"
-color: "#EC4899"
+lessonTitle: "Lesson 2: 乘火车"
+description: "Translate A1 sentences about By Train"
+icon: "🚆"
+color: "#10B981"
 ---
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "很高兴认识你。"
-answer: "Nice to meet you."
-acceptAlso: "Pleased to meet you."
-srsWords: "nice" "meet"
+text: "把下面的句子翻译成英文"
+sentence: "火车很快。"
+answer: "The train is fast."
+acceptAlso: "The train is quick."
+srsWords: "train" "fast"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "你叫什么名字？"
-answer: "What is your name."
-acceptAlso: "May I know your name?"
-srsWords: "name"
+text: "把下面的句子翻译成英文"
+sentence: "我在火车站等。"
+answer: "I am waiting at the train station."
+acceptAlso: "I wait at the railway station."
+srsWords: "wait" "train" "station"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我是新来的。"
-answer: "I am new here."
-acceptAlso: "I just arrived."
-srsWords: "new"
+text: "把下面的句子翻译成英文"
+sentence: "几点发车？"
+answer: "What time does it depart."
+acceptAlso: "When does it leave?"
+srsWords: "time" "depart"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "请坐。"
-answer: "Please sit down."
-acceptAlso: "Have a seat."
-srsWords: "please" "sit"
+text: "把下面的句子翻译成英文"
+sentence: "我要去北京。"
+answer: "I am going to Beijing."
+acceptAlso: "I want to go to Beijing."
+srsWords: "going" "beijing"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "喝点什么？"
-answer: "Something to drink."
-acceptAlso: "Want a drink?"
-srsWords: "something" "drink"
+text: "把下面的句子翻译成英文"
+sentence: "请给我一张票。"
+answer: "Please give me a ticket."
+acceptAlso: "A ticket, please."
+srsWords: "please" "give" "ticket"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "你从哪来？"
-answer: "Where are you from."
-acceptAlso: "Where do you come from?"
-srsWords: "where" "are" "you" "from"
+text: "把下面的句子翻译成英文"
+sentence: "座位是靠窗的。"
+answer: "The seat is by the window."
+acceptAlso: "I have a window seat."
+srsWords: "seat" "window"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我们加个微信。"
-answer: "Let us add WeChat."
-acceptAlso: "Exchange contacts."
-srsWords: "let" "add" "wechat"
+text: "把下面的句子翻译成英文"
+sentence: "火车晚点了。"
+answer: "The train is delayed."
+acceptAlso: "The train is late."
+srsWords: "train" "delay"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "保持联系。"
-answer: "Stay in touch."
-acceptAlso: "Keep in contact."
-srsWords: "stay" "touch"
+text: "把下面的句子翻译成英文"
+sentence: "行李放在哪里？"
+answer: "Where do I put the luggage."
+acceptAlso: "Where does the bag go?"
+srsWords: "put" "luggage"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "改天再聊。"
-answer: "Talk again another day."
-acceptAlso: "Catch up later."
-srsWords: "talk" "day"
+text: "把下面的句子翻译成英文"
+sentence: "请对号入座。"
+answer: "Please sit in your assigned seat."
+acceptAlso: "Take your assigned seat."
+srsWords: "please" "sit" "assign" "seat"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "今天很愉快。"
-answer: "It was pleasant today."
-acceptAlso: "I enjoyed today."
-srsWords: "pleasant"
-
-
----
-lessonTitle: "Lesson 5: Invitations"
-description: "Translate A1 sentences about Invitations"
-icon: "💌"
-color: "#EC4899"
----
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "请来我家。"
-answer: "Please come to my house."
-acceptAlso: "Come over to mine."
-srsWords: "please" "come" "house"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "你周末有空吗？"
-answer: "Are you free this weekend."
-acceptAlso: "Are you available this weekend?"
-srsWords: "free" "weekend"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "派对周六。"
-answer: "The party is Saturday."
-acceptAlso: "The party is on Saturday."
-srsWords: "party" "saturday"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "请带上朋友。"
-answer: "Please bring a friend."
-acceptAlso: "Bring a friend along."
-srsWords: "please" "bring" "friend"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我接受邀请。"
-answer: "I accept the invitation."
-acceptAlso: "I accept."
-srsWords: "accept" "invitation"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "抱歉不能来。"
-answer: "Sorry I cannot come."
-acceptAlso: "Sorry, I can't make it."
-srsWords: "sorry" "cannot" "come"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "请回复。"
-answer: "Please reply."
-acceptAlso: "RSVP, please."
-srsWords: "please" "reply"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "地点发你。"
-answer: "I sent you the location."
-acceptAlso: "I texted the place."
-srsWords: "send" "location"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "期待见面。"
-answer: "Looking forward to meeting."
-acceptAlso: "Can't wait to see you."
-srsWords: "look" "forward" "meeting"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "欢迎光临。"
-answer: "Welcome."
-acceptAlso: "You are welcome."
-srsWords: "welcome"
+text: "把下面的句子翻译成英文"
+sentence: "我们到站了。"
+answer: "We have arrived."
+acceptAlso: "We are at the station."
+srsWords: "arrive"
 
 
 ---
-lessonTitle: "Lesson 6: Birthdays"
-description: "Translate A1 sentences about Birthdays"
-icon: "🎂"
-color: "#EC4899"
+lessonTitle: "Lesson 3: 乘出租车/汽车"
+description: "Translate A1 sentences about By Taxi / Car"
+icon: "🚕"
+color: "#10B981"
 ---
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "生日快乐！"
-answer: "Happy birthday."
-acceptAlso: "Many happy returns."
-srsWords: "happy" "birthday"
+text: "把下面的句子翻译成英文"
+sentence: "请打车去机场。"
+answer: "Please take a taxi to the airport."
+acceptAlso: "Get a cab to the airport."
+srsWords: "please" "take" "taxi" "airport"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "这是你的礼物。"
-answer: "This is your gift."
-acceptAlso: "Here is your present."
-srsWords: "gift"
+text: "把下面的句子翻译成英文"
+sentence: "司机开得很快。"
+answer: "The driver is driving fast."
+acceptAlso: "The cabbie drives quickly."
+srsWords: "driver" "drive" "fast"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "许个愿吧。"
-answer: "Make a wish."
-acceptAlso: "Wish something."
-srsWords: "make" "wish"
+text: "把下面的句子翻译成英文"
+sentence: "请在这里停。"
+answer: "Please stop here."
+acceptAlso: "Pull over here."
+srsWords: "please" "stop"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我们一起唱。"
-answer: "Let us sing together."
-acceptAlso: "Let's sing."
-srsWords: "let" "sing" "together"
+text: "把下面的句子翻译成英文"
+sentence: "到目的地了。"
+answer: "We have reached the destination."
+acceptAlso: "We are at the destination."
+srsWords: "reach" "destination"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "蛋糕真好吃。"
-answer: "The cake is delicious."
-acceptAlso: "The cake tastes great."
-srsWords: "cake" "delicious"
+text: "把下面的句子翻译成英文"
+sentence: "多少钱车费？"
+answer: "How much is the fare."
+acceptAlso: "What is the taxi fare?"
+srsWords: "fare"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "你几岁？"
-answer: "How old are you."
-acceptAlso: "What is your age?"
-srsWords: "old"
+text: "把下面的句子翻译成英文"
+sentence: "请系好安全带。"
+answer: "Please fasten your seat belt."
+acceptAlso: "Buckle up, please."
+srsWords: "please" "fasten" "seat" "belt"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "吹蜡烛。"
-answer: "Blow out the candles."
-acceptAlso: "Blow the candles."
-srsWords: "blow" "candle"
+text: "把下面的句子翻译成英文"
+sentence: "我迷路了。"
+answer: "I am lost."
+acceptAlso: "I lost my way."
+srsWords: "lost"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "谢谢你来。"
-answer: "Thank you for coming."
-acceptAlso: "Thanks for showing up."
-srsWords: "thank" "coming"
+text: "把下面的句子翻译成英文"
+sentence: "请把空调关小。"
+answer: "Please turn the AC down."
+acceptAlso: "Lower the air conditioning."
+srsWords: "please" "turn" "ac"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "下次我请你。"
-answer: "Next time it is my treat."
-acceptAlso: "I'll host next time."
-srsWords: "next" "time" "treat"
+text: "把下面的句子翻译成英文"
+sentence: "走高速吧。"
+answer: "Let us take the highway."
+acceptAlso: "Take the expressway."
+srsWords: "let" "take" "highway"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "记忆美好。"
-answer: "The memory is sweet."
-acceptAlso: "Good memories."
-srsWords: "memory" "sweet"
+text: "把下面的句子翻译成英文"
+sentence: "红灯停。"
+answer: "Stop at the red light."
+acceptAlso: "Stop for the red light."
+srsWords: "stop" "red" "light"
 
 
 ---
-lessonTitle: "Lesson 7: Apologies"
-description: "Translate A1 sentences about Apologies"
-icon: "🙇"
-color: "#EC4899"
+lessonTitle: "Lesson 4: 在机场"
+description: "Translate A1 sentences about At the Airport"
+icon: "✈️"
+color: "#10B981"
 ---
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "对不起。"
-answer: "I am sorry."
-acceptAlso: "I apologize."
-srsWords: "sorry"
+text: "把下面的句子翻译成英文"
+sentence: "我在办登机牌。"
+answer: "I am checking in."
+acceptAlso: "I am getting my boarding pass."
+srsWords: "check"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "请原谅我。"
-answer: "Please forgive me."
-acceptAlso: "Forgive me."
-srsWords: "please" "forgive"
+text: "把下面的句子翻译成英文"
+sentence: "航班延误了。"
+answer: "The flight is delayed."
+acceptAlso: "The plane is late."
+srsWords: "flight" "delay"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我不是故意的。"
-answer: "I did not do it on purpose."
-acceptAlso: "I didn't mean to."
-srsWords: "purpose"
+text: "把下面的句子翻译成英文"
+sentence: "我的行李超重了。"
+answer: "My luggage is overweight."
+acceptAlso: "My bag is too heavy."
+srsWords: "luggage" "overweight"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "没关系。"
-answer: "It is okay."
-acceptAlso: "No problem."
-srsWords: "okay"
+text: "把下面的句子翻译成英文"
+sentence: "请出示护照。"
+answer: "Please show your passport."
+acceptAlso: "Your passport, please."
+srsWords: "please" "show" "passport"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我迟到了抱歉。"
-answer: "Sorry I am late."
-acceptAlso: "Apologies for being late."
-srsWords: "sorry" "late"
+text: "把下面的句子翻译成英文"
+sentence: "安检在哪里？"
+answer: "Where is security."
+acceptAlso: "Where is the security check?"
+srsWords: "security"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "弄坏了你的笔。"
-answer: "I broke your pen."
-acceptAlso: "I damaged your pen."
-srsWords: "break" "pen"
+text: "把下面的句子翻译成英文"
+sentence: "登机口是几号？"
+answer: "What is the gate number."
+acceptAlso: "Which gate is it?"
+srsWords: "gate" "number"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我错了。"
-answer: "I was wrong."
-acceptAlso: "I made a mistake."
-srsWords: "wrong"
+text: "把下面的句子翻译成英文"
+sentence: "飞机起飞了。"
+answer: "The plane took off."
+acceptAlso: "The flight departed."
+srsWords: "plane" "take"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "别生气了。"
-answer: "Do not be angry."
-acceptAlso: "Don't be mad."
-srsWords: "angry"
+text: "把下面的句子翻译成英文"
+sentence: "请系好安全带。"
+answer: "Please fasten your seat belt."
+acceptAlso: "Buckle up, please."
+srsWords: "please" "fasten" "seat" "belt"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我们和好吧。"
-answer: "Let us make up."
-acceptAlso: "Let's reconcile."
-srsWords: "let" "make"
+text: "把下面的句子翻译成英文"
+sentence: "我要靠窗座位。"
+answer: "I want a window seat."
+acceptAlso: "I'd like a window seat."
+srsWords: "want" "window" "seat"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "接受道歉。"
-answer: "Accept the apology."
-acceptAlso: "I accept your apology."
-srsWords: "accept" "apology"
+text: "把下面的句子翻译成英文"
+sentence: "免税店在二楼。"
+answer: "The duty-free shop is on the second floor."
+acceptAlso: "The tax-free store is upstairs."
+srsWords: "duty-free" "shop" "second" "floor"
 
 
 ---
-lessonTitle: "Lesson 8: Thanks"
-description: "Translate A1 sentences about Thanks"
-icon: "🙏"
-color: "#EC4899"
+lessonTitle: "Lesson 5: 在车站"
+description: "Translate A1 sentences about At the Station"
+icon: "🚉"
+color: "#10B981"
 ---
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "谢谢你。"
-answer: "Thank you."
-acceptAlso: "Thanks."
-srsWords: "thank"
+text: "把下面的句子翻译成英文"
+sentence: "售票处在哪里？"
+answer: "Where is the ticket office."
+acceptAlso: "Where is the box office?"
+srsWords: "ticket" "office"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "非常感谢。"
-answer: "Thank you very much."
-acceptAlso: "Many thanks."
-srsWords: "thank"
+text: "把下面的句子翻译成英文"
+sentence: "我买了往返票。"
+answer: "I bought a round-trip ticket."
+acceptAlso: "I got a return ticket."
+srsWords: "buy" "round-trip" "ticket"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "你真好。"
-answer: "You are so kind."
-acceptAlso: "You are very nice."
-srsWords: "kind"
+text: "把下面的句子翻译成英文"
+sentence: "站台在左边。"
+answer: "The platform is on the left."
+acceptAlso: "The platform is to the left."
+srsWords: "platform" "left"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "不用谢。"
-answer: "You are welcome."
-acceptAlso: "No problem."
-srsWords: "welcome"
+text: "把下面的句子翻译成英文"
+sentence: "请检票。"
+answer: "Please check the ticket."
+acceptAlso: "Ticket check, please."
+srsWords: "please" "check" "ticket"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "帮了大忙。"
-answer: "You helped a lot."
-acceptAlso: "Big help."
-srsWords: "help" "lot"
+text: "把下面的句子翻译成英文"
+sentence: "火车进来了。"
+answer: "The train is coming in."
+acceptAlso: "The train is arriving."
+srsWords: "train" "coming"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我欠你人情。"
-answer: "I owe you one."
-acceptAlso: "I am in your debt."
-srsWords: "owe" "one"
+text: "把下面的句子翻译成英文"
+sentence: "请站在黄线后。"
+answer: "Please stand behind the yellow line."
+acceptAlso: "Stay behind the yellow line."
+srsWords: "please" "stand" "behind" "yellow" "line"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "请收下。"
-answer: "Please accept this."
-acceptAlso: "Take this, please."
-srsWords: "please" "accept"
+text: "把下面的句子翻译成英文"
+sentence: "末班车是几点？"
+answer: "What time is the last train."
+acceptAlso: "When is the last service?"
+srsWords: "time" "last" "train"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "心意到了。"
-answer: "The thought counts."
-acceptAlso: "It is the thought."
-srsWords: "thought" "count"
+text: "把下面的句子翻译成英文"
+sentence: "我赶上了车。"
+answer: "I caught the train."
+acceptAlso: "I made the train."
+srsWords: "catch" "train"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "再次感谢。"
-answer: "Thank you again."
-acceptAlso: "Thanks once more."
-srsWords: "thank"
+text: "把下面的句子翻译成英文"
+sentence: "候车室很干净。"
+answer: "The waiting room is clean."
+acceptAlso: "The lounge is clean."
+srsWords: "wait" "room" "clean"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "你救了我。"
-answer: "You saved me."
-acceptAlso: "You rescued me."
-srsWords: "save"
+text: "把下面的句子翻译成英文"
+sentence: "广播在播报。"
+answer: "The announcement is playing."
+acceptAlso: "They are making an announcement."
+srsWords: "announcement" "play"
 
 
 ---
-lessonTitle: "Lesson 9: Arguments"
-description: "Translate A1 sentences about Arguments"
-icon: "💢"
-color: "#EC4899"
+lessonTitle: "Lesson 6: 问路"
+description: "Translate A1 sentences about Directions"
+icon: "🧭"
+color: "#10B981"
 ---
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我们吵架了。"
-answer: "We had a fight."
-acceptAlso: "We argued."
-srsWords: "fight"
+text: "把下面的句子翻译成英文"
+sentence: "洗手间在哪里？"
+answer: "Where is the restroom."
+acceptAlso: "Where is the toilet?"
+srsWords: "restroom"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "请冷静。"
-answer: "Please calm down."
-acceptAlso: "Stay calm."
-srsWords: "please" "calm"
+text: "把下面的句子翻译成英文"
+sentence: "直走然后左转。"
+answer: "Go straight then turn left."
+acceptAlso: "Walk straight and turn left."
+srsWords: "go" "straight" "turn" "left"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "听我说。"
-answer: "Listen to me."
-acceptAlso: "Hear me out."
-srsWords: "listen"
+text: "把下面的句子翻译成英文"
+sentence: "银行在拐角处。"
+answer: "The bank is on the corner."
+acceptAlso: "The bank is at the corner."
+srsWords: "bank" "corner"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "你误会了。"
-answer: "You misunderstood."
-acceptAlso: "You got it wrong."
-srsWords: "misunderstand"
+text: "把下面的句子翻译成英文"
+sentence: "离这里远吗？"
+answer: "Is it far from here."
+acceptAlso: "Is it far?"
+srsWords: "far"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我不这么想。"
-answer: "I do not think so."
-acceptAlso: "I disagree."
-srsWords: "think"
+text: "把下面的句子翻译成英文"
+sentence: "请用地图指给我。"
+answer: "Please point it out on the map."
+acceptAlso: "Show me on the map."
+srsWords: "please" "point" "map"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "别大声。"
-answer: "Do not shout."
-acceptAlso: "Don't yell."
-srsWords: "shout"
+text: "把下面的句子翻译成英文"
+sentence: "对面是邮局。"
+answer: "The post office is opposite."
+acceptAlso: "The post office is across."
+srsWords: "post" "office" "opposite"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我们各退一步。"
-answer: "Let us both give in."
-acceptAlso: "Compromise."
-srsWords: "let" "give"
+text: "把下面的句子翻译成英文"
+sentence: "过马路要小心。"
+answer: "Be careful crossing the road."
+acceptAlso: "Cross the street carefully."
+srsWords: "careful" "crossing" "road"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "解释清楚。"
-answer: "Explain clearly."
-acceptAlso: "Clarify."
-srsWords: "explain" "clearly"
+text: "把下面的句子翻译成英文"
+sentence: "最近的地铁站？"
+answer: "The nearest subway station."
+acceptAlso: "Where is the closest metro?"
+srsWords: "near" "subway" "station"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "和好如初。"
-answer: "Make up like before."
-acceptAlso: "Reconcile."
-srsWords: "make" "like"
+text: "把下面的句子翻译成英文"
+sentence: "你走错方向了。"
+answer: "You are going the wrong way."
+acceptAlso: "You are headed the wrong direction."
+srsWords: "going" "wrong" "way"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "友谊更长。"
-answer: "Friendship lasts longer."
-acceptAlso: "Friendship endures."
-srsWords: "friendship" "last" "long"
-
-
----
-lessonTitle: "Lesson 10: Helping Others"
-description: "Translate A1 sentences about Helping Others"
-icon: "🤲"
-color: "#EC4899"
----
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "需要帮忙吗？"
-answer: "Do you need help."
-acceptAlso: "Can I help?"
-srsWords: "need" "help"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我来帮你。"
-answer: "I will help you."
-acceptAlso: "Let me help you."
-srsWords: "help"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "扶老人过马路。"
-answer: "Help the elder cross the road."
-acceptAlso: "Assist the old cross."
-srsWords: "help" "elder" "cross" "road"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "借给你伞。"
-answer: "Lend you an umbrella."
-acceptAlso: "Loan you an umbrella."
-srsWords: "lend" "umbrella"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "你真好心。"
-answer: "You are so kind."
-acceptAlso: "You are thoughtful."
-srsWords: "kind"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "举手之劳。"
-answer: "It is a small favor."
-acceptAlso: "No trouble at all."
-srsWords: "small" "favor"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "谢谢你的援手。"
-answer: "Thank you for the help."
-acceptAlso: "Thanks for lending a hand."
+text: "把下面的句子翻译成英文"
+sentence: "谢谢你的帮助。"
+answer: "Thank you for your help."
+acceptAlso: "Thanks for helping."
 srsWords: "thank" "help"
 
-[translation]
-text: "Translate this sentence into English"
-sentence: "我们一起搬。"
-answer: "We move it together."
-acceptAlso: "Let's carry it together."
-srsWords: "move" "together"
 
-[translation]
-text: "Translate this sentence into English"
-sentence: "别客气。"
-answer: "Do not mention it."
-acceptAlso: "You're welcome."
-srsWords: "mention"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "善良是美德。"
-answer: "Kindness is a virtue."
-acceptAlso: "Kindness matters."
-srsWords: "kindness" "virtue"
 ---
-lessonTitle: "Lesson 11: Weather"
-description: "Translate A1 sentences about Weather"
-icon: "☀️"
-color: "#22C55E"
+lessonTitle: "Lesson 7: 买票"
+description: "Translate A1 sentences about Buying Tickets"
+icon: "🎫"
+color: "#10B981"
 ---
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "今天晴天。"
-answer: "It is sunny today."
-acceptAlso: "The weather is clear."
-srsWords: "sunny"
+text: "把下面的句子翻译成英文"
+sentence: "我想订一张票。"
+answer: "I want to book a ticket."
+acceptAlso: "I would like to reserve a seat."
+srsWords: "want" "book" "ticket"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "外面下雨。"
-answer: "It is raining outside."
-acceptAlso: "It rains outside."
-srsWords: "rain" "outside"
+text: "把下面的句子翻译成英文"
+sentence: "还有票吗？"
+answer: "Are there any tickets left."
+acceptAlso: "Are tickets available?"
+srsWords: "ticket" "left"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "风很大。"
-answer: "The wind is strong."
-acceptAlso: "It is windy."
-srsWords: "wind" "strong"
+text: "把下面的句子翻译成英文"
+sentence: "学生票有折扣吗？"
+answer: "Is there a student discount."
+acceptAlso: "Student discount?"
+srsWords: "student" "discount"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "下雪了。"
-answer: "It is snowing."
-acceptAlso: "Snow is falling."
-srsWords: "snow"
+text: "把下面的句子翻译成英文"
+sentence: "我要两张成人票。"
+answer: "I want two adult tickets."
+acceptAlso: "Two adult tickets, please."
+srsWords: "want" "two" "adult" "ticket"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "天气变暖。"
-answer: "The weather is warming."
-acceptAlso: "It is getting warm."
-srsWords: "weather" "warm"
+text: "把下面的句子翻译成英文"
+sentence: "演出几点开始？"
+answer: "What time does the show start."
+acceptAlso: "When does it begin?"
+srsWords: "time" "show" "start"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "打雷了。"
-answer: "There is thunder."
-acceptAlso: "It is thundering."
-srsWords: "thunder"
+text: "把下面的句子翻译成英文"
+sentence: "座位是连着的吗？"
+answer: "Are the seats together."
+acceptAlso: "Are the seats adjacent?"
+srsWords: "seat" "together"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "带把伞。"
-answer: "Bring an umbrella."
-acceptAlso: "Take an umbrella."
-srsWords: "bring" "umbrella"
+text: "把下面的句子翻译成英文"
+sentence: "可以用手机票吗？"
+answer: "Can I use a mobile ticket."
+acceptAlso: "Is an e-ticket okay?"
+srsWords: "use" "mobile" "ticket"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "预报说有雨。"
-answer: "The forecast says rain."
-acceptAlso: "The report says rain."
-srsWords: "forecast" "say" "rain"
+text: "把下面的句子翻译成英文"
+sentence: "退票要收费吗？"
+answer: "Is there a fee to refund."
+acceptAlso: "Is there a cancellation charge?"
+srsWords: "fee" "refund"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "雾很大。"
-answer: "The fog is thick."
-acceptAlso: "It is foggy."
-srsWords: "fog" "thick"
+text: "把下面的句子翻译成英文"
+sentence: "请发电子票。"
+answer: "Please send the e-ticket."
+acceptAlso: "Send the e-ticket, please."
+srsWords: "please" "send" "e-ticket"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "气候在变。"
-answer: "The climate is changing."
-acceptAlso: "The climate shifts."
-srsWords: "climate" "change"
-
-
----
-lessonTitle: "Lesson 12: Seasons"
-description: "Translate A1 sentences about Seasons"
-icon: "🍂"
-color: "#22C55E"
----
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "春天来了。"
-answer: "Spring is here."
-acceptAlso: "Spring arrived."
-srsWords: "spring"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "夏天很热。"
-answer: "Summer is hot."
-acceptAlso: "Summer is warm."
-srsWords: "summer" "hot"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "秋天落叶。"
-answer: "Leaves fall in autumn."
-acceptAlso: "Autumn leaves drop."
-srsWords: "leave" "fall" "autumn"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "冬天会下雪。"
-answer: "It snows in winter."
-acceptAlso: "Winter brings snow."
-srsWords: "snow" "winter"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "四季分明。"
-answer: "Four distinct seasons."
-acceptAlso: "Clear seasons."
-srsWords: "four" "distinct" "season"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我最爱秋天。"
-answer: "Autumn is my favorite."
-acceptAlso: "I like fall best."
-srsWords: "autumn" "favorite"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "春暖花开。"
-answer: "Spring is warm and flowers bloom."
-acceptAlso: "Flowers open in spring."
-srsWords: "spring" "warm" "flower" "bloom"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "避暑去海边。"
-answer: "Go to the beach to escape heat."
-acceptAlso: "Beat the heat at the sea."
-srsWords: "go" "beach" "escape" "heat"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "冬天很冷。"
-answer: "Winter is cold."
-acceptAlso: "Winter is freezing."
-srsWords: "winter" "cold"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "季节循环。"
-answer: "Seasons cycle."
-acceptAlso: "Seasons rotate."
-srsWords: "season" "cycle"
+text: "把下面的句子翻译成英文"
+sentence: "票已确认。"
+answer: "The ticket is confirmed."
+acceptAlso: "The booking is confirmed."
+srsWords: "ticket" "confirm"
 
 
 ---
-lessonTitle: "Lesson 13: Animals"
-description: "Translate A1 sentences about Animals"
-icon: "🐾"
-color: "#22C55E"
+lessonTitle: "Lesson 8: 酒店"
+description: "Translate A1 sentences about Hotels"
+icon: "🏨"
+color: "#10B981"
 ---
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "狗是忠诚的。"
-answer: "Dogs are loyal."
-acceptAlso: "Dogs are faithful."
-srsWords: "dog" "loyal"
+text: "把下面的句子翻译成英文"
+sentence: "我有预订。"
+answer: "I have a reservation."
+acceptAlso: "I booked a room."
+srsWords: "reservation"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "猫会抓老鼠。"
-answer: "Cats catch mice."
-acceptAlso: "Cats hunt mice."
-srsWords: "cat" "catch" "mouse"
+text: "把下面的句子翻译成英文"
+sentence: "请给我房间钥匙。"
+answer: "Please give me the room key."
+acceptAlso: "The room key, please."
+srsWords: "please" "give" "room" "key"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "鸟在飞。"
-answer: "The bird is flying."
-acceptAlso: "Birds are flying."
-srsWords: "bird" "fly"
+text: "把下面的句子翻译成英文"
+sentence: "房价含早餐吗？"
+answer: "Does the rate include breakfast."
+acceptAlso: "Is breakfast included?"
+srsWords: "rate" "include" "breakfast"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "大象很大。"
-answer: "The elephant is huge."
-acceptAlso: "Elephants are big."
-srsWords: "elephant" "huge"
+text: "把下面的句子翻译成英文"
+sentence: "我要一间双人房。"
+answer: "I want a double room."
+acceptAlso: "I need a twin room."
+srsWords: "want" "double" "room"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "狮子很凶。"
-answer: "Lions are fierce."
-acceptAlso: "Lions are scary."
-srsWords: "lion" "fierce"
+text: "把下面的句子翻译成英文"
+sentence: " Wi-Fi 密码是多少？"
+answer: "What is the Wi-Fi password."
+acceptAlso: "What is the wifi code?"
+srsWords: "wi-fi" "password"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "鱼在水里游。"
-answer: "Fish swim in water."
-acceptAlso: "Fish swim."
-srsWords: "fish" "swim" "water"
+text: "把下面的句子翻译成英文"
+sentence: "空调不工作了。"
+answer: "The air conditioning is not working."
+acceptAlso: "The AC is broken."
+srsWords: "air" "condition" "working"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "蝴蝶很美。"
-answer: "Butterflies are beautiful."
-acceptAlso: "Butterflies are pretty."
-srsWords: "butterfly" "beautiful"
+text: "把下面的句子翻译成英文"
+sentence: "请帮我叫出租车。"
+answer: "Please call a taxi for me."
+acceptAlso: "Get me a cab, please."
+srsWords: "please" "call" "taxi"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "蜜蜂采蜜。"
-answer: "Bees collect nectar."
-acceptAlso: "Bees gather honey."
-srsWords: "bee" "collect" "nectar"
+text: "把下面的句子翻译成英文"
+sentence: "几点退房？"
+answer: "What time is checkout."
+acceptAlso: "When do I check out?"
+srsWords: "time" "checkout"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "猴子很机灵。"
-answer: "Monkeys are clever."
-acceptAlso: "Monkeys are smart."
-srsWords: "monkey" "clever"
+text: "把下面的句子翻译成英文"
+sentence: "我多住一晚。"
+answer: "I will stay one more night."
+acceptAlso: "I'll extend one night."
+srsWords: "stay" "one" "night"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "动物是朋友。"
-answer: "Animals are friends."
-acceptAlso: "Animals are our friends."
-srsWords: "animal" "friend"
-
-
----
-lessonTitle: "Lesson 14: Plants & Trees"
-description: "Translate A1 sentences about Plants & Trees"
-icon: "🌳"
-color: "#22C55E"
----
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "树很高。"
-answer: "The tree is tall."
-acceptAlso: "Trees are tall."
-srsWords: "tree" "tall"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "花开了。"
-answer: "The flowers bloomed."
-acceptAlso: "The flowers opened."
-srsWords: "flower" "bloom"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "草是绿的。"
-answer: "The grass is green."
-acceptAlso: "Grass is green."
-srsWords: "grass" "green"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "种一棵树。"
-answer: "Plant a tree."
-acceptAlso: "Grow a tree."
-srsWords: "plant" "tree"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "叶子落了。"
-answer: "The leaves fell."
-acceptAlso: "Leaves dropped."
-srsWords: "leave" "fell"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "玫瑰有刺。"
-answer: "Roses have thorns."
-acceptAlso: "Roses prick."
-srsWords: "rose" "thorn"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "浇水要适量。"
-answer: "Water moderately."
-acceptAlso: "Water the right amount."
-srsWords: "water" "moderately"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "阳光充足。"
-answer: "Plenty of sunlight."
-acceptAlso: "Enough sunshine."
-srsWords: "plenty" "sunlight"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "森林很大。"
-answer: "The forest is large."
-acceptAlso: "The woods are big."
-srsWords: "forest" "large"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "绿色养眼。"
-answer: "Green is easy on the eyes."
-acceptAlso: "Green relaxes eyes."
-srsWords: "green" "easy" "eye"
+text: "把下面的句子翻译成英文"
+sentence: "前台在楼下。"
+answer: "The front desk is downstairs."
+acceptAlso: "Reception is below."
+srsWords: "front" "desk" "downstairs"
 
 
 ---
-lessonTitle: "Lesson 15: Sea & Beach"
-description: "Translate A1 sentences about Sea & Beach"
-icon: "🌊"
-color: "#22C55E"
+lessonTitle: "Lesson 9: 观光"
+description: "Translate A1 sentences about Sightseeing"
+icon: "🗺️"
+color: "#10B981"
 ---
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "海很蓝。"
-answer: "The sea is blue."
-acceptAlso: "The ocean is blue."
-srsWords: "sea" "blue"
+text: "把下面的句子翻译成英文"
+sentence: "我们去观光吧。"
+answer: "Let us go sightseeing."
+acceptAlso: "Let's tour the city."
+srsWords: "let" "go" "sightseeing"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我们在沙滩。"
-answer: "We are on the beach."
-acceptAlso: "We are at the shore."
-srsWords: "beach"
+text: "把下面的句子翻译成英文"
+sentence: "这是著名的景点。"
+answer: "This is a famous attraction."
+acceptAlso: "This is a well known spot."
+srsWords: "famous" "attraction"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "浪很大。"
-answer: "The waves are big."
-acceptAlso: "The surf is high."
-srsWords: "wave" "big"
+text: "把下面的句子翻译成英文"
+sentence: "门票免费吗？"
+answer: "Is the entrance free."
+acceptAlso: "Is admission free?"
+srsWords: "entrance" "free"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "捡贝壳。"
-answer: "Collect shells."
-acceptAlso: "Gather seashells."
-srsWords: "collect" "shell"
+text: "把下面的句子翻译成英文"
+sentence: "请给我们拍照。"
+answer: "Please take a photo of us."
+acceptAlso: "Take our picture, please."
+srsWords: "please" "take" "photo"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "海水咸的。"
-answer: "Seawater is salty."
-acceptAlso: "The sea is salty."
-srsWords: "seawater" "salty"
+text: "把下面的句子翻译成英文"
+sentence: "风景很美。"
+answer: "The scenery is beautiful."
+acceptAlso: "The view is gorgeous."
+srsWords: "scenery" "beautiful"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "游泳小心。"
-answer: "Be careful swimming."
-acceptAlso: "Swim safely."
-srsWords: "careful" "swimming"
+text: "把下面的句子翻译成英文"
+sentence: "我买了一张明信片。"
+answer: "I bought a postcard."
+acceptAlso: "I got a postcard."
+srsWords: "buy" "postcard"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "日落真美。"
-answer: "The sunset is beautiful."
-acceptAlso: "The sundown is pretty."
-srsWords: "sunset" "beautiful"
+text: "把下面的句子翻译成英文"
+sentence: "博物馆周一闭馆。"
+answer: "The museum is closed on Monday."
+acceptAlso: "The museum shuts on Mondays."
+srsWords: "museum" "closed" "monday"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "沙滩暖暖。"
-answer: "The sand is warm."
-acceptAlso: "The beach is warm."
-srsWords: "sand" "warm"
+text: "把下面的句子翻译成英文"
+sentence: "我们跟团游。"
+answer: "We are on a group tour."
+acceptAlso: "We joined a tour."
+srsWords: "group" "tour"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "船出海了。"
-answer: "The boat went to sea."
-acceptAlso: "The ship sailed."
-srsWords: "boat" "go" "sea"
+text: "把下面的句子翻译成英文"
+sentence: "地图很有用。"
+answer: "The map is useful."
+acceptAlso: "The map helps."
+srsWords: "map" "useful"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "海边放松。"
-answer: "Relax by the sea."
-acceptAlso: "Unwind at the coast."
-srsWords: "relax" "sea"
+text: "把下面的句子翻译成英文"
+sentence: "今天玩得很开心。"
+answer: "We had a lot of fun today."
+acceptAlso: "We enjoyed today."
+srsWords: "lot" "fun"
 
 
 ---
-lessonTitle: "Lesson 16: Mountains"
-description: "Translate A1 sentences about Mountains"
-icon: "⛰️"
-color: "#22C55E"
+lessonTitle: "Lesson 10: 迷路与求助"
+description: "Translate A1 sentences about Lost & Help"
+icon: "🆘"
+color: "#10B981"
 ---
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "山很高。"
-answer: "The mountain is high."
-acceptAlso: "The hill is tall."
-srsWords: "mountain" "high"
+text: "把下面的句子翻译成英文"
+sentence: "我迷路了。"
+answer: "I am lost."
+acceptAlso: "I lost my way."
+srsWords: "lost"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我们去爬山。"
-answer: "Let us climb the mountain."
-acceptAlso: "Let's hike."
-srsWords: "let" "climb" "mountain"
+text: "把下面的句子翻译成英文"
+sentence: "我的包不见了。"
+answer: "My bag is missing."
+acceptAlso: "My bag is gone."
+srsWords: "bag" "missing"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "山顶有雪。"
-answer: "There is snow on the peak."
-acceptAlso: "Snow on the summit."
-srsWords: "snow" "peak"
+text: "把下面的句子翻译成英文"
+sentence: "请帮帮我。"
+answer: "Please help me."
+acceptAlso: "Help me, please."
+srsWords: "please" "help"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "空气清新。"
-answer: "The air is fresh."
-acceptAlso: "The air is clean."
-srsWords: "air" "fresh"
+text: "把下面的句子翻译成英文"
+sentence: "你会说中文吗？"
+answer: "Do you speak Chinese."
+acceptAlso: "Can you speak Mandarin?"
+srsWords: "speak" "chinese"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "风景壮丽。"
-answer: "The view is magnificent."
-acceptAlso: "The scenery is grand."
-srsWords: "view" "magnificent"
+text: "把下面的句子翻译成英文"
+sentence: "我在找警察。"
+answer: "I am looking for the police."
+acceptAlso: "I need the police."
+srsWords: "look" "police"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "路很陡。"
-answer: "The path is steep."
-acceptAlso: "The trail is steep."
-srsWords: "path" "steep"
+text: "把下面的句子翻译成英文"
+sentence: "请叫救护车。"
+answer: "Please call an ambulance."
+acceptAlso: "Call an ambulance, please."
+srsWords: "please" "call" "ambulance"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "小心脚下。"
-answer: "Watch your step."
-acceptAlso: "Mind your feet."
-srsWords: "watch" "step"
+text: "把下面的句子翻译成英文"
+sentence: "我丢了护照。"
+answer: "I lost my passport."
+acceptAlso: "My passport is lost."
+srsWords: "lost" "passport"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "登顶了！"
-answer: "We reached the top."
-acceptAlso: "Summited!"
-srsWords: "reach" "top"
+text: "把下面的句子翻译成英文"
+sentence: "这是我的地址。"
+answer: "This is my address."
+acceptAlso: "Here is my address."
+srsWords: "address"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "山谷很静。"
-answer: "The valley is quiet."
-acceptAlso: "The valley is silent."
-srsWords: "valley" "quiet"
+text: "把下面的句子翻译成英文"
+sentence: "附近有医院吗？"
+answer: "Is there a hospital nearby."
+acceptAlso: "Is there a hospital close?"
+srsWords: "hospital" "nearby"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "自然伟大。"
-answer: "Nature is great."
-acceptAlso: "Nature is grand."
-srsWords: "nature" "great"
-
-
----
-lessonTitle: "Lesson 17: Sky & Stars"
-description: "Translate A1 sentences about Sky & Stars"
-icon: "🌟"
-color: "#22C55E"
----
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "天空很蓝。"
-answer: "The sky is blue."
-acceptAlso: "The heavens are blue."
-srsWords: "sky" "blue"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "星星很多。"
-answer: "There are many stars."
-acceptAlso: "Lots of stars."
-srsWords: "star"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "月亮很圆。"
-answer: "The moon is round."
-acceptAlso: "The moon is full."
-srsWords: "moon" "round"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "云在飘。"
-answer: "Clouds are drifting."
-acceptAlso: "Clouds float."
-srsWords: "cloud" "drift"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "流星划过。"
-answer: "A meteor streaked."
-acceptAlso: "A shooting star passed."
-srsWords: "meteor" "streak"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "夜晚安静。"
-answer: "The night is quiet."
-acceptAlso: "Night is peaceful."
-srsWords: "night" "quiet"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "日出东方。"
-answer: "The sun rises in the east."
-acceptAlso: "Sunrise in the east."
-srsWords: "sun" "rise" "east"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "阳光温暖。"
-answer: "Sunlight is warm."
-acceptAlso: "The sunshine is warm."
-srsWords: "sunlight" "warm"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "银河壮观。"
-answer: "The galaxy is spectacular."
-acceptAlso: "The Milky Way is grand."
-srsWords: "galaxy" "spectacular"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "宇宙无限。"
-answer: "The universe is infinite."
-acceptAlso: "Space is endless."
-srsWords: "universe" "infinite"
-
-
----
-lessonTitle: "Lesson 18: Pollution"
-description: "Translate A1 sentences about Pollution"
-icon: "🏭"
-color: "#22C55E"
----
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "空气不好。"
-answer: "The air is bad."
-acceptAlso: "The air is poor."
-srsWords: "air" "bad"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "河水脏了。"
-answer: "The river is dirty."
-acceptAlso: "The water is polluted."
-srsWords: "river" "dirty"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "雾霾严重。"
-answer: "Smog is serious."
-acceptAlso: "The haze is bad."
-srsWords: "smog" "serious"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "噪音很大。"
-answer: "The noise is loud."
-acceptAlso: "There is much noise."
-srsWords: "noise" "loud"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "垃圾很多。"
-answer: "There is a lot of trash."
-acceptAlso: "Much garbage."
-srsWords: "lot" "trash"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "工厂冒烟。"
-answer: "The factory smokes."
-acceptAlso: "The plant emits smoke."
-srsWords: "factory" "smoke"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "汽车尾气。"
-answer: "Car exhaust."
-acceptAlso: "Vehicle emissions."
-srsWords: "car" "exhaust"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "减少排放。"
-answer: "Reduce emissions."
-acceptAlso: "Cut emissions."
-srsWords: "reduce" "emission"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "环保重要。"
-answer: "Environmental protection matters."
-acceptAlso: "Eco care is important."
-srsWords: "environmental" "protection" "matter"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "蓝天可贵。"
-answer: "A blue sky is precious."
-acceptAlso: "Clear skies are rare."
-srsWords: "blue" "sky" "precious"
-
-
----
-lessonTitle: "Lesson 19: Recycling"
-description: "Translate A1 sentences about Recycling"
-icon: "♻️"
-color: "#22C55E"
----
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "请分类垃圾。"
-answer: "Please sort the trash."
-acceptAlso: "Separate the garbage."
-srsWords: "please" "sort" "trash"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "纸可回收。"
-answer: "Paper is recyclable."
-acceptAlso: "Paper can be reused."
-srsWords: "paper" "recyclable"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "塑料要分开。"
-answer: "Keep plastic separate."
-acceptAlso: "Separate the plastic."
-srsWords: "keep" "plastic" "separate"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "玻璃瓶回收。"
-answer: "Recycle glass bottles."
-acceptAlso: "Glass is recycled."
-srsWords: "recycle" "glass" "bottle"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "电池有害。"
-answer: "Batteries are harmful."
-acceptAlso: "Batteries are dangerous."
-srsWords: "battery" "harmful"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "少用塑料袋。"
-answer: "Use fewer plastic bags."
-acceptAlso: "Avoid plastic bags."
-srsWords: "use" "few" "plastic" "bag"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "自带杯子。"
-answer: "Bring your own cup."
-acceptAlso: "Carry your own cup."
-srsWords: "bring" "own" "cup"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "节约用纸。"
-answer: "Save paper."
-acceptAlso: "Use less paper."
-srsWords: "save" "paper"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "循环利用。"
-answer: "Reuse and recycle."
-acceptAlso: "Recycle and reuse."
-srsWords: "reuse" "recycle"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "地球感谢你。"
-answer: "The earth thanks you."
-acceptAlso: "The planet thanks you."
-srsWords: "earth" "thanks"
-
-
----
-lessonTitle: "Lesson 20: Protect Nature"
-description: "Translate A1 sentences about Protect Nature"
-icon: "🌍"
-color: "#22C55E"
----
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "保护地球。"
-answer: "Protect the earth."
-acceptAlso: "Save the planet."
-srsWords: "protect" "earth"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "种树造林。"
-answer: "Plant trees and forests."
-acceptAlso: "Afforest."
-srsWords: "plant" "tree" "forest"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "节约用水。"
-answer: "Save water."
-acceptAlso: "Conserve water."
-srsWords: "save" "water"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "关灯省电。"
-answer: "Turn off lights to save power."
-acceptAlso: "Switch off to save energy."
-srsWords: "turn" "light" "save" "power"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "绿色出行。"
-answer: "Travel green."
-acceptAlso: "Use green transport."
-srsWords: "travel" "green"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "爱护动物。"
-answer: "Care for animals."
-acceptAlso: "Love animals."
-srsWords: "care" "animal"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "减少浪费。"
-answer: "Reduce waste."
-acceptAlso: "Cut waste."
-srsWords: "reduce" "waste"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "人人有责。"
-answer: "Everyone is responsible."
-acceptAlso: "We all share the duty."
-srsWords: "everyone" "responsible"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "从小事做起。"
-answer: "Start with small things."
-acceptAlso: "Begin small."
-srsWords: "start" "small" "thing"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "未来更美好。"
-answer: "A better future."
-acceptAlso: "A brighter future."
-srsWords: "better" "future"
-
-
-
+text: "把下面的句子翻译成英文"
+sentence: "谢谢你的好心。"
+answer: "Thank you for your kindness."
+acceptAlso: "Thanks for your help."
+srsWords: "thank" "kindness"
