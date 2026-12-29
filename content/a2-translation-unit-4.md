@@ -1,8 +1,8 @@
 ---
-unitTitle: "Unit 4: Weather, Nature, Environment, Hobbies, Sports & Entertainment"
-description: "A2 Translation Practice (20 Lessons x 10 Sentences)"
-icon: "🌤️"
-color: "#06B6D4"
+unitTitle: "Unit 4: 购物、服装与服务"
+description: "A2 Translation Practice (10 Lessons x 10 Sentences)"
+icon: "🍲"
+color: "#EF4444"
 targetLanguage: "en"
 sourceLanguage: "zh"
 level: "A2"
@@ -10,1543 +10,772 @@ courseId: "a2-translation"
 questionType: "translation"
 ---
 
-
 ---
-lessonTitle: "Lesson 1: Weather Forecast"
-description: "Translate A2 sentences about Weather Forecast"
-icon: "🌤️"
-color: "#06B6D4"
----
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "明天会下雨。"
-answer: "It will rain tomorrow."
-acceptAlso: "Tomorrow is going to be rainy."
-srsWords: "it" "will" "rain" "tomorrow" "is" "going" "to" "be" "rainy"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "今天天气很好。"
-answer: "The weather is very good today."
-acceptAlso: "It is a nice day today."
-srsWords: "the" "weather" "is" "very" "good" "today" "it" "a" "nice" "day"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "气温是二十五度。"
-answer: "The temperature is twenty-five degrees."
-acceptAlso: "It is twenty-five degrees outside."
-srsWords: "the" "temperature" "is" "twenty" "five" "degree" "it" "outside"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "请带一把伞。"
-answer: "Please take an umbrella."
-acceptAlso: "Bring an umbrella with you."
-srsWords: "please" "take" "an" "umbrella" "bring" "with" "you"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "风很大。"
-answer: "The wind is very strong."
-acceptAlso: "It is quite windy."
-srsWords: "the" "wind" "is" "very" "strong" "it" "quite" "windy"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "天气预报说会下雪。"
-answer: "The weather forecast says it will snow."
-acceptAlso: "They say snow is coming."
-srsWords: "the" "weather" "forecast" "say" "it" "will" "snow" "they" "say" "is" "coming"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "今天多云。"
-answer: "It is cloudy today."
-acceptAlso: "There are a lot of clouds today."
-srsWords: "it" "is" "cloudy" "today" "there" "are" "a" "lot" "of" "cloud"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "昨天下了一整天雨。"
-answer: "It rained all day yesterday."
-acceptAlso: "The rain lasted all day yesterday."
-srsWords: "it" "rain" "all" "day" "yesterday" "the" "rain" "last"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "太阳出来了。"
-answer: "The sun has come out."
-acceptAlso: "It is sunny now."
-srsWords: "the" "sun" "has" "come" "out" "it" "is" "sunny" "now"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "周末会变暖和。"
-answer: "It will get warmer at the weekend."
-acceptAlso: "The weather turns warm on the weekend."
-srsWords: "it" "will" "get" "warmer" "at" "the" "weekend" "weather" "turn" "warm" "on"
-
----
-lessonTitle: "Lesson 2: Seasons"
-description: "Translate A2 sentences about Seasons"
-icon: "🌤️"
-color: "#06B6D4"
+lessonTitle: "Lesson 1: 服装店"
+description: "Translate A2 sentences about Clothing Store"
+icon: "🛍️"
+color: "#F59E0B"
 ---
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我最喜欢秋天。"
-answer: "I like autumn best."
-acceptAlso: "Fall is my favorite season."
-srsWords: "i" "like" "autumn" "best" "fall" "is" "my" "favorite" "season"
+text: "把下面的句子翻译成英文"
+sentence: "这家服装店很大。"
+answer: "This clothing store is very big."
+acceptAlso: "The clothes shop here is huge."
+srsWords: "this" "clothing" "store" "is" "very" "big" "the" "clothes" "shop" "here" "huge"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "春天天气很暖和。"
-answer: "The weather is very warm in spring."
-acceptAlso: "It gets warm during spring."
-srsWords: "the" "weather" "is" "very" "warm" "in" "spring" "it" "get" "during"
+text: "把下面的句子翻译成英文"
+sentence: "我在找一件蓝色的外套。"
+answer: "I am looking for a blue coat."
+acceptAlso: "I want to find a blue jacket."
+srsWords: "i" "am" "look" "for" "a" "blue" "coat" "want" "to" "find" "jacket"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "夏天白天很长。"
-answer: "The days are very long in summer."
-acceptAlso: "Summer days last a long time."
-srsWords: "the" "day" "are" "very" "long" "in" "summer" "last" "a" "time"
+text: "把下面的句子翻译成英文"
+sentence: "这件衬衫多少钱？"
+answer: "How much is this shirt?"
+acceptAlso: "What does this shirt cost?"
+srsWords: "how" "much" "is" "this" "shirt" "what" "does" "cost"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "冬天这里很冷。"
-answer: "It is very cold here in winter."
-acceptAlso: "Winters are cold in this place."
-srsWords: "it" "is" "very" "cold" "here" "in" "winter" "winter" "are" "this" "place"
+text: "把下面的句子翻译成英文"
+sentence: "你们有黑色的吗？"
+answer: "Do you have it in black?"
+acceptAlso: "Is there a black one?"
+srsWords: "do" "you" "have" "it" "in" "black" "is" "there" "a" "one"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "树叶在秋天变黄。"
-answer: "The leaves turn yellow in autumn."
-acceptAlso: "Leaves become yellow in fall."
-srsWords: "the" "leave" "turn" "yellow" "in" "autumn" "become" "fall"
+text: "把下面的句子翻译成英文"
+sentence: "店员帮了我很多。"
+answer: "The shop assistant helped me a lot."
+acceptAlso: "The salesperson was very helpful."
+srsWords: "the" "shop" "assistant" "help" "me" "a" "lot" "was" "very" "helpful"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "一年有四个季节。"
-answer: "There are four seasons in a year."
-acceptAlso: "A year has four seasons."
-srsWords: "there" "are" "four" "season" "in" "a" "year" "has"
+text: "把下面的句子翻译成英文"
+sentence: "这件毛衣是羊毛做的。"
+answer: "This sweater is made of wool."
+acceptAlso: "The jumper is wool."
+srsWords: "this" "sweater" "is" "make" "of" "wool" "the" "jumper"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "春天经常下雨。"
-answer: "It often rains in spring."
-acceptAlso: "Spring is usually rainy."
-srsWords: "it" "often" "rain" "in" "spring" "is" "usually" "rainy"
+text: "把下面的句子翻译成英文"
+sentence: "我买了一条新牛仔裤。"
+answer: "I bought a new pair of jeans."
+acceptAlso: "I got some new jeans."
+srsWords: "i" "buy" "a" "new" "pair" "of" "jeans" "got" "some"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我们冬天去滑雪。"
-answer: "We go skiing in winter."
-acceptAlso: "Winter is when we ski."
-srsWords: "we" "go" "skiing" "in" "winter" "is" "when" "ski"
+text: "把下面的句子翻译成英文"
+sentence: "这里的选择很多。"
+answer: "There are many choices here."
+acceptAlso: "You have a lot of choice in this shop."
+srsWords: "there" "are" "many" "choice" "here" "you" "have" "a" "lot" "of" "choice" "in" "this" "shop"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "夏天我常常去游泳。"
-answer: "I often go swimming in summer."
-acceptAlso: "In summer I swim a lot."
-srsWords: "i" "often" "go" "swimming" "in" "summer" "swim" "a" "lot"
+text: "把下面的句子翻译成英文"
+sentence: "打折区在那边。"
+answer: "The sale section is over there."
+acceptAlso: "The discount area is that way."
+srsWords: "the" "sale" "section" "is" "over" "there" "discount" "area" "that" "way"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "这个季节最适合旅行。"
-answer: "This season is best for travelling."
-acceptAlso: "It is the best time of year to travel."
-srsWords: "this" "season" "is" "best" "for" "travel" "it" "the" "time" "of" "year" "to" "travel"
+text: "把下面的句子翻译成英文"
+sentence: "这家店九点开门。"
+answer: "This shop opens at nine."
+acceptAlso: "The store is open from nine o'clock."
+srsWords: "this" "shop" "open" "at" "nine" "the" "store" "is" "open" "from" "o'clock"
 
 ---
-lessonTitle: "Lesson 3: Nature Parks"
-description: "Translate A2 sentences about Nature Parks"
-icon: "🌤️"
-color: "#06B6D4"
----
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我们周末去了森林公园。"
-answer: "We went to the forest park at the weekend."
-acceptAlso: "We visited the nature park on the weekend."
-srsWords: "we" "go" "to" "the" "forest" "park" "at" "weekend" "visit" "nature" "on"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "公园里有很多树。"
-answer: "There are many trees in the park."
-acceptAlso: "The park is full of trees."
-srsWords: "there" "are" "many" "tree" "in" "the" "park" "is" "full" "of"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "请不要摘花。"
-answer: "Please do not pick the flowers."
-acceptAlso: "Leave the flowers in the park, please."
-srsWords: "please" "do" "not" "pick" "the" "flower" "leave" "in" "park"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我们在湖边散步。"
-answer: "We walked by the lake."
-acceptAlso: "We took a walk near the lake."
-srsWords: "we" "walk" "by" "the" "lake" "take" "a" "walk" "near"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "这里空气很新鲜。"
-answer: "The air here is very fresh."
-acceptAlso: "You can breathe fresh air here."
-srsWords: "the" "air" "here" "is" "very" "fresh" "you" "can" "breathe"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "公园早上六点开门。"
-answer: "The park opens at six in the morning."
-acceptAlso: "You can enter the park from six am."
-srsWords: "the" "park" "open" "at" "six" "in" "morning" "you" "can" "enter" "from" "am"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我看到了几只鸟。"
-answer: "I saw a few birds."
-acceptAlso: "There were some birds to see."
-srsWords: "i" "saw" "a" "few" "bird" "there" "were" "some" "to" "see"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "请不要乱扔垃圾。"
-answer: "Please do not drop rubbish."
-acceptAlso: "No littering in the park, please."
-srsWords: "please" "do" "not" "drop" "rubbish" "no" "in" "the" "park"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "孩子们在草地上跑。"
-answer: "The children are running on the grass."
-acceptAlso: "Kids run around on the lawn."
-srsWords: "the" "child" "are" "running" "on" "grass" "kid" "run" "around"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "这里很安静。"
-answer: "It is very quiet here."
-acceptAlso: "This place is peaceful."
-srsWords: "it" "is" "very" "quiet" "here" "this" "place" "peaceful"
-
----
-lessonTitle: "Lesson 4: Animals"
-description: "Translate A2 sentences about Animals"
-icon: "🌤️"
-color: "#06B6D4"
+lessonTitle: "Lesson 2: 试穿衣服"
+description: "Translate A2 sentences about Trying on Clothes"
+icon: "🛍️"
+color: "#F59E0B"
 ---
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我家里养了一只猫。"
-answer: "We have a cat at home."
-acceptAlso: "I keep a cat in my house."
-srsWords: "we" "have" "a" "cat" "at" "home" "i" "keep" "in" "my" "house"
+text: "把下面的句子翻译成英文"
+sentence: "试衣间在哪里？"
+answer: "Where is the fitting room?"
+acceptAlso: "Where can I try these on?"
+srsWords: "where" "is" "the" "fitting" "room" "can" "i" "try" "these" "on"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "公园里有很多鸽子。"
-answer: "There are many birds in the park."
-acceptAlso: "The park is full of pigeons."
-srsWords: "there" "are" "many" "bird" "in" "the" "park" "is" "full" "of"
+text: "把下面的句子翻译成英文"
+sentence: "这件太小了。"
+answer: "This one is too small."
+acceptAlso: "It is too small for me."
+srsWords: "this" "one" "is" "too" "small" "it" "for" "me"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "狗很聪明。"
-answer: "Dogs are very smart."
-acceptAlso: "A dog is a clever animal."
-srsWords: "dog" "are" "very" "smart" "a" "dog" "is" "clever" "animal"
+text: "把下面的句子翻译成英文"
+sentence: "这条裤子太长了。"
+answer: "These trousers are too long."
+acceptAlso: "The pants are too long."
+srsWords: "these" "trousers" "are" "too" "long" "the" "pants"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我害怕蜘蛛。"
-answer: "I am afraid of spiders."
-acceptAlso: "Spiders scare me."
-srsWords: "i" "am" "afraid" "of" "spider" "scare" "me"
+text: "把下面的句子翻译成英文"
+sentence: "这件很合身。"
+answer: "This one fits well."
+acceptAlso: "It fits me perfectly."
+srsWords: "this" "one" "fit" "well" "it" "me" "perfectly"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "动物园里有一只大象。"
-answer: "There is an elephant in the zoo."
-acceptAlso: "The zoo has one elephant."
-srsWords: "there" "is" "an" "elephant" "in" "the" "zoo" "has" "one"
+text: "把下面的句子翻译成英文"
+sentence: "有大一号的吗？"
+answer: "Do you have a bigger size?"
+acceptAlso: "Is there one size up?"
+srsWords: "do" "you" "have" "a" "big" "size" "is" "there" "one" "up"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "鸟儿在树上唱歌。"
-answer: "The birds are singing in the tree."
-acceptAlso: "Birds sing up in the trees."
-srsWords: "the" "bird" "are" "singing" "in" "tree" "sing" "up" "tree"
+text: "把下面的句子翻译成英文"
+sentence: "我觉得颜色不太合适。"
+answer: "I think the colour is not quite right."
+acceptAlso: "The color does not suit me."
+srsWords: "i" "think" "the" "colour" "is" "not" "quite" "right" "color" "does" "suit" "me"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "请不要喂动物。"
-answer: "Please do not feed the animals."
-acceptAlso: "No feeding the animals, please."
-srsWords: "please" "do" "not" "feed" "the" "animal" "no" "feed"
+text: "把下面的句子翻译成英文"
+sentence: "请给我拿一件中号。"
+answer: "Please bring me a medium size."
+acceptAlso: "Could I have this in medium?"
+srsWords: "please" "bring" "me" "a" "medium" "size" "could" "i" "have" "this" "in"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "熊猫吃竹子。"
-answer: "Pandas eat plants."
-acceptAlso: "Bamboo is what pandas eat."
-srsWords: "panda" "eat" "plant"
+text: "把下面的句子翻译成英文"
+sentence: "我在镜子里看了看。"
+answer: "I looked at myself in the mirror."
+acceptAlso: "I checked how it looked in the mirror."
+srsWords: "i" "look" "at" "myself" "in" "the" "mirror" "check" "how" "it"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "这只小狗很可爱。"
-answer: "This little dog is very cute."
-acceptAlso: "The puppy is really lovely."
-srsWords: "this" "little" "dog" "is" "very" "cute" "the" "puppy" "really" "lovely"
+text: "把下面的句子翻译成英文"
+sentence: "这件外套很暖和。"
+answer: "This coat is very warm."
+acceptAlso: "The jacket feels really warm."
+srsWords: "this" "coat" "is" "very" "warm" "the" "jacket" "feel" "really"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我们应该保护野生动物。"
-answer: "We should protect wild animals."
-acceptAlso: "Wild animals need our protection."
-srsWords: "we" "should" "protect" "wild" "animal" "need" "our" "protection"
+text: "把下面的句子翻译成英文"
+sentence: "我决定买这两件。"
+answer: "I decided to buy these two."
+acceptAlso: "I will take both of these."
+srsWords: "i" "decide" "to" "buy" "these" "two" "will" "take" "both" "of"
 
 ---
-lessonTitle: "Lesson 5: Gardening"
-description: "Translate A2 sentences about Gardening"
-icon: "🌤️"
-color: "#06B6D4"
----
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我在花园里种了花。"
-answer: "I planted flowers in the garden."
-acceptAlso: "I put some flowers into the garden."
-srsWords: "i" "plant" "flower" "in" "the" "garden" "put" "some" "into"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "请每天给植物浇水。"
-answer: "Please water the plants every day."
-acceptAlso: "The plants need water daily."
-srsWords: "please" "water" "the" "plant" "every" "day" "need" "daily"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "这些树需要更多阳光。"
-answer: "These trees need more sunlight."
-acceptAlso: "The trees want more sun."
-srsWords: "these" "tree" "need" "more" "sunlight" "the" "want" "sun"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我周末修剪草坪。"
-answer: "I cut the grass at the weekend."
-acceptAlso: "I mow the lawn on weekends."
-srsWords: "i" "cut" "the" "grass" "at" "weekend" "on" "weekend"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "花园里有两只蝴蝶。"
-answer: "There are two butterflies in the garden."
-acceptAlso: "Two butterflies are in our garden."
-srsWords: "there" "are" "two" "butterfly" "in" "the" "garden" "our"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "土壤很干。"
-answer: "The soil is very dry."
-acceptAlso: "The ground feels dry."
-srsWords: "the" "soil" "is" "very" "dry" "ground" "feel"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我给花施了肥。"
-answer: "I gave the flowers some food."
-acceptAlso: "I fed the plants with plant food."
-srsWords: "i" "give" "the" "flower" "some" "food" "fed" "plant" "with"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "这些花春天开。"
-answer: "These flowers bloom in spring."
-acceptAlso: "They flower during spring."
-srsWords: "these" "flower" "bloom" "in" "spring" "they" "flower" "during"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我把枯叶清理了。"
-answer: "I cleared away the dead leaves."
-acceptAlso: "The dry leaves were cleaned up by me."
-srsWords: "i" "clear" "away" "the" "dead" "leave" "dry" "were" "clean" "up" "by" "me"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "种菜很有意思。"
-answer: "Growing vegetables is very interesting."
-acceptAlso: "It is fun to grow your own food."
-srsWords: "growing" "vegetable" "is" "very" "interesting" "it" "fun" "to" "grow" "your" "own" "food"
-
----
-lessonTitle: "Lesson 6: Environmental Protection"
-description: "Translate A2 sentences about Environmental Protection"
-icon: "🌤️"
-color: "#06B6D4"
+lessonTitle: "Lesson 3: 价格与付款"
+description: "Translate A2 sentences about Prices & Payment"
+icon: "🛍️"
+color: "#F59E0B"
 ---
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我们应该节约用水。"
-answer: "We should save water."
-acceptAlso: "Saving water is something we must do."
-srsWords: "we" "should" "save" "water" "saving" "is" "something" "must" "do"
+text: "把下面的句子翻译成英文"
+sentence: "这个多少钱？"
+answer: "How much is this?"
+acceptAlso: "What is the price of this?"
+srsWords: "how" "much" "is" "this" "what" "the" "price" "of"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "请把垃圾分类。"
-answer: "Please sort the rubbish."
-acceptAlso: "Separate your trash, please."
-srsWords: "please" "sort" "the" "rubbish" "separate" "your" "trash"
+text: "把下面的句子翻译成英文"
+sentence: "太贵了。"
+answer: "That is too expensive."
+acceptAlso: "It costs too much."
+srsWords: "that" "is" "too" "expensive" "it" "cost" "much"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我随身带着环保袋。"
-answer: "I carry a reusable bag with me."
-acceptAlso: "I bring my own bag when shopping."
-srsWords: "i" "carry" "a" "reusable" "bag" "with" "me" "bring" "my" "own" "when" "shopping"
+text: "把下面的句子翻译成英文"
+sentence: "可以用信用卡付款吗？"
+answer: "Can I pay by credit card?"
+acceptAlso: "Do you take credit cards?"
+srsWords: "can" "i" "pay" "by" "credit" "card" "do" "you" "take" "card"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "这个瓶子可以回收。"
-answer: "This bottle can be recycled."
-acceptAlso: "You can recycle this bottle."
-srsWords: "this" "bottle" "can" "be" "recycled" "you" "recycle"
+text: "把下面的句子翻译成英文"
+sentence: "我只带了现金。"
+answer: "I only have cash with me."
+acceptAlso: "I am carrying cash only."
+srsWords: "i" "only" "have" "cash" "with" "me" "am" "carry"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "请关掉不必要的灯。"
-answer: "Please turn off unnecessary lights."
-acceptAlso: "Switch off lights you do not need."
-srsWords: "please" "turn" "off" "unnecessary" "light" "switch" "you" "do" "not" "need"
+text: "把下面的句子翻译成英文"
+sentence: "一共是五十元。"
+answer: "That is fifty yuan in total."
+acceptAlso: "The total comes to fifty yuan."
+srsWords: "that" "is" "fifty" "yuan" "in" "total" "the" "come" "to"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "空气污染很严重。"
-answer: "The air here is very dirty."
-acceptAlso: "The air here is badly polluted."
-srsWords: "the" "air" "here" "is" "very" "dirty" "badly"
+text: "把下面的句子翻译成英文"
+sentence: "请给我找零。"
+answer: "Please give me the change."
+acceptAlso: "I need my change, please."
+srsWords: "please" "give" "me" "the" "change" "i" "need" "my"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我们骑自行车代替开车。"
-answer: "We ride bikes instead of driving."
-acceptAlso: "Cycling replaces driving for us."
-srsWords: "we" "ride" "bike" "instead" "of" "drive" "cycling" "replace" "for" "us"
+text: "把下面的句子翻译成英文"
+sentence: "这里可以扫码支付吗？"
+answer: "Can I pay by scanning a code here?"
+acceptAlso: "Do you accept mobile payment?"
+srsWords: "can" "i" "pay" "by" "scan" "a" "code" "here" "do" "you" "accept" "mobile" "payment"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "塑料袋对环境有害。"
-answer: "Plastic bags are bad for the environment."
-acceptAlso: "Plastic harms the environment."
-srsWords: "plastic" "bag" "are" "bad" "for" "the" "environment" "harm"
+text: "把下面的句子翻译成英文"
+sentence: "我买不起这个。"
+answer: "I cannot afford this."
+acceptAlso: "This is beyond my budget."
+srsWords: "i" "cannot" "afford" "this" "is" "beyond" "my" "budget"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我们每年种树。"
-answer: "We plant trees every year."
-acceptAlso: "Trees are planted by us each year."
-srsWords: "we" "plant" "tree" "every" "year" "are" "plant" "by" "us" "each"
+text: "把下面的句子翻译成英文"
+sentence: "打折以后便宜多了。"
+answer: "It is much cheaper after the discount."
+acceptAlso: "With the discount it costs much less."
+srsWords: "it" "is" "much" "cheap" "after" "the" "discount" "with" "cost" "less"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "请节约用电。"
-answer: "Please save electricity."
-acceptAlso: "Do not waste power, please."
-srsWords: "please" "save" "electricity" "do" "not" "waste" "power"
+text: "把下面的句子翻译成英文"
+sentence: "请保留小票。"
+answer: "Please keep the receipt."
+acceptAlso: "Hold on to your receipt, please."
+srsWords: "please" "keep" "the" "receipt" "hold" "on" "to" "your"
 
 ---
-lessonTitle: "Lesson 7: Natural Disasters"
-description: "Translate A2 sentences about Natural Disasters"
-icon: "🌤️"
-color: "#06B6D4"
----
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "昨天发生了地震。"
-answer: "There was an earthquake yesterday."
-acceptAlso: "An earthquake hit yesterday."
-srsWords: "there" "was" "an" "earthquake" "yesterday" "hit"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "雨太大，路上积水了。"
-answer: "The rain was so heavy that the road flooded."
-acceptAlso: "Heavy rain flooded the streets."
-srsWords: "the" "rain" "was" "so" "heavy" "that" "road" "flood" "street"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "请大家待在安全的地方。"
-answer: "Please stay in a safe place."
-acceptAlso: "Everyone should remain somewhere safe."
-srsWords: "please" "stay" "in" "a" "safe" "place" "everyone" "should" "remain" "somewhere"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "台风将在明天登陆。"
-answer: "The storm will arrive tomorrow."
-acceptAlso: "A typhoon is coming tomorrow."
-srsWords: "the" "storm" "will" "arrive" "tomorrow" "a" "is" "coming"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "大风把树吹倒了。"
-answer: "The strong wind blew the tree down."
-acceptAlso: "A tree fell because of the wind."
-srsWords: "the" "strong" "wind" "blow" "tree" "down" "a" "fell" "because" "of"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我们需要准备一些食物和水。"
-answer: "We need to prepare some food and water."
-acceptAlso: "Get food and water ready, please."
-srsWords: "we" "need" "to" "prepare" "some" "food" "and" "water" "get" "ready" "please"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "政府发出了警报。"
-answer: "The government sent out a warning."
-acceptAlso: "There is a warning from the government."
-srsWords: "the" "government" "send" "out" "a" "warning" "there" "is" "from"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "地震时请躲在桌子下面。"
-answer: "Hide under the table during an earthquake."
-acceptAlso: "Get under a desk if the ground shakes."
-srsWords: "hide" "under" "the" "table" "during" "an" "earthquake" "get" "a" "desk" "if" "ground" "shake"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "这场洪水损坏了很多房子。"
-answer: "This flood damaged many houses."
-acceptAlso: "A lot of homes were hurt by the flood."
-srsWords: "this" "flood" "damaged" "many" "house" "a" "lot" "of" "home" "were" "hurt" "by" "the"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "救援队很快就到了。"
-answer: "The rescue team arrived very quickly."
-acceptAlso: "Help came soon after."
-srsWords: "the" "rescue" "team" "arrive" "very" "quickly" "help" "come" "soon" "after"
-
----
-lessonTitle: "Lesson 8: Camping"
-description: "Translate A2 sentences about Camping"
-icon: "🌤️"
-color: "#06B6D4"
+lessonTitle: "Lesson 4: 买菜购物"
+description: "Translate A2 sentences about Grocery Shopping"
+icon: "🛍️"
+color: "#F59E0B"
 ---
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我们周末去露营。"
-answer: "We are going camping at the weekend."
-acceptAlso: "We camp out on the weekend."
-srsWords: "we" "are" "going" "camping" "at" "the" "weekend" "camp" "out" "on"
+text: "把下面的句子翻译成英文"
+sentence: "我去买些水果和蔬菜。"
+answer: "I am going to buy some fruit and vegetables."
+acceptAlso: "I will get fruit and vegetables."
+srsWords: "i" "am" "going" "to" "buy" "some" "fruit" "and" "vegetable" "will" "get"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "请把帐篷搭好。"
-answer: "Please put up the tent."
-acceptAlso: "Set the tent up, please."
-srsWords: "please" "put" "up" "the" "tent" "set"
+text: "把下面的句子翻译成英文"
+sentence: "这些西红柿很新鲜。"
+answer: "These tomatoes are very fresh."
+acceptAlso: "The tomatoes look fresh."
+srsWords: "these" "tomato" "are" "very" "fresh" "the" "look"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我带了睡袋。"
-answer: "I brought a sleeping bag."
-acceptAlso: "My sleeping bag is with me."
-srsWords: "i" "bring" "a" "sleep" "bag" "my" "is" "with" "me"
+text: "把下面的句子翻译成英文"
+sentence: "请给我半公斤米。"
+answer: "Please give me a bag of rice."
+acceptAlso: "Half a kilogram of rice, please."
+srsWords: "please" "give" "me" "a" "bag" "of" "rice"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我们晚上生了一堆火。"
-answer: "We made a fire in the evening."
-acceptAlso: "A campfire was lit at night."
-srsWords: "we" "make" "a" "fire" "in" "the" "evening" "was" "light" "at" "night"
+text: "把下面的句子翻译成英文"
+sentence: "我每周买一次菜。"
+answer: "I buy food once a week."
+acceptAlso: "I do my food shopping weekly."
+srsWords: "i" "buy" "food" "once" "a" "week" "do" "my" "shopping" "weekly"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "请带走所有垃圾。"
-answer: "Please take all your rubbish away."
-acceptAlso: "Carry your trash out with you."
-srsWords: "please" "take" "all" "your" "rubbish" "away" "carry" "trash" "out" "with" "you"
+text: "把下面的句子翻译成英文"
+sentence: "苹果多少钱一公斤？"
+answer: "How much is a kilo of these apples?"
+acceptAlso: "What is the price per kilo for apples?"
+srsWords: "how" "much" "is" "a" "kilo" "of" "these" "apple" "what" "the" "price" "per" "for"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "夜里很冷。"
-answer: "It is very cold at night."
-acceptAlso: "Nights are cold out here."
-srsWords: "it" "is" "very" "cold" "at" "night" "night" "are" "out" "here"
+text: "把下面的句子翻译成英文"
+sentence: "我自己带了一个袋子。"
+answer: "I brought my own bag."
+acceptAlso: "I have my own shopping bag with me."
+srsWords: "i" "bring" "my" "own" "bag" "have" "shopping" "with" "me"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我们睡在帐篷里。"
-answer: "We sleep in the tent."
-acceptAlso: "Our beds are inside the tent."
-srsWords: "we" "sleep" "in" "the" "tent" "our" "bed" "are" "inside"
+text: "把下面的句子翻译成英文"
+sentence: "肉在商店的后面。"
+answer: "The meat is at the back of the shop."
+acceptAlso: "You will find meat at the back."
+srsWords: "the" "meat" "is" "at" "back" "of" "shop" "you" "will" "find"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我在河边洗了手。"
-answer: "I washed my hands by the river."
-acceptAlso: "There is a river to wash in."
-srsWords: "i" "wash" "my" "hand" "by" "the" "river" "there" "is" "a" "to" "wash" "in"
+text: "把下面的句子翻译成英文"
+sentence: "今天鱼很便宜。"
+answer: "The fish is very cheap today."
+acceptAlso: "Fish is on sale today."
+srsWords: "the" "fish" "is" "very" "cheap" "today" "on" "sale"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "早上我听到了鸟叫。"
-answer: "I heard birds in the morning."
-acceptAlso: "Birds woke me up early."
-srsWords: "i" "hear" "bird" "in" "the" "morning" "wake" "me" "up" "early"
+text: "把下面的句子翻译成英文"
+sentence: "请帮我称一下。"
+answer: "Please weigh this for me."
+acceptAlso: "Could you weigh it, please?"
+srsWords: "please" "weigh" "this" "for" "me" "could" "you" "it"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "露营很有趣。"
-answer: "Camping is a lot of fun."
-acceptAlso: "It is fun to sleep outside."
-srsWords: "camping" "is" "a" "lot" "of" "fun" "it" "to" "sleep" "outside"
+text: "把下面的句子翻译成英文"
+sentence: "我买东西前先看价格。"
+answer: "I check the price before I buy something."
+acceptAlso: "I always look at prices first."
+srsWords: "i" "check" "the" "price" "before" "buy" "something" "always" "look" "at" "price" "first"
 
 ---
-lessonTitle: "Lesson 9: Beach"
-description: "Translate A2 sentences about Beach"
-icon: "🌤️"
-color: "#06B6D4"
----
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我们周六去了海滩。"
-answer: "We went to the beach on Saturday."
-acceptAlso: "Saturday we spent at the seaside."
-srsWords: "we" "go" "to" "the" "beach" "on" "saturday" "spend" "at" "seaside"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "海水很温暖。"
-answer: "The sea water is very warm."
-acceptAlso: "The water feels warm."
-srsWords: "the" "sea" "water" "is" "very" "warm" "feel"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "请不要在深水区游泳。"
-answer: "Please do not swim in deep water."
-acceptAlso: "Stay out of the deep sea, please."
-srsWords: "please" "do" "not" "swim" "in" "deep" "water" "stay" "out" "of" "the" "sea"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "孩子们在沙滩上玩。"
-answer: "The children are playing on the sand."
-acceptAlso: "Kids play on the beach."
-srsWords: "the" "child" "are" "play" "on" "sand" "kid" "play" "beach"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我涂了防晒霜。"
-answer: "I put on sun cream."
-acceptAlso: "Sunscreen protects my skin."
-srsWords: "i" "put" "on" "sun" "cream" "protect" "my" "skin"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我们捡了几个贝壳。"
-answer: "We collected a few shells."
-acceptAlso: "Some shells were picked up by us."
-srsWords: "we" "collect" "a" "few" "shell" "some" "were" "pick" "up" "by" "us"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "今天浪很大。"
-answer: "The waves are very big today."
-acceptAlso: "There are huge waves today."
-srsWords: "the" "wave" "are" "very" "big" "today" "there" "huge"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "请在阴凉处休息。"
-answer: "Please rest in the shade."
-acceptAlso: "Sit somewhere shady, please."
-srsWords: "please" "rest" "in" "the" "shade" "sit" "somewhere"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "海滩上人很多。"
-answer: "There are many people on the beach."
-acceptAlso: "The beach is crowded."
-srsWords: "there" "are" "many" "people" "on" "the" "beach" "is" "crowded"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我在海边看了日落。"
-answer: "I watched the sunset by the sea."
-acceptAlso: "We saw the sun go down at the beach."
-srsWords: "i" "watch" "the" "sunset" "by" "sea" "we" "saw" "sun" "go" "down" "at" "beach"
-
----
-lessonTitle: "Lesson 10: Mountains"
-description: "Translate A2 sentences about Mountains"
-icon: "🌤️"
-color: "#06B6D4"
+lessonTitle: "Lesson 5: 电子产品"
+description: "Translate A2 sentences about Electronics"
+icon: "🛍️"
+color: "#F59E0B"
 ---
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我们爬上了山顶。"
-answer: "We climbed to the top of the mountain."
-acceptAlso: "We reached the mountain top."
-srsWords: "we" "climb" "to" "the" "top" "of" "mountain" "reach"
+text: "把下面的句子翻译成英文"
+sentence: "我想买一台新电脑。"
+answer: "I want to buy a new computer."
+acceptAlso: "I would like to get a new computer."
+srsWords: "i" "want" "to" "buy" "a" "new" "computer" "would" "like" "get"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "山上的风景很美。"
-answer: "The view from the mountain is beautiful."
-acceptAlso: "You see a lovely view up there."
-srsWords: "the" "view" "from" "mountain" "is" "beautiful" "you" "see" "a" "lovely" "up" "there"
+text: "把下面的句子翻译成英文"
+sentence: "这个手机的电池不太好。"
+answer: "The battery of this phone is not very good."
+acceptAlso: "This phone has a weak battery."
+srsWords: "the" "battery" "of" "this" "phone" "is" "not" "very" "good" "has" "a" "weak"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "这条路很陡。"
-answer: "This hill is very high."
-acceptAlso: "The trail goes up sharply."
-srsWords: "this" "hill" "is" "very" "high" "the" "road" "go" "up"
+text: "把下面的句子翻译成英文"
+sentence: "保修期是两年。"
+answer: "The warranty is two years."
+acceptAlso: "You get a two-year guarantee."
+srsWords: "the" "warranty" "is" "two" "year" "you" "get" "a" "year" "guarantee"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "请带足够的水。"
-answer: "Please bring enough water."
-acceptAlso: "Take plenty of water with you."
-srsWords: "please" "bring" "enough" "water" "take" "plenty" "of" "with" "you"
+text: "把下面的句子翻译成英文"
+sentence: "请给我看一下充电器。"
+answer: "Please show me a charger."
+acceptAlso: "Could I see a charger, please?"
+srsWords: "please" "show" "me" "a" "charger" "could" "i" "see"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "山里空气很清新。"
-answer: "The air in the mountains is very fresh."
-acceptAlso: "Mountain air feels clean."
-srsWords: "the" "air" "in" "mountain" "is" "very" "fresh" "mountain" "feel" "clean"
+text: "把下面的句子翻译成英文"
+sentence: "这台电视屏幕很大。"
+answer: "This television has a big screen."
+acceptAlso: "The TV screen is quite large."
+srsWords: "this" "television" "has" "a" "big" "screen" "the" "tv" "is" "quite" "large"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我们走了三个小时。"
-answer: "We walked for three hours."
-acceptAlso: "Our walk lasted three hours."
-srsWords: "we" "walk" "for" "three" "hour" "our" "walk" "last"
+text: "把下面的句子翻译成英文"
+sentence: "我的耳机坏了。"
+answer: "My headphones are broken."
+acceptAlso: "My earphones do not work."
+srsWords: "my" "headphone" "are" "broken" "earphone" "do" "not" "work"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "山顶上很冷。"
-answer: "It is very cold on the top."
-acceptAlso: "The peak is cold."
-srsWords: "it" "is" "very" "cold" "on" "the" "top" "peak"
+text: "把下面的句子翻译成英文"
+sentence: "这个牌子很可靠。"
+answer: "This brand is very reliable."
+acceptAlso: "You can trust this brand."
+srsWords: "this" "brand" "is" "very" "reliable" "you" "can" "trust"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我拍了很多照片。"
-answer: "I took a lot of photos."
-acceptAlso: "Many pictures were taken by me."
-srsWords: "i" "take" "a" "lot" "of" "photo" "many" "picture" "were" "take" "by" "me"
+text: "把下面的句子翻译成英文"
+sentence: "我把它连上了无线网络。"
+answer: "I connected it to the internet."
+acceptAlso: "I got it onto the wireless network."
+srsWords: "i" "connect" "it" "to" "the" "internet" "got" "onto" "wireless" "network"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "请穿舒服的鞋。"
-answer: "Please wear comfortable shoes."
-acceptAlso: "Good shoes are important here."
-srsWords: "please" "wear" "comfortable" "shoe" "good" "are" "important" "here"
+text: "把下面的句子翻译成英文"
+sentence: "请帮我装好电池。"
+answer: "Please put the batteries in for me."
+acceptAlso: "Can you install the battery, please?"
+srsWords: "please" "put" "the" "battery" "in" "for" "me" "can" "you" "install" "battery"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我喜欢在山里散步。"
-answer: "I like walking in the mountains."
-acceptAlso: "Walking in the hills is something I enjoy."
-srsWords: "i" "like" "walking" "in" "the" "mountain" "hill" "is" "something" "enjoy"
----
-lessonTitle: "Lesson 11: Playing Football"
-description: "Translate A2 sentences about Playing Football"
-icon: "⚽"
-color: "#EC4899"
----
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我每周六踢足球。"
-answer: "I play football every Saturday."
-acceptAlso: "Saturdays are for soccer for me."
-srsWords: "i" "play" "football" "every" "saturday" "saturdays" "are" "for" "soccer" "me"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我们队赢了比赛。"
-answer: "Our team won the match."
-acceptAlso: "We were the winners of the game."
-srsWords: "our" "team" "win" "the" "match" "we" "were" "winner" "of" "game"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "他踢进了一个球。"
-answer: "He scored a goal."
-acceptAlso: "A goal was scored by him."
-srsWords: "he" "score" "a" "goal" "was" "by" "him"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "球场在学校旁边。"
-answer: "The football field is next to the school."
-acceptAlso: "The pitch is beside our school."
-srsWords: "the" "football" "field" "is" "next" "to" "school" "beside" "our"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我是守门员。"
-answer: "I am the player in goal."
-acceptAlso: "I play in goal."
-srsWords: "i" "am" "the" "player" "in" "goal" "play"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "请穿运动鞋。"
-answer: "Please wear sports shoes."
-acceptAlso: "Put on trainers, please."
-srsWords: "please" "wear" "sports" "shoe" "put" "on"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "比赛下午三点开始。"
-answer: "The match starts at three in the afternoon."
-acceptAlso: "Kick-off is at three pm."
-srsWords: "the" "match" "start" "at" "three" "in" "afternoon" "kick" "off" "is" "pm"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我们输了，但很开心。"
-answer: "We lost, but we were happy."
-acceptAlso: "Losing did not spoil our fun."
-srsWords: "we" "lost" "but" "were" "happy" "lose" "did" "not" "spoil" "our" "fun"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我受伤了，要休息一周。"
-answer: "I am hurt and need to rest for a week."
-acceptAlso: "An injury keeps me out for a week."
-srsWords: "i" "am" "hurt" "and" "need" "to" "rest" "for" "a" "week" "an" "keep" "me" "out"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "足球是我最喜欢的运动。"
-answer: "Football is my favourite sport."
-acceptAlso: "Soccer is the sport I love most."
-srsWords: "football" "is" "my" "favourite" "sport" "soccer" "the" "i" "love" "most"
+text: "把下面的句子翻译成英文"
+sentence: "这台相机拍照很清楚。"
+answer: "This camera takes very clear photos."
+acceptAlso: "Pictures from this camera are clear."
+srsWords: "this" "camera" "take" "very" "clear" "photo" "picture" "from" "are"
 
 ---
-lessonTitle: "Lesson 12: Reading Books"
-description: "Translate A2 sentences about Reading Books"
-icon: "⚽"
-color: "#EC4899"
+lessonTitle: "Lesson 6: 讨价还价"
+description: "Translate A2 sentences about Bargaining"
+icon: "🛍️"
+color: "#F59E0B"
 ---
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我每天晚上看书。"
-answer: "I read a book every evening."
-acceptAlso: "Reading is part of my evening."
-srsWords: "i" "read" "a" "book" "every" "evening" "reading" "is" "part" "of" "my"
+text: "把下面的句子翻译成英文"
+sentence: "能便宜一点吗？"
+answer: "Can you make it a little cheaper?"
+acceptAlso: "Could you lower the price a bit?"
+srsWords: "can" "you" "make" "it" "a" "little" "cheap" "could" "lower" "the" "price" "bit"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "这本书很有意思。"
-answer: "This book is very interesting."
-acceptAlso: "The book is really good."
-srsWords: "this" "book" "is" "very" "interesting" "the" "really" "good"
+text: "把下面的句子翻译成英文"
+sentence: "这是最低价了。"
+answer: "This is the lowest price."
+acceptAlso: "I cannot go lower than this."
+srsWords: "this" "is" "the" "low" "price" "i" "cannot" "go" "lower" "than"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我从图书馆借了两本书。"
-answer: "I borrowed two books from the library."
-acceptAlso: "Two library books are with me."
-srsWords: "i" "borrow" "two" "book" "from" "the" "library" "are" "with" "me"
+text: "把下面的句子翻译成英文"
+sentence: "我买两个，能打折吗？"
+answer: "If I buy two, can I get a discount?"
+acceptAlso: "Do I get a discount for buying two?"
+srsWords: "if" "i" "buy" "two" "can" "get" "a" "discount" "do" "for" "buy"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我喜欢看小说。"
-answer: "I like reading novels."
-acceptAlso: "Novels are my favourite kind of book."
-srsWords: "i" "like" "reading" "novel" "are" "my" "favourite" "kind" "of" "book"
+text: "把下面的句子翻译成英文"
+sentence: "太贵了，我不要了。"
+answer: "It is too expensive, I will not take it."
+acceptAlso: "That is too much, I will pass."
+srsWords: "it" "is" "too" "expensive" "i" "will" "not" "take" "that" "much" "pass"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "这本书有二百页。"
-answer: "This book has two hundred pages."
-acceptAlso: "It is a two-hundred-page book."
-srsWords: "this" "book" "has" "two" "hundred" "page" "it" "is" "a" "page"
+text: "把下面的句子翻译成英文"
+sentence: "八十元可以吗？"
+answer: "Is eighty yuan OK?"
+acceptAlso: "Would eighty yuan be all right?"
+srsWords: "is" "eighty" "yuan" "ok" "would" "be" "all" "right"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我读完了第一章。"
-answer: "I finished the first chapter."
-acceptAlso: "Chapter one is done."
-srsWords: "i" "finish" "the" "first" "chapter" "one" "is" "done"
+text: "把下面的句子翻译成英文"
+sentence: "别的地方更便宜。"
+answer: "It is cheaper in other shops."
+acceptAlso: "Other stores sell it for less."
+srsWords: "it" "is" "cheap" "in" "other" "shop" "store" "sell" "for" "less"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "请安静，我在看书。"
-answer: "Please be quiet, I am reading."
-acceptAlso: "I need silence while reading."
-srsWords: "please" "be" "quiet" "i" "am" "reading" "need" "silence" "while"
+text: "把下面的句子翻译成英文"
+sentence: "我给你一个好价格。"
+answer: "I will give you a good price."
+acceptAlso: "Let me offer you a better price."
+srsWords: "i" "will" "give" "you" "a" "good" "price" "let" "me" "offer" "better"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "这位作者写得很清楚。"
-answer: "The writer is easy to read."
-acceptAlso: "This writer is easy to follow."
-srsWords: "the" "writer" "is" "easy" "to" "read" "this" "follow"
+text: "把下面的句子翻译成英文"
+sentence: "好吧，成交。"
+answer: "OK, it is a deal."
+acceptAlso: "All right, we have a deal."
+srsWords: "ok" "it" "is" "a" "deal" "all" "right" "we" "have"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我把书放回了书架。"
-answer: "I put the book back on the shelf."
-acceptAlso: "The book is back on the shelf now."
-srsWords: "i" "put" "the" "book" "back" "on" "shelf" "is" "now"
+text: "把下面的句子翻译成英文"
+sentence: "我等打折的时候再买。"
+answer: "I buy things when they are on sale."
+acceptAlso: "I wait for sales before buying."
+srsWords: "i" "buy" "thing" "when" "they" "are" "on" "sale" "wait" "for" "sale" "before" "buy"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "读书让我放松。"
-answer: "Reading helps me relax."
-acceptAlso: "Books make me feel calm."
-srsWords: "reading" "help" "me" "relax" "book" "make" "feel" "calm"
+text: "把下面的句子翻译成英文"
+sentence: "这件东西值这个价。"
+answer: "This item is worth the price."
+acceptAlso: "It is good value for the money."
+srsWords: "this" "item" "is" "worth" "the" "price" "it" "good" "value" "for" "money"
 
 ---
-lessonTitle: "Lesson 13: Photography"
-description: "Translate A2 sentences about Photography"
-icon: "⚽"
-color: "#EC4899"
----
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我喜欢拍照。"
-answer: "I like taking photos."
-acceptAlso: "Photography is a hobby of mine."
-srsWords: "i" "like" "taking" "photo" "photography" "is" "a" "hobby" "of" "mine"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "请把相机递给我。"
-answer: "Please pass me the camera."
-acceptAlso: "Hand me the camera, please."
-srsWords: "please" "pass" "me" "the" "camera" "hand"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "这张照片很漂亮。"
-answer: "This photo is very beautiful."
-acceptAlso: "The picture looks great."
-srsWords: "this" "photo" "is" "very" "beautiful" "the" "picture" "look" "great"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "光线不太好。"
-answer: "The light is not very good."
-acceptAlso: "There is not enough light here."
-srsWords: "the" "light" "is" "not" "very" "good" "there" "enough" "here"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我在学用这台相机。"
-answer: "I am learning to use this camera."
-acceptAlso: "I am still learning this camera."
-srsWords: "i" "am" "learning" "to" "use" "this" "camera" "still"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "请把照片发给我。"
-answer: "Please send me the photos."
-acceptAlso: "Can you share the pictures with me?"
-srsWords: "please" "send" "me" "the" "photo" "can" "you" "share" "picture" "with"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我把照片存在电脑里。"
-answer: "I keep the photos on my computer."
-acceptAlso: "My pictures are saved on the computer."
-srsWords: "i" "keep" "the" "photo" "on" "my" "computer" "picture" "are" "save"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "他拍了很多风景照。"
-answer: "He took many landscape photos."
-acceptAlso: "A lot of scenery shots were taken by him."
-srsWords: "he" "take" "many" "landscape" "photo" "a" "lot" "of" "scenery" "shot" "were" "take" "by" "him"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "请站在那里别动。"
-answer: "Please stand there and do not move."
-acceptAlso: "Stay still right there, please."
-srsWords: "please" "stand" "there" "and" "do" "not" "move" "stay" "still" "right"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我想买一个新镜头。"
-answer: "I want to buy a new lens."
-acceptAlso: "A new lens is on my shopping list."
-srsWords: "i" "want" "to" "buy" "a" "new" "lens" "is" "on" "my" "shopping" "list"
-
----
-lessonTitle: "Lesson 14: Music & Instruments"
-description: "Translate A2 sentences about Music & Instruments"
-icon: "⚽"
-color: "#EC4899"
+lessonTitle: "Lesson 7: 礼物"
+description: "Translate A2 sentences about Gifts"
+icon: "🛍️"
+color: "#F59E0B"
 ---
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我弹钢琴。"
-answer: "I play the piano."
-acceptAlso: "Piano is my instrument."
-srsWords: "i" "play" "the" "piano" "is" "my" "instrument"
+text: "把下面的句子翻译成英文"
+sentence: "我在给我妹妹挑礼物。"
+answer: "I am choosing a gift for my sister."
+acceptAlso: "I am picking a present for my sister."
+srsWords: "i" "am" "choose" "a" "gift" "for" "my" "sister" "picking" "present"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "她唱歌很好听。"
-answer: "She sings very well."
-acceptAlso: "Her voice is lovely."
-srsWords: "she" "sing" "very" "well" "her" "voice" "is" "lovely"
+text: "把下面的句子翻译成英文"
+sentence: "你喜欢这个吗？"
+answer: "Do you like this one?"
+acceptAlso: "What do you think of this?"
+srsWords: "do" "you" "like" "this" "one" "what" "think" "of"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我每周上一次吉他课。"
-answer: "I have a guitar lesson once a week."
-acceptAlso: "My guitar class is weekly."
-srsWords: "i" "have" "a" "guitar" "lesson" "once" "week" "my" "class" "is" "weekly"
+text: "把下面的句子翻译成英文"
+sentence: "请帮我包装一下。"
+answer: "Please wrap it for me."
+acceptAlso: "Could you gift-wrap it, please?"
+srsWords: "please" "wrap" "it" "for" "me" "could" "you" "gift"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "请小声一点。"
-answer: "Please be a little quieter."
-acceptAlso: "Turn the volume down, please."
-srsWords: "please" "be" "a" "little" "quiet" "turn" "the" "volume" "down"
+text: "把下面的句子翻译成英文"
+sentence: "这是给你的生日礼物。"
+answer: "This is a birthday present for you."
+acceptAlso: "Here is your birthday gift."
+srsWords: "this" "is" "a" "birthday" "present" "for" "you" "here" "your" "gift"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我在学一首新歌。"
-answer: "I am learning a new song."
-acceptAlso: "There is a new song I am practising."
-srsWords: "i" "am" "learning" "a" "new" "song" "there" "is"
+text: "把下面的句子翻译成英文"
+sentence: "我不知道该买什么。"
+answer: "I do not know what to buy."
+acceptAlso: "I have no idea what to get."
+srsWords: "i" "do" "not" "know" "what" "to" "buy" "have" "no" "idea" "get"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "音乐让我心情好。"
-answer: "Music puts me in a good mood."
-acceptAlso: "Listening to music makes me happy."
-srsWords: "music" "put" "me" "in" "a" "good" "mood" "listen" "to" "make" "happy"
+text: "把下面的句子翻译成英文"
+sentence: "这个礼物不太贵。"
+answer: "This gift is not very expensive."
+acceptAlso: "The present did not cost much."
+srsWords: "this" "gift" "is" "not" "very" "expensive" "the" "present" "did" "cost" "much"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "他加入了学校的乐队。"
-answer: "He joined the school band."
-acceptAlso: "He plays in a band at school."
-srsWords: "he" "join" "the" "school" "band" "play" "in" "a" "at"
+text: "把下面的句子翻译成英文"
+sentence: "我可以写一张卡片吗？"
+answer: "Can I write a card?"
+acceptAlso: "May I add a small card?"
+srsWords: "can" "i" "write" "a" "card" "may" "add" "small"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我每天练习半小时。"
-answer: "I study for half an hour every day."
-acceptAlso: "Practice takes thirty minutes a day."
-srsWords: "i" "study" "for" "half" "an" "hour" "every" "day" "take" "thirty" "minute" "a"
+text: "把下面的句子翻译成英文"
+sentence: "别告诉他，这是个惊喜。"
+answer: "Do not tell him, it is a surprise."
+acceptAlso: "Keep it secret, it is a surprise."
+srsWords: "do" "not" "tell" "him" "it" "is" "a" "surprise" "keep" "secret"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "这首曲子很难。"
-answer: "This piece of music is very difficult."
-acceptAlso: "The song is hard to play."
-srsWords: "this" "piece" "of" "music" "is" "very" "difficult" "the" "song" "hard" "to" "play"
+text: "把下面的句子翻译成英文"
+sentence: "我送了她一束花。"
+answer: "I gave her some flowers."
+acceptAlso: "She got a bouquet of flowers from me."
+srsWords: "i" "give" "her" "some" "flower"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "你会演奏乐器吗？"
-answer: "Can you play an instrument?"
-acceptAlso: "Do you play any musical instrument?"
-srsWords: "can" "you" "play" "an" "instrument" "do" "any" "musical"
+text: "把下面的句子翻译成英文"
+sentence: "她很喜欢这份礼物。"
+answer: "She likes the gift very much."
+acceptAlso: "She was very happy with the present."
+srsWords: "she" "like" "the" "gift" "very" "much" "was" "happy" "with" "present"
 
 ---
-lessonTitle: "Lesson 15: Movies & TV"
-description: "Translate A2 sentences about Movies & TV"
-icon: "⚽"
-color: "#EC4899"
----
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我们今晚看一部电影。"
-answer: "We are watching a film tonight."
-acceptAlso: "A movie is on our plan this evening."
-srsWords: "we" "are" "watch" "a" "film" "tonight" "movie" "is" "on" "our" "plan" "this" "evening"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "这部电影很有意思。"
-answer: "This film is very interesting."
-acceptAlso: "The movie is a lot of fun."
-srsWords: "this" "film" "is" "very" "interesting" "the" "movie" "a" "lot" "of" "fun"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我喜欢看喜剧片。"
-answer: "I like watching comedies."
-acceptAlso: "Comedy films are my favourite."
-srsWords: "i" "like" "watch" "comedy" "comedy" "film" "are" "my" "favourite"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "电影院离这里不远。"
-answer: "The cinema is not far from here."
-acceptAlso: "The movie theater is nearby."
-srsWords: "the" "cinema" "is" "not" "far" "from" "here" "movie" "theater" "nearby"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "请给我两张票。"
-answer: "Please give me two tickets."
-acceptAlso: "Two tickets, please."
-srsWords: "please" "give" "me" "two" "ticket"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我很少看电视。"
-answer: "I rarely watch TV."
-acceptAlso: "Television is not something I watch often."
-srsWords: "i" "rarely" "watch" "tv" "television" "is" "not" "something" "often"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "这个节目很受欢迎。"
-answer: "This programme is very popular."
-acceptAlso: "The show has many viewers."
-srsWords: "this" "programme" "is" "very" "popular" "the" "show" "has" "many"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "电影八点开始。"
-answer: "The film starts at eight."
-acceptAlso: "The movie begins at eight o'clock."
-srsWords: "the" "film" "start" "at" "eight" "movie" "begin" "o'clock"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我看了两遍才明白。"
-answer: "I watched it twice before I understood."
-acceptAlso: "It took two watches to get it."
-srsWords: "i" "watch" "it" "twice" "before" "understand" "take" "two" "watch" "to" "get"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "请打开字幕。"
-answer: "Please turn up the sound."
-acceptAlso: "Can we have the subtitles on?"
-srsWords: "please" "turn" "up" "the" "sound" "can" "we" "have"
-
----
-lessonTitle: "Lesson 16: Gaming"
-description: "Translate A2 sentences about Gaming"
-icon: "⚽"
-color: "#EC4899"
+lessonTitle: "Lesson 8: 退款"
+description: "Translate A2 sentences about Refunds"
+icon: "🛍️"
+color: "#F59E0B"
 ---
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我周末玩电子游戏。"
-answer: "I play video games at the weekend."
-acceptAlso: "Gaming is my weekend hobby."
-srsWords: "i" "play" "video" "game" "at" "the" "weekend" "game" "is" "my" "hobby"
+text: "把下面的句子翻译成英文"
+sentence: "我可以退货吗？"
+answer: "Can I return this?"
+acceptAlso: "May I give this back?"
+srsWords: "can" "i" "return" "this" "may" "give" "back"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "这个游戏很难。"
-answer: "This game is very difficult."
-acceptAlso: "The game is quite hard."
-srsWords: "this" "game" "is" "very" "difficult" "the" "quite" "hard"
+text: "把下面的句子翻译成英文"
+sentence: "我想换一个尺码。"
+answer: "I want to change it for another size."
+acceptAlso: "I would like to exchange the size."
+srsWords: "i" "want" "to" "change" "it" "for" "another" "size" "would" "like" "exchange" "the"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我和朋友一起联网玩。"
-answer: "I play online with my friends."
-acceptAlso: "My friends and I game together online."
-srsWords: "i" "play" "online" "with" "my" "friend" "and" "game" "together"
+text: "把下面的句子翻译成英文"
+sentence: "请出示你的小票。"
+answer: "Please show your receipt."
+acceptAlso: "Can I see the receipt, please?"
+srsWords: "please" "show" "your" "receipt" "can" "i" "see" "the"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "请把手柄递给我。"
-answer: "Please pass me the controller."
-acceptAlso: "Give me the game controller, please."
-srsWords: "please" "pass" "me" "the" "controller" "give" "game"
+text: "把下面的句子翻译成英文"
+sentence: "这个坏了，我要退款。"
+answer: "This is broken, I want a refund."
+acceptAlso: "It does not work, so I want my money back."
+srsWords: "this" "is" "broken" "i" "want" "a" "refund" "it" "does" "not" "work" "so" "my" "money" "back"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我赢了这一关。"
-answer: "I won this level."
-acceptAlso: "I beat this stage of the game."
-srsWords: "i" "win" "this" "level" "beat" "stage" "of" "the" "game"
+text: "把下面的句子翻译成英文"
+sentence: "退款要等三天。"
+answer: "The refund takes three days."
+acceptAlso: "You will get your money back in three days."
+srsWords: "the" "refund" "take" "three" "day" "you" "will" "get" "your" "money" "back" "in"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "不要玩太久。"
-answer: "Do not play for too long."
-acceptAlso: "You should not game for hours."
-srsWords: "do" "not" "play" "for" "too" "long" "you" "should" "game" "hour"
+text: "把下面的句子翻译成英文"
+sentence: "没有小票不能退货。"
+answer: "You cannot return it without a receipt."
+acceptAlso: "No refunds without the receipt."
+srsWords: "you" "cannot" "return" "it" "without" "a" "receipt" "no" "refund" "the"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "游戏画面很漂亮。"
-answer: "The graphics of the game are beautiful."
-acceptAlso: "The game looks great."
-srsWords: "the" "graphics" "of" "game" "are" "beautiful" "look" "great"
+text: "把下面的句子翻译成英文"
+sentence: "我上周买了这件衣服。"
+answer: "I bought this piece of clothing last week."
+acceptAlso: "I got this last week."
+srsWords: "i" "buy" "this" "piece" "of" "clothing" "last" "week" "got"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我注册了一个账号。"
-answer: "I registered an account."
-acceptAlso: "I signed up for a game account."
-srsWords: "i" "register" "an" "account" "sign" "up" "for" "a" "game"
+text: "把下面的句子翻译成英文"
+sentence: "我可以换别的颜色吗？"
+answer: "Can I change it for another colour?"
+acceptAlso: "May I swap it for a different color?"
+srsWords: "can" "i" "change" "it" "for" "another" "colour" "may" "a" "different" "color"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我的电脑运行不了这个游戏。"
-answer: "My computer cannot run this game."
-acceptAlso: "The game will not work on my computer."
-srsWords: "my" "computer" "cannot" "run" "this" "game" "the" "will" "not" "work" "on"
+text: "把下面的句子翻译成英文"
+sentence: "商店给了我一张代金券。"
+answer: "The shop gave me a gift card."
+acceptAlso: "They offered me a store coupon."
+srsWords: "the" "shop" "give" "me" "a" "gift" "card" "they" "offer" "store"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "玩游戏让我放松。"
-answer: "Playing games helps me relax."
-acceptAlso: "Gaming makes me feel calm."
-srsWords: "play" "game" "help" "me" "relax" "game" "make" "feel" "calm"
+text: "把下面的句子翻译成英文"
+sentence: "退货期限是一个月。"
+answer: "The return period is one month."
+acceptAlso: "You have a month to return items."
+srsWords: "the" "return" "period" "is" "one" "month" "you" "have" "a" "to" "item"
 
 ---
-lessonTitle: "Lesson 17: Painting"
-description: "Translate A2 sentences about Painting"
-icon: "⚽"
-color: "#EC4899"
----
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我喜欢画画。"
-answer: "I like painting."
-acceptAlso: "Painting is what I enjoy doing."
-srsWords: "i" "like" "painting" "is" "what" "enjoy" "doing"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "她画了一幅风景画。"
-answer: "She painted a landscape."
-acceptAlso: "A picture of the countryside was painted by her."
-srsWords: "she" "paint" "a" "landscape" "picture" "of" "the" "countryside" "was" "by" "her"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "请给我一支画笔。"
-answer: "Please give me a brush."
-acceptAlso: "I need a paintbrush, please."
-srsWords: "please" "give" "me" "a" "brush" "i" "need"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "这些颜色很鲜艳。"
-answer: "These colours are very bright."
-acceptAlso: "The colors are really vivid."
-srsWords: "these" "colour" "are" "very" "bright" "the" "color" "really" "vivid"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我在学水彩画。"
-answer: "I am learning watercolour painting."
-acceptAlso: "Watercolors are what I am studying now."
-srsWords: "i" "am" "learning" "watercolour" "painting" "watercolor" "are" "what" "study" "now"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "这幅画挂在墙上。"
-answer: "The painting hangs on the wall."
-acceptAlso: "There is a picture on the wall."
-srsWords: "the" "painting" "hang" "on" "wall" "there" "is" "a" "picture"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "美术课在下午。"
-answer: "The art class is in the afternoon."
-acceptAlso: "My art lesson is in the afternoon."
-srsWords: "the" "art" "class" "is" "in" "afternoon" "my" "lesson"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我用了一个小时画完。"
-answer: "It took me one hour to finish it."
-acceptAlso: "I spent an hour painting it."
-srsWords: "it" "take" "me" "one" "hour" "to" "finish" "i" "spend" "an" "painting"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "颜料还没干。"
-answer: "The paint is not dry yet."
-acceptAlso: "Wait, the paint is still wet."
-srsWords: "the" "paint" "is" "not" "dry" "yet" "wait" "still" "wet"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "他想成为一名画家。"
-answer: "He wants to become a painter."
-acceptAlso: "Being an artist is his dream."
-srsWords: "he" "want" "to" "become" "a" "painter" "being" "an" "artist" "is" "his" "dream"
-
----
-lessonTitle: "Lesson 18: Hiking"
-description: "Translate A2 sentences about Hiking"
-icon: "⚽"
-color: "#EC4899"
+lessonTitle: "Lesson 9: 尺码与颜色"
+description: "Translate A2 sentences about Sizes & Colors"
+icon: "🛍️"
+color: "#F59E0B"
 ---
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我们周日去徒步。"
-answer: "We are going hiking on Sunday."
-acceptAlso: "Sunday is our hiking day."
-srsWords: "we" "are" "going" "hiking" "on" "sunday" "is" "our" "day"
+text: "把下面的句子翻译成英文"
+sentence: "你穿什么尺码？"
+answer: "What size do you wear?"
+acceptAlso: "Which size are you?"
+srsWords: "what" "size" "do" "you" "wear" "which" "are"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "这条路很长。"
-answer: "This trail is very long."
-acceptAlso: "The path goes on for miles."
-srsWords: "this" "trail" "is" "very" "long" "the" "path" "go" "on" "for" "mile"
+text: "把下面的句子翻译成英文"
+sentence: "我穿中号。"
+answer: "I wear a medium."
+acceptAlso: "Medium fits me."
+srsWords: "i" "wear" "a" "medium" "fit" "me"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "请穿舒服的鞋。"
-answer: "Please wear comfortable shoes."
-acceptAlso: "Good walking shoes are needed."
-srsWords: "please" "wear" "comfortable" "shoe" "good" "walking" "are" "need"
+text: "把下面的句子翻译成英文"
+sentence: "有红色的吗？"
+answer: "Do you have a red one?"
+acceptAlso: "Is it available in red?"
+srsWords: "do" "you" "have" "a" "red" "one" "is" "it" "available" "in"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我带了一些水和零食。"
-answer: "I brought some water and snacks."
-acceptAlso: "Water and snacks are in my bag."
-srsWords: "i" "bring" "some" "water" "and" "snack" "are" "in" "my" "bag"
+text: "把下面的句子翻译成英文"
+sentence: "这个蓝色太深了。"
+answer: "This blue is too dark."
+acceptAlso: "The blue is a bit dark."
+srsWords: "this" "blue" "is" "too" "dark" "the" "a" "bit"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "山里的空气很好。"
-answer: "The air in the mountains is very good."
-acceptAlso: "Mountain air is fresh."
-srsWords: "the" "air" "in" "mountain" "is" "very" "good" "mountain" "fresh"
+text: "把下面的句子翻译成英文"
+sentence: "我想要浅一点的颜色。"
+answer: "I want a lighter colour."
+acceptAlso: "I prefer a lighter color."
+srsWords: "i" "want" "a" "lighter" "colour" "prefer" "color"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我们在山顶休息。"
-answer: "We rest at the top of the hill."
-acceptAlso: "There is a break when we reach the top."
-srsWords: "we" "rest" "at" "the" "top" "of" "hill" "there" "is" "a" "break" "when" "reach"
+text: "把下面的句子翻译成英文"
+sentence: "这双鞋是三十八码。"
+answer: "These shoes are size thirty-eight."
+acceptAlso: "The shoes are a thirty-eight."
+srsWords: "these" "shoe" "are" "size" "thirty" "eight" "the" "a"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "请跟着路标走。"
-answer: "Please follow the signs."
-acceptAlso: "Stay on the marked path, please."
-srsWords: "please" "follow" "the" "sign" "stay" "on" "marked" "path"
+text: "把下面的句子翻译成英文"
+sentence: "大号已经卖完了。"
+answer: "The large size is sold out."
+acceptAlso: "Large is out of stock."
+srsWords: "the" "large" "size" "is" "sell" "out" "of" "stock"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我走了两个小时。"
-answer: "I walked for two hours."
-acceptAlso: "My walk took two hours."
-srsWords: "i" "walk" "for" "two" "hour" "my" "walk" "take"
+text: "把下面的句子翻译成英文"
+sentence: "这条裙子和你的包很配。"
+answer: "This dress matches your bag well."
+acceptAlso: "The dress goes well with your bag."
+srsWords: "this" "dress" "match" "your" "bag" "well" "the" "go" "with"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我的脚很疼。"
-answer: "My feet hurt a lot."
-acceptAlso: "My feet are sore after walking."
-srsWords: "my" "foot" "hurt" "a" "lot" "are" "sore" "after" "walking"
+text: "把下面的句子翻译成英文"
+sentence: "我不喜欢这个图案。"
+answer: "I do not like this pattern."
+acceptAlso: "This design is not for me."
+srsWords: "i" "do" "not" "like" "this" "pattern" "design" "is" "for" "me"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "徒步是很好的运动。"
-answer: "Hiking is very good exercise."
-acceptAlso: "Hiking is a great way to keep fit."
-srsWords: "hiking" "is" "very" "good" "exercise" "a" "great" "way" "to" "keep" "fit"
+text: "把下面的句子翻译成英文"
+sentence: "黑色和白色都很百搭。"
+answer: "Black and white both go with everything."
+acceptAlso: "Both black and white match anything."
+srsWords: "black" "and" "white" "both" "go" "with" "everything" "match" "anything"
 
 ---
-lessonTitle: "Lesson 19: Swimming"
-description: "Translate A2 sentences about Swimming"
-icon: "⚽"
-color: "#EC4899"
----
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我每周去游泳两次。"
-answer: "I go swimming twice a week."
-acceptAlso: "I swim two times every week."
-srsWords: "i" "go" "swimming" "twice" "a" "week" "swim" "two" "times" "every"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "游泳池很干净。"
-answer: "The swimming pool is very clean."
-acceptAlso: "The pool is well kept."
-srsWords: "the" "swimming" "pool" "is" "very" "clean" "well" "keep"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我六岁学会游泳。"
-answer: "I learned to swim when I was six."
-acceptAlso: "At six years old I could swim."
-srsWords: "i" "learn" "to" "swim" "when" "was" "six" "at" "year" "old" "could"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "请先在浅水区游。"
-answer: "Please swim in the shallow area first."
-acceptAlso: "Stay in the shallow end, please."
-srsWords: "please" "swim" "in" "the" "shallow" "area" "first" "stay" "end"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "水有点凉。"
-answer: "The water is a little cold."
-acceptAlso: "It feels cool in the water."
-srsWords: "the" "water" "is" "a" "little" "cold" "it" "feel" "cool" "in"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我游了十个来回。"
-answer: "I swam ten times."
-acceptAlso: "Ten laps were swum by me."
-srsWords: "i" "swim" "ten" "times" "were" "swim" "by" "me"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "请戴上泳帽。"
-answer: "Please put on a swimming cap."
-acceptAlso: "A swim cap is needed here."
-srsWords: "please" "put" "on" "a" "swimming" "cap" "swim" "is" "need" "here"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我不会潜水。"
-answer: "I cannot dive."
-acceptAlso: "Diving is not something I can do."
-srsWords: "i" "cannot" "dive" "diving" "is" "not" "something" "can" "do"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "游泳后我很饿。"
-answer: "I am very hungry after swimming."
-acceptAlso: "Swimming makes me hungry."
-srsWords: "i" "am" "very" "hungry" "after" "swimming" "make" "me"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "游泳对全身都有好处。"
-answer: "Swimming is good for the whole body."
-acceptAlso: "It exercises your entire body."
-srsWords: "swimming" "is" "good" "for" "the" "whole" "body" "it" "exercise" "your" "entire"
-
----
-lessonTitle: "Lesson 20: Dancing"
-description: "Translate A2 sentences about Dancing"
-icon: "⚽"
-color: "#EC4899"
+lessonTitle: "Lesson 10: 网上购物"
+description: "Translate A2 sentences about Online Shopping"
+icon: "🛍️"
+color: "#F59E0B"
 ---
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我喜欢跳舞。"
-answer: "I like dancing."
-acceptAlso: "Dancing is something I enjoy."
-srsWords: "i" "like" "dancing" "is" "something" "enjoy"
+text: "把下面的句子翻译成英文"
+sentence: "我网购了一件外套。"
+answer: "I bought a coat online."
+acceptAlso: "I ordered a jacket on the internet."
+srsWords: "i" "buy" "a" "coat" "online" "order" "jacket" "on" "the" "internet"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我们每周上一次舞蹈课。"
-answer: "We have a dance class once a week."
-acceptAlso: "Our dance lesson is weekly."
-srsWords: "we" "have" "a" "dance" "class" "once" "week" "our" "lesson" "is" "weekly"
+text: "把下面的句子翻译成英文"
+sentence: "送货要三天。"
+answer: "Delivery takes three days."
+acceptAlso: "It will arrive in three days."
+srsWords: "delivery" "take" "three" "day" "it" "will" "arrive" "in"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "请跟着音乐的节奏。"
-answer: "Please follow the rhythm of the music."
-acceptAlso: "Move with the beat, please."
-srsWords: "please" "follow" "the" "rhythm" "of" "music" "move" "with" "beat"
+text: "把下面的句子翻译成英文"
+sentence: "运费是十元。"
+answer: "The delivery cost is ten yuan."
+acceptAlso: "Shipping is ten yuan."
+srsWords: "the" "delivery" "cost" "is" "ten" "yuan" "shipping"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "她跳得很优美。"
-answer: "She dances very gracefully."
-acceptAlso: "Her dancing is beautiful."
-srsWords: "she" "dance" "very" "gracefully" "her" "dancing" "is" "beautiful"
+text: "把下面的句子翻译成英文"
+sentence: "我可以货到付款吗？"
+answer: "Can I pay when it arrives?"
+acceptAlso: "Do you accept cash on delivery?"
+srsWords: "can" "i" "pay" "when" "it" "arrive" "do" "you" "accept" "cash" "on" "delivery"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我想学跳拉丁舞。"
-answer: "I want to learn Latin dance."
-acceptAlso: "Latin dancing is what I want to learn."
-srsWords: "i" "want" "to" "learn" "latin" "dance" "dancing" "is" "what"
+text: "把下面的句子翻译成英文"
+sentence: "我查了一下顾客评价。"
+answer: "I checked the customer reviews."
+acceptAlso: "I read what other buyers said."
+srsWords: "i" "check" "the" "customer" "review" "read" "what" "other" "buyer" "say"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "舞会在周六晚上。"
-answer: "The dance party is on Saturday evening."
-acceptAlso: "There is a dance on Saturday night."
-srsWords: "the" "dance" "party" "is" "on" "saturday" "evening" "there" "a" "night"
+text: "把下面的句子翻译成英文"
+sentence: "这家网站经常打折。"
+answer: "This website often has sales."
+acceptAlso: "The site has discounts quite often."
+srsWords: "this" "website" "often" "has" "sale" "the" "site" "discount" "quite"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我不太会跳舞。"
-answer: "I am not very good at dancing."
-acceptAlso: "Dancing is not my strong point."
-srsWords: "i" "am" "not" "very" "good" "at" "dancing" "is" "my" "strong" "point"
+text: "把下面的句子翻译成英文"
+sentence: "我把东西放进购物车。"
+answer: "I put the item in the shopping cart."
+acceptAlso: "I added it to my basket."
+srsWords: "i" "put" "the" "item" "in" "shopping" "cart" "add" "it" "to" "my" "basket"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "音乐很好听。"
-answer: "The music is very nice."
-acceptAlso: "The sound of the music is lovely."
-srsWords: "the" "music" "is" "very" "nice" "sound" "of" "lovely"
+text: "把下面的句子翻译成英文"
+sentence: "包裹今天早上到了。"
+answer: "The parcel arrived this morning."
+acceptAlso: "My package came this morning."
+srsWords: "the" "parcel" "arrive" "this" "morning" "my" "package" "come"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我们跳了一整晚。"
-answer: "We danced all evening."
-acceptAlso: "The dancing lasted the whole night."
-srsWords: "we" "dance" "all" "evening" "the" "dancing" "last" "whole" "night"
+text: "把下面的句子翻译成英文"
+sentence: "我要查询我的订单。"
+answer: "I want to check my order."
+acceptAlso: "I would like to track my order."
+srsWords: "i" "want" "to" "check" "my" "order" "would" "like" "track"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "跳舞让我很开心。"
-answer: "Dancing makes me very happy."
-acceptAlso: "I feel happy when I dance."
-srsWords: "dancing" "make" "me" "very" "happy" "i" "feel" "when" "dance"
-
+text: "把下面的句子翻译成英文"
+sentence: "网上买东西很方便。"
+answer: "Buying things online is very convenient."
+acceptAlso: "Shopping on the internet is handy."
+srsWords: "buy" "thing" "online" "is" "very" "convenient" "shopping" "on" "the" "internet" "handy"
