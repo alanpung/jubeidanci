@@ -9,6 +9,7 @@ import { useMobileKeyboardOpen } from "@/hooks/use-mobile-keyboard-open";
 import { generateAlternativeTranslations } from "@/lib/similarity";
 import {
   markTranslation,
+  markTranslationSentence,
   type MarkingResult,
   type MarkingGrade,
   type SlotState,
@@ -70,6 +71,18 @@ interface Props {
   direction: "forward" | "backward" | null;
   language: string;
   autoplayAudio?: boolean;
+  /**
+   * CEFR level of the unit (e.g. "C1"). At C1/C2 the exercise switches to
+   * sentence mode: one full-width box, no per-word hints, and a meaning-based
+   * grader — because an advanced translation has many acceptable wordings.
+   */
+  level?: string | null;
+}
+
+/** C1/C2 use sentence mode; A1–B2 keep the per-word boxes. */
+function isSentenceModeLevel(level?: string | null): boolean {
+  const l = (level ?? "").toUpperCase();
+  return l === "C1" || l === "C2";
 }
 
 interface AnalyzedWord {
@@ -98,7 +111,9 @@ export function Translation({
   direction,
   language,
   autoplayAudio = true,
+  level,
 }: Props) {
+  const sentenceMode = isSentenceModeLevel(level);
   const [analysis, setAnalysis] = useState<SentenceAnalysisData | null>(null);
   const [submitted, setSubmitted] = useState(false);
   // Pre-submit hint toggle: reveals the Chinese gloss under every word box so
@@ -106,11 +121,14 @@ export function Translation({
   const [showHints, setShowHints] = useState(false);
   // One entry per answer word; the user fills in each box.
   const [userInputs, setUserInputs] = useState<string[]>([]);
+  // Sentence mode (C1/C2): the whole translation typed in one box.
+  const [sentenceInput, setSentenceInput] = useState("");
   const [marking, setMarking] = useState<MarkingResult | null>(null);
   const isKeyboardOpen = useMobileKeyboardOpen();
   const promptRef = useRef<HTMLDivElement>(null);
   // Refs to each per-word box so Space can move focus to the next one.
   const inputRefs = useRef<(HTMLInputElement | null)[]>([]);
+  const sentenceInputRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
     setSubmitted(false);
@@ -118,6 +136,7 @@ export function Translation({
     setUserInputs(
       exercise.answer.trim().split(/\s+/).filter(Boolean).map(() => ""),
     );
+    setSentenceInput("");
     setMarking(null);
   }, [exercise.sentence, exercise.answer]);
 
@@ -283,6 +302,20 @@ export function Translation({
 
   const handleSubmit = useCallback(() => {
     if (submitted) return;
+    if (sentenceMode) {
+      const typed = sentenceInput.trim();
+      const result = markTranslationSentence(typed, allAnswers);
+      setMarking(result);
+      setSubmitted(true);
+      // Drop focus so the global "Enter advances" handler (which ignores
+      // events coming from an input) can pick up the next Enter.
+      sentenceInputRef.current?.blur();
+      onResult(result.passed, typed || exercise.answer, result.score);
+      if (!exercise.noAudio?.includes("answer")) {
+        play(exercise.answer, "en");
+      }
+      return;
+    }
     const joined = userInputs.join(" ").trim();
     const result = markTranslation(userInputs, allAnswers);
     setMarking(result);
@@ -291,7 +324,17 @@ export function Translation({
     if (!exercise.noAudio?.includes("answer")) {
       play(exercise.answer, "en");
     }
-  }, [submitted, userInputs, allAnswers, onResult, exercise.answer, exercise.noAudio, play]);
+  }, [
+    submitted,
+    sentenceMode,
+    sentenceInput,
+    userInputs,
+    allAnswers,
+    onResult,
+    exercise.answer,
+    exercise.noAudio,
+    play,
+  ]);
 
   // First press submits (reveals per-box colour feedback); second press advances.
   const goNext = useCallback(() => {
@@ -442,27 +485,31 @@ export function Translation({
               <Volume2 className="h-4 w-4" />
               English
             </button>
-            <button
-              type="button"
-              onClick={(e) => {
-                e.stopPropagation();
-                setShowHints((v) => !v);
-              }}
-              aria-pressed={showHints}
-              aria-label={showHints ? "隐藏提示" : "显示提示"}
-              title={showHints ? "隐藏提示" : "显示提示"}
-              className={`inline-flex h-10 items-center gap-1.5 rounded-full px-3.5 text-xs font-bold shadow-sm border-b-2 transition-all active:border-b-0 active:mt-0.5 ${
-                showHints
-                  ? "bg-amber-400 text-amber-900 border-amber-500 hover:bg-amber-400/90"
-                  : "bg-white text-amber-500 border-2 border-amber-300 hover:bg-amber-50"
-              }`}
-            >
-              <Lightbulb
-                className="h-4 w-4"
-                fill={showHints ? "currentColor" : "none"}
-              />
-              提示
-            </button>
+            {/* Hint toggle — hidden in sentence mode (C1/C2): the whole point
+                of that mode is to translate without word-level scaffolding. */}
+            {!sentenceMode && (
+              <button
+                type="button"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  setShowHints((v) => !v);
+                }}
+                aria-pressed={showHints}
+                aria-label={showHints ? "隐藏提示" : "显示提示"}
+                title={showHints ? "隐藏提示" : "显示提示"}
+                className={`inline-flex h-10 items-center gap-1.5 rounded-full px-3.5 text-xs font-bold shadow-sm border-b-2 transition-all active:border-b-0 active:mt-0.5 ${
+                  showHints
+                    ? "bg-amber-400 text-amber-900 border-amber-500 hover:bg-amber-400/90"
+                    : "bg-white text-amber-500 border-2 border-amber-300 hover:bg-amber-50"
+                }`}
+              >
+                <Lightbulb
+                  className="h-4 w-4"
+                  fill={showHints ? "currentColor" : "none"}
+                />
+                提示
+              </button>
+            )}
           </div>
 
           <button
@@ -483,7 +530,9 @@ export function Translation({
         >
           {!submitted ? (
             <p className="text-center text-[11px] font-medium text-lingo-text-light">
-              Type each word, then press Enter to check · 满分 100，60 分及格
+              {sentenceMode
+                ? "Type the whole sentence, then press Enter to check · 满分 100，70 分及格"
+                : "Type each word, then press Enter to check · 满分 100，60 分及格"}
             </p>
           ) : marking ? (
             <div className={`flex flex-col items-center gap-1.5 ${animClass}`}>
@@ -528,6 +577,70 @@ export function Translation({
           ) : null}
         </div>
 
+        {/* Sentence mode (C1/C2): one full-width box for the whole English
+            sentence — no word boxes, no POS tags, no hints. The grader is
+            meaning-based, so any faithful wording passes. */}
+        {sentenceMode && (
+          <div
+            className={`w-full max-w-4xl mx-auto px-1 ${
+              isKeyboardOpen ? "mb-2" : "mb-4"
+            }`}
+          >
+            <input
+              ref={sentenceInputRef}
+              type="text"
+              value={sentenceInput}
+              disabled={submitted}
+              onChange={(e) => setSentenceInput(e.target.value)}
+              onKeyDown={(e) => {
+                if (e.key === "Enter") {
+                  e.preventDefault();
+                  if (!submitted) handleSubmit();
+                }
+              }}
+              onFocus={() => {
+                requestAnimationFrame(() => {
+                  promptRef.current?.scrollIntoView({
+                    block: "start",
+                    behavior: "instant" as ScrollBehavior,
+                  });
+                });
+              }}
+              placeholder="Type your English translation…"
+              autoFocus={!submitted}
+              enterKeyHint="done"
+              inputMode="text"
+              autoComplete="off"
+              autoCorrect="off"
+              autoCapitalize="sentences"
+              spellCheck={false}
+              className={`w-full rounded-2xl border-2 bg-white px-4 py-3.5 text-base sm:text-xl font-semibold text-lingo-text shadow-sm outline-none transition-all placeholder:text-lingo-text-light/50 disabled:opacity-80 ${
+                submitted
+                  ? marking && marking.passed
+                    ? "border-emerald-400 bg-emerald-50"
+                    : "border-rose-400 bg-rose-50"
+                  : "border-lingo-border focus:border-lingo-blue focus:shadow-[0_0_0_3px_rgba(28,176,246,0.15)]"
+              }`}
+              aria-label="Type your English translation"
+            />
+
+            {/* After submitting: the model answer, plus the learner's own
+                sentence with typos highlighted. */}
+            {submitted && (
+              <div className="mt-3 space-y-2">
+                <div className="rounded-2xl border-2 border-emerald-200 bg-emerald-50/60 p-3 sm:p-4">
+                  <span className="mb-1 block text-[11px] font-bold uppercase tracking-wider text-emerald-700">
+                    Model answer
+                  </span>
+                  <p className="text-sm sm:text-lg font-semibold leading-relaxed text-emerald-900">
+                    {exercise.answer}
+                  </p>
+                </div>
+              </div>
+            )}
+          </div>
+        )}
+
         {/* Compact per-word boxes. One input per answer word, sized to the
             length of the word it expects (short word → narrow box, long word
             → wide box), laid out in a single wrapping row (1–2 rows). The POS
@@ -535,6 +648,7 @@ export function Translation({
             next box, Enter checks. After submitting, each box turns green
             (matched) or red (not matched) and the correct word, Chinese
             meaning and IPA are revealed beneath it. */}
+        {!sentenceMode && (
         <div
           className={`w-full max-w-4xl mx-auto px-1 ${
             isKeyboardOpen ? "mb-2" : "mb-4"
@@ -698,9 +812,12 @@ export function Translation({
             })}
           </div>
         </div>
+        )}
 
-        {/* Alternative acceptable answers, shown after submitting */}
-        {submitted && orderedAnswers.length > 1 && (
+        {/* Alternative acceptable answers, shown after submitting. Sentence
+            mode already shows the model answer above and grades on meaning,
+            so the generated synonym list would just be noise there. */}
+        {!sentenceMode && submitted && orderedAnswers.length > 1 && (
           <div className={`w-full max-w-4xl mx-auto px-1 ${animClass}`}>
             <div className="mx-auto w-full max-w-2xl p-3 sm:p-4 bg-blue-50/40 border-2 border-blue-200 rounded-2xl shadow-sm space-y-1">
               <span className="block text-xs font-bold text-blue-700 uppercase tracking-wider">
