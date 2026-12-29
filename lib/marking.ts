@@ -31,6 +31,12 @@
 import { normalize } from "@/lib/similarity";
 import { isEquivalentToken } from "@/lib/synonyms";
 import type { Quality } from "@/lib/srs";
+import {
+  checkTargetWords,
+  countTargetsUsed,
+  type TargetWordReport,
+} from "@/lib/target-words";
+import { checkGrammar, grammarPenalty, type GrammarIssue } from "@/lib/grammar";
 
 // ---------------------------------------------------------------------------
 // Public types
@@ -75,6 +81,17 @@ export interface MarkingResult {
   passed: boolean;
   /** Non-zero deductions, for the breakdown line. */
   deductions: MarkingDeduction[];
+  /**
+   * Sentence mode only: the target vocabulary from the exercise's `srsWords`
+   * and whether the learner used each word. Absent for the strict per-word
+   * grader, which has no notion of a target list.
+   */
+  targetWords?: TargetWordReport[];
+  /**
+   * Sentence mode only: grammar issues detected in the learner's sentence.
+   * Absent (not empty) when the mode did not run the grammar checks.
+   */
+  grammarIssues?: GrammarIssue[];
 }
 
 // ---------------------------------------------------------------------------
@@ -545,36 +562,36 @@ export function markWriting(
 // Sentence-mode translation grading (C1 / C2)
 // ---------------------------------------------------------------------------
 //
-// At C1/C2 the learner types the whole English sentence into one box, so the
-// per-word-box grader above is the wrong tool: it charges "extra" for every
-// word that is not in the model answer, which is exactly what a legitimate
-// paraphrase is made of. An advanced translation almost never has one right
-// wording — "The study integrates quantitative, qualitative and ethnographic
-// data through triangulation" can be rendered faithfully in a dozen ways.
+// The exercise has two explicit purposes:
 //
-// The rubric here therefore flips from "did you reproduce the model's words"
-// to "did you cover the model's ideas, and is your English sound":
+//   1. Check the learner's VOCABULARY — did they actually use the words the
+//      lesson is teaching? Those words are the exercise's `srsWords` list.
+//   2. Check the learner's GRAMMAR — can they build a sentence that carries
+//      the meaning, with agreement, articles and tense intact?
 //
-//   - coverage  : how much of the model answer's content the learner actually
-//                 expressed — measured with the same synonym/lemma-aware
-//                 matching (`isEquivalentToken`), but scored as a *ratio* so
-//                 a paraphrase that drops nothing is not punished for wording.
-//   - order     : a light word-order penalty, capped, only when the learner
-//                 used exactly as many words as the model (so omissions do not
-//                 cascade into phantom scramble penalties).
-//   - typo      : spelling / inflection slips, same idea as the strict grader.
+// So the rubric is three independent components, each with its own cap:
 //
-// "extra" is deliberately free: adding a synonym, an article or a phrase the
-// model did not use is never an error when the meaning is covered. That is the
-// whole point of sentence mode.
+//   - target words : share of `srsWords` the learner expressed (any inflection,
+//                    synonym, or close spelling). This is the dominant term —
+//                    the vocabulary is the point of the exercise.
+//   - meaning      : share of the model answer's CONTENT words the learner
+//                    covered, order-independent. Catches "used the words but
+//                    said something else".
+//   - grammar      : high-precision agreement / article / modal checks from
+//                    `lib/grammar.ts`. Catches "right words, broken sentence".
+//
+// Word order is no longer charged separately: at C1/C2 a fronted adverbial is
+// a stylistic choice, and the grammar component already covers the structural
+// errors that matter. "Extra" words stay free — that is what a paraphrase is
+// made of.
 
 export const SENTENCE_RULES = {
-  /** Points lost per fraction of model content that is missing (max 60). */
-  coverage: { cap: 60 },
-  /** Word-order slips (only when word counts match). */
-  displaced: { per: 2, cap: 10, label: "词序错位" },
-  /** Spelling / morphology slips. */
-  typo: { per: 3, cap: 12, label: "拼写/形态" },
+  /** Target vocabulary from `srsWords` — the exercise's primary objective. */
+  targetWords: { cap: 50, label: "目标词汇" },
+  /** Meaning coverage over the model answer's content words. */
+  meaning: { cap: 30, label: "句意覆盖" },
+  /** Grammar: agreement, articles, modals — see `lib/grammar.ts`. */
+  grammar: { cap: 30, label: "语法" },
 } as const;
 
 /**
@@ -608,6 +625,11 @@ function isContentWord(token: string): boolean {
 /**
  * Grade a full typed sentence against one or more acceptable model answers.
  *
+ * `targetWords` is the exercise's `srsWords` list — the vocabulary the lesson
+ * is teaching. When provided, the grade is dominated by whether the learner
+ * actually used those words; when omitted (e.g. an exercise with no
+ * vocabulary list) the meaning + grammar components still work.
+ *
  * Returns the same `MarkingResult` shape as `markTranslation` so the exercise
  * UI, the lesson pipeline and the SRS quality mapping all keep working
  * unchanged. `slots` is empty (there are no per-word boxes in sentence mode);
@@ -617,6 +639,7 @@ function isContentWord(token: string): boolean {
 export function markTranslationSentence(
   userText: string,
   acceptedAnswers: string[],
+  targetWords: string[] = [],
 ): MarkingResult {
   const userTokens = tokenize(userText);
 
@@ -628,6 +651,8 @@ export function markTranslationSentence(
       userTokens: [],
       ...deriveBand(0),
       deductions: [],
+      targetWords: checkTargetWords([], targetWords),
+      grammarIssues: [],
     };
   }
 
@@ -636,16 +661,21 @@ export function markTranslationSentence(
   // credit for whichever is closest.
   let best: MarkingResult | null = null;
   for (const answer of acceptedAnswers) {
-    const candidate = gradeSentenceAgainst(userTokens, answer);
+    const candidate = gradeSentenceAgainst(userTokens, answer, targetWords, userText);
     if (!best || candidate.score > best.score) best = candidate;
   }
   if (!best) {
     return {
       score: 0,
       slots: [],
-      userTokens: userTokens.map((token) => ({ token, state: "blank" as UserTokenState })),
+      userTokens: userTokens.map((token) => ({
+        token,
+        state: "blank" as UserTokenState,
+      })),
       ...deriveBand(0),
       deductions: [],
+      targetWords: checkTargetWords(userTokens, targetWords),
+      grammarIssues: [],
     };
   }
   return best;
@@ -655,9 +685,28 @@ export function markTranslationSentence(
 function gradeSentenceAgainst(
   userTokens: string[],
   modelAnswer: string,
+  targetWords: string[],
+  originalText: string,
 ): MarkingResult {
   const modelTokens = tokenize(modelAnswer);
 
+  // --- 1. Target vocabulary ------------------------------------------------
+  // The exercise's `srsWords` list is the primary objective: did the learner
+  // use the words the lesson is teaching? Matching is inflection-tolerant
+  // (see lib/target-words.ts) so "integrate" is satisfied by "integrates".
+  //
+  // When the exercise has no target list, the vocabulary component is not
+  // scored and its 50 points are redistributed to meaning (→65) + grammar
+  // (→35), so the total still adds up to 100.
+  const targets = checkTargetWords(userTokens, targetWords);
+  const targetCount = targets.length;
+  const usedCount = countTargetsUsed(targets);
+  const hasTargets = targetCount > 0;
+  const targetPenalty = hasTargets
+    ? Math.round((1 - usedCount / targetCount) * SENTENCE_RULES.targetWords.cap)
+    : 0;
+
+  // --- 2. Meaning coverage -------------------------------------------------
   // Re-use the shared alignment to find which model words are covered. We only
   // read the aggregate counts; the per-slot states are irrelevant here.
   const a = alignTokens(userTokens, [modelAnswer]);
@@ -672,13 +721,12 @@ function gradeSentenceAgainst(
   // covered ones by re-checking each model content token against the learner's
   // tokens with the same synonym/lemma-aware equivalence the aligner uses, so
   // the number is independent of position and of any extra paraphrase words.
-  const userNormalized = userTokens.map((t) => t);
   let covered = 0;
   const usedUserForCoverage = new Array<boolean>(userTokens.length).fill(false);
   for (const modelTok of contentModelTokens) {
-    for (let j = 0; j < userNormalized.length; j++) {
+    for (let j = 0; j < userTokens.length; j++) {
       if (usedUserForCoverage[j]) continue;
-      const u = userNormalized[j];
+      const u = userTokens[j];
       const equivalent = isEquivalentToken(u, modelTok);
       const closeEnough = charSim(u, modelTok) >= 0.72;
       if (equivalent || closeEnough) {
@@ -690,70 +738,64 @@ function gradeSentenceAgainst(
   }
   const coverage = Math.min(1, covered / modelCount);
 
-  // Coverage curve. A faithful paraphrase routinely swaps a couple of words for
-  // synonyms the dictionary does not know ("integrates" → "combines"), so a
-  // small proportional gap is free. Beyond that the penalty grows with the
-  // missing fraction: a genuine paraphrase of the whole sentence stays in the
-  // 90s, while an answer that only covers half the ideas falls below the pass
-  // line.
-  const FREE_MISSING_RATIO = 0.1; // tolerate ~1 in 10 content words reworded
+  // Coverage curve: a small proportional gap is free (a faithful paraphrase
+  // routinely swaps a couple of words for synonyms), and the penalty grows
+  // with the missing fraction so half the ideas missing fails.
+  const FREE_MISSING_RATIO = 0.1;
   const missingCount = Math.max(0, modelCount - covered);
   const freeWords = Math.max(1, Math.round(modelCount * FREE_MISSING_RATIO));
   const chargeableMissing = Math.max(0, missingCount - freeWords);
-  // Squaring the chargeable share makes a small gap cheap and a large one
-  // expensive — the difference between "swapped two synonyms" and "wrote half
-  // the sentence".
   const chargeableShare = chargeableMissing / Math.max(1, modelCount);
-  const coveragePenalty = Math.min(
-    SENTENCE_RULES.coverage.cap,
-    Math.round(Math.pow(chargeableShare, 1.5) * SENTENCE_RULES.coverage.cap * 2.2),
+  const meaningCap = hasTargets
+    ? SENTENCE_RULES.meaning.cap
+    : SENTENCE_RULES.meaning.cap + SENTENCE_RULES.targetWords.cap;
+  const meaningPenalty = Math.min(
+    meaningCap,
+    Math.round(Math.pow(chargeableShare, 1.5) * meaningCap * 2.2),
   );
 
-  // Word order: at C1/C2 a fronted adverbial ("Through triangulation, the study
-  // …") is a stylistic choice, not an error, so the penalty is light and only
-  // applies when the learner used the same number of words as the model.
-  const userContentCount = userTokens.filter(isContentWord).length;
-  const countsEqual = userContentCount === modelCount;
-  const displacedPenalty = countsEqual
-    ? Math.min(
-        SENTENCE_RULES.displaced.cap,
-        a.displacedCount * SENTENCE_RULES.displaced.per,
-      )
-    : 0;
+  // --- 3. Grammar ----------------------------------------------------------
+  // Run on the raw sentence (not the token-joined one) so punctuation is
+  // preserved. `userText` is the original string passed to the grader.
+  const grammarIssues = checkGrammar(originalText);
+  const grammarDeduction = hasTargets
+    ? grammarPenalty(grammarIssues)
+    : Math.min(
+        SENTENCE_RULES.grammar.cap + SENTENCE_RULES.targetWords.cap,
+        grammarPenalty(grammarIssues) *
+          ((SENTENCE_RULES.grammar.cap + SENTENCE_RULES.targetWords.cap) /
+            SENTENCE_RULES.grammar.cap),
+      );
 
-  const typoPenalty = Math.min(
-    SENTENCE_RULES.typo.cap,
-    a.typoCount * SENTENCE_RULES.typo.per,
-  );
-
+  // --- 4. Score + breakdown ------------------------------------------------
   const score = Math.max(
     0,
-    100 - (coveragePenalty + displacedPenalty + typoPenalty),
+    100 - (targetPenalty + meaningPenalty + grammarDeduction),
   );
 
   const deductions: MarkingDeduction[] = [];
-  if (coveragePenalty > 0) {
+  if (targetPenalty > 0) {
     deductions.push({
       kind: "missing",
-      label: "内容覆盖不足",
-      count: Math.max(0, modelCount - covered),
-      points: coveragePenalty,
+      label: SENTENCE_RULES.targetWords.label,
+      count: targetCount - usedCount,
+      points: targetPenalty,
     });
   }
-  if (displacedPenalty > 0) {
+  if (meaningPenalty > 0) {
     deductions.push({
-      kind: "displaced",
-      label: SENTENCE_RULES.displaced.label,
-      count: a.displacedCount,
-      points: displacedPenalty,
+      kind: "missing",
+      label: SENTENCE_RULES.meaning.label,
+      count: missingCount,
+      points: meaningPenalty,
     });
   }
-  if (typoPenalty > 0) {
+  for (const issue of grammarIssues) {
     deductions.push({
-      kind: "typo",
-      label: SENTENCE_RULES.typo.label,
-      count: a.typoCount,
-      points: typoPenalty,
+      kind: "extra",
+      label: issue.label,
+      count: 1,
+      points: issue.points,
     });
   }
 
@@ -775,6 +817,7 @@ function gradeSentenceAgainst(
     userTokens: userTokensReported,
     ...deriveBand(score),
     deductions,
+    targetWords: targets,
+    grammarIssues,
   };
 }
-
