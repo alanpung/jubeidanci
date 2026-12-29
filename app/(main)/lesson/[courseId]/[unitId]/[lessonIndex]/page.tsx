@@ -42,6 +42,7 @@ export default async function LessonPage({ params }: PageProps) {
       lessonTitle={lesson.title}
       unitTitle={unit.title}
       targetLanguage={unit.targetLanguage}
+      level={unit.level}
     />
   );
 }
