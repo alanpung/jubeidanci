@@ -1,8 +1,8 @@
 ---
-unitTitle: "Unit 2: Food, Dining, Groceries, Shopping, Clothes & Services"
-description: "A2 Translation Practice (20 Lessons x 10 Sentences)"
-icon: "🍲"
-color: "#EF4444"
+unitTitle: "Unit 2: 旅行、交通与问路"
+description: "A2 Translation Practice (10 Lessons x 10 Sentences)"
+icon: "🌐"
+color: "#6366F1"
 targetLanguage: "en"
 sourceLanguage: "zh"
 level: "A2"
@@ -10,1543 +10,772 @@ courseId: "a2-translation"
 questionType: "translation"
 ---
 
-
 ---
-lessonTitle: "Lesson 1: At the Restaurant"
-description: "Translate A2 sentences about At the Restaurant"
-icon: "🍲"
-color: "#EF4444"
----
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我订了一张两个人的桌子。"
-answer: "I booked a table for two."
-acceptAlso: "I reserved a table for two people."
-srsWords: "i" "book" "a" "table" "for" "two" "reserve" "people"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我们可以看看菜单吗？"
-answer: "Can we see the menu, please?"
-acceptAlso: "Could we have a look at the menu?"
-srsWords: "can" "we" "see" "the" "menu" "please" "could" "have" "a" "look" "at"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "这家餐厅很受欢迎。"
-answer: "This restaurant is very popular."
-acceptAlso: "This place is quite popular."
-srsWords: "this" "restaurant" "is" "very" "popular" "place" "quite"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "服务员很友好。"
-answer: "The waiter is very friendly."
-acceptAlso: "The waiters here are friendly."
-srsWords: "the" "waiter" "is" "very" "friendly" "waiter" "here" "are"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "请给我一杯水。"
-answer: "Please give me a glass of water."
-acceptAlso: "Can I have a glass of water, please?"
-srsWords: "please" "give" "me" "a" "glass" "of" "water" "can" "i" "have"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "这道菜太咸了。"
-answer: "This dish has too much salt."
-acceptAlso: "There is too much salt in this dish."
-srsWords: "this" "dish" "has" "too" "much" "salt"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我们等了很久才上菜。"
-answer: "We waited a long time for our food."
-acceptAlso: "Our food took a long time to arrive."
-srsWords: "we" "wait" "a" "long" "time" "for" "our" "food" "take" "to" "arrive"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "请结账。"
-answer: "The bill, please."
-acceptAlso: "Could we have the bill, please?"
-srsWords: "the" "bill" "please" "could" "we" "have"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我们坐在靠窗的位置。"
-answer: "We are sitting by the window."
-acceptAlso: "Our table is next to the window."
-srsWords: "we" "are" "sit" "by" "the" "window" "our" "table" "is" "next" "to"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "这家餐厅周末很忙。"
-answer: "This restaurant is very busy at weekends."
-acceptAlso: "The restaurant gets busy on weekends."
-srsWords: "this" "restaurant" "is" "very" "busy" "at" "weekend" "the" "get" "on"
-
----
-lessonTitle: "Lesson 2: Ordering Food"
-description: "Translate A2 sentences about Ordering Food"
-icon: "🍲"
-color: "#EF4444"
+lessonTitle: "Lesson 1: 火车站"
+description: "Translate A2 sentences about Train Station"
+icon: "🚆"
+color: "#3B82F6"
 ---
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我要一份鸡肉饭。"
-answer: "I would like the chicken with rice."
-acceptAlso: "I will have the chicken and rice."
-srsWords: "i" "would" "like" "the" "chicken" "with" "rice" "will" "have" "and"
+text: "把下面的句子翻译成英文"
+sentence: "火车站在哪里？"
+answer: "Where is the train station?"
+acceptAlso: "Where can I find the railway station?"
+srsWords: "where" "is" "the" "train" "station" "can" "i" "find" "railway"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "你想喝点什么？"
-answer: "What would you like to drink?"
-acceptAlso: "What do you want to drink?"
-srsWords: "what" "would" "you" "like" "to" "drink" "do" "want"
+text: "把下面的句子翻译成英文"
+sentence: "我要买一张去北京的火车票。"
+answer: "I want to buy a train ticket to Beijing."
+acceptAlso: "I would like a ticket to Beijing by train."
+srsWords: "i" "want" "to" "buy" "a" "train" "ticket" "beijing" "would" "like" "by"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "请给我一份沙拉。"
-answer: "Please give me a salad."
-acceptAlso: "I would like a salad, please."
-srsWords: "please" "give" "me" "a" "salad" "i" "would" "like"
+text: "把下面的句子翻译成英文"
+sentence: "火车几点开？"
+answer: "What time does the train leave?"
+acceptAlso: "When does the train depart?"
+srsWords: "what" "time" "does" "the" "train" "leave" "when" "depart"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "这道菜是什么做的？"
-answer: "What is this dish made of?"
-acceptAlso: "What ingredients are in this dish?"
-srsWords: "what" "is" "this" "dish" "make" "of" "ingredient" "are" "in"
+text: "把下面的句子翻译成英文"
+sentence: "我们的火车在几号站台？"
+answer: "Which platform is our train on?"
+acceptAlso: "What platform does our train leave from?"
+srsWords: "which" "platform" "is" "our" "train" "on" "what" "does" "leave" "from"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我不要辣椒。"
-answer: "I do not want any spicy food."
-acceptAlso: "No chili for me, please."
-srsWords: "i" "do" "not" "want" "any" "spicy" "food" "please"
+text: "把下面的句子翻译成英文"
+sentence: "这趟火车晚点了二十分钟。"
+answer: "This train is twenty minutes late."
+acceptAlso: "The train is delayed by twenty minutes."
+srsWords: "this" "train" "is" "twenty" "minute" "late" "the" "delay" "by"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "可以外带吗？"
-answer: "Can I take it away?"
-acceptAlso: "Is it possible to get this to go?"
-srsWords: "can" "i" "take" "it" "away" "is" "possible" "to" "get" "this" "go"
+text: "把下面的句子翻译成英文"
+sentence: "我在候车室等你。"
+answer: "I am waiting for you in the waiting room."
+acceptAlso: "I will wait for you inside the station hall."
+srsWords: "i" "am" "wait" "for" "you" "in" "the" "room" "will" "wait" "inside" "station" "hall"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我还想要一份甜点。"
-answer: "I also want a dessert."
-acceptAlso: "I would like a dessert too."
-srsWords: "i" "also" "want" "a" "dessert" "would" "like" "too"
+text: "把下面的句子翻译成英文"
+sentence: "请问售票处在哪里？"
+answer: "Excuse me, where is the ticket office?"
+acceptAlso: "Where is the ticket counter, please?"
+srsWords: "excuse" "me" "where" "is" "the" "ticket" "office" "counter" "please"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "今天的汤是什么？"
-answer: "What is the soup today?"
-acceptAlso: "What soup do you have today?"
-srsWords: "what" "is" "the" "soup" "today" "do" "you" "have"
+text: "把下面的句子翻译成英文"
+sentence: "我应该在下一站下车。"
+answer: "I should get off at the next station."
+acceptAlso: "I need to get off at the next stop."
+srsWords: "i" "should" "get" "off" "at" "the" "next" "station" "need" "to" "stop"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我点了一份牛排。"
-answer: "I ordered a steak."
-acceptAlso: "I asked for a steak."
-srsWords: "i" "order" "a" "steak" "ask" "for"
+text: "把下面的句子翻译成英文"
+sentence: "这趟车中途要换车吗？"
+answer: "Do I have to change trains on the way?"
+acceptAlso: "Must I change trains during the trip?"
+srsWords: "do" "i" "have" "to" "change" "train" "on" "the" "way" "must" "during" "trip"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "请少放一点油。"
-answer: "Please use less oil."
-acceptAlso: "Could you put less oil in it?"
-srsWords: "please" "use" "less" "oil" "could" "you" "put" "in" "it"
+text: "把下面的句子翻译成英文"
+sentence: "车厢里有很多空座位。"
+answer: "There are many empty seats in the carriage."
+acceptAlso: "The carriage has a lot of free seats."
+srsWords: "there" "are" "many" "empty" "seat" "in" "the" "carriage" "has" "a" "lot" "of" "free"
 
 ---
-lessonTitle: "Lesson 3: Cooking at Home"
-description: "Translate A2 sentences about Cooking at Home"
-icon: "🍲"
-color: "#EF4444"
----
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我妈妈每天做饭。"
-answer: "My mother cooks every day."
-acceptAlso: "My mom makes meals every day."
-srsWords: "my" "mother" "cook" "every" "day" "mom" "make" "meal"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我正在切洋葱。"
-answer: "I am cutting onions."
-acceptAlso: "I am chopping up some onions."
-srsWords: "i" "am" "cutting" "onion" "chop" "up" "some"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "水开了。"
-answer: "The water is hot."
-acceptAlso: "The water has come to the boil."
-srsWords: "the" "water" "is" "hot"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "请把盐递给我。"
-answer: "Please pass me the salt."
-acceptAlso: "Can you hand me the salt?"
-srsWords: "please" "pass" "me" "the" "salt" "can" "you" "hand"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "这道菜要煮二十分钟。"
-answer: "This dish needs to cook for twenty minutes."
-acceptAlso: "You cook this for twenty minutes."
-srsWords: "this" "dish" "need" "to" "cook" "for" "twenty" "minute" "you"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我在学做中国菜。"
-answer: "I am learning to cook Chinese food."
-acceptAlso: "I am learning how to make Chinese dishes."
-srsWords: "i" "am" "learning" "to" "cook" "chinese" "food" "how" "make" "dish"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我们用平底锅煎鸡蛋。"
-answer: "We fry eggs in a pan."
-acceptAlso: "We cook eggs in a frying pan."
-srsWords: "we" "fry" "egg" "in" "a" "pan" "cook" "fry"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "饭做好了吗？"
-answer: "Is the food ready?"
-acceptAlso: "Is dinner ready yet?"
-srsWords: "is" "the" "food" "ready" "dinner" "yet"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我把蔬菜洗干净。"
-answer: "I wash the vegetables."
-acceptAlso: "I clean the vegetables with water."
-srsWords: "i" "wash" "the" "vegetable" "clean" "with" "water"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "厨房里有一股香味。"
-answer: "There is a nice smell in the kitchen."
-acceptAlso: "The kitchen smells very good."
-srsWords: "there" "is" "a" "nice" "smell" "in" "the" "kitchen" "smell" "very" "good"
-
----
-lessonTitle: "Lesson 4: Supermarket"
-description: "Translate A2 sentences about Supermarket"
-icon: "🍲"
-color: "#EF4444"
+lessonTitle: "Lesson 2: 机场"
+description: "Translate A2 sentences about Airport"
+icon: "🚆"
+color: "#3B82F6"
 ---
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我去超市买牛奶。"
-answer: "I go to the supermarket to buy milk."
-acceptAlso: "I am going to the store for milk."
-srsWords: "i" "go" "to" "the" "supermarket" "buy" "milk" "am" "going" "store" "for"
+text: "把下面的句子翻译成英文"
+sentence: "我明天早上坐飞机去上海。"
+answer: "I am flying to Shanghai tomorrow morning."
+acceptAlso: "I will take a plane to Shanghai tomorrow morning."
+srsWords: "i" "am" "fly" "to" "shanghai" "tomorrow" "morning" "will" "take" "a" "plane"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "蔬菜在入口旁边。"
-answer: "The vegetables are next to the entrance."
-acceptAlso: "You can find vegetables by the door."
-srsWords: "the" "vegetable" "are" "next" "to" "entrance" "you" "can" "find" "by" "door"
+text: "把下面的句子翻译成英文"
+sentence: "我们的航班在几号登机口？"
+answer: "Which gate is our flight at?"
+acceptAlso: "What gate does our flight leave from?"
+srsWords: "which" "gate" "is" "our" "flight" "at" "what" "does" "leave" "from"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "这盒鸡蛋多少钱？"
-answer: "How much is this box of eggs?"
-acceptAlso: "What does this carton of eggs cost?"
-srsWords: "how" "much" "is" "this" "box" "of" "egg" "what" "does" "carton" "cost"
+text: "把下面的句子翻译成英文"
+sentence: "请出示你的护照和登机牌。"
+answer: "Please show your passport and boarding pass."
+acceptAlso: "Show me your passport and boarding pass, please."
+srsWords: "please" "show" "your" "passport" "and" "board" "pass" "me"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我在收银台排队。"
-answer: "I am waiting in line at the shop."
-acceptAlso: "I am waiting in line at the cashier."
-srsWords: "i" "am" "wait" "in" "line" "at" "the" "shop"
+text: "把下面的句子翻译成英文"
+sentence: "飞机将在十分钟后起飞。"
+answer: "The plane will take off in ten minutes."
+acceptAlso: "The aircraft is leaving in ten minutes."
+srsWords: "the" "plane" "will" "take" "off" "in" "ten" "minute" "aircraft" "is" "leave"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我忘了带购物袋。"
-answer: "I forgot my shopping bag."
-acceptAlso: "I did not bring a bag for shopping."
-srsWords: "i" "forget" "my" "shopping" "bag" "did" "not" "bring" "a" "for"
+text: "把下面的句子翻译成英文"
+sentence: "我们的航班被取消了。"
+answer: "Our flight has been cancelled."
+acceptAlso: "They cancelled our flight."
+srsWords: "our" "flight" "has" "been" "cancel" "they"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "这个牌子比那个贵。"
-answer: "This brand is more expensive than that one."
-acceptAlso: "This brand costs more than that brand."
-srsWords: "this" "brand" "is" "more" "expensive" "than" "that" "one" "cost"
+text: "把下面的句子翻译成英文"
+sentence: "我在机场免税店买了礼物。"
+answer: "I bought gifts at the airport duty-free shop."
+acceptAlso: "I got some presents in the duty-free store."
+srsWords: "i" "buy" "gift" "at" "the" "airport" "duty" "free" "shop" "got" "some" "present" "in" "store"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "牛奶在冷藏区。"
-answer: "The milk is in the cold section."
-acceptAlso: "You can find milk in the fridge area."
-srsWords: "the" "milk" "is" "in" "cold" "section" "you" "can" "find" "fridge" "area"
+text: "把下面的句子翻译成英文"
+sentence: "过安检要排很长的队。"
+answer: "There is a long queue at security."
+acceptAlso: "You have to wait a long time at the security check."
+srsWords: "there" "is" "a" "long" "queue" "at" "security" "you" "have" "to" "wait" "time" "the" "check"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我用现金付款。"
-answer: "I pay with cash."
-acceptAlso: "I am paying in cash."
-srsWords: "i" "pay" "with" "cash" "am" "pay" "in"
+text: "把下面的句子翻译成英文"
+sentence: "我的航班延误了两个小时。"
+answer: "My flight is delayed by two hours."
+acceptAlso: "My plane was two hours late."
+srsWords: "my" "flight" "is" "delay" "by" "two" "hour" "plane" "was" "late"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "今天超市里人很多。"
-answer: "The supermarket is very crowded today."
-acceptAlso: "There are a lot of people in the store today."
-srsWords: "the" "supermarket" "is" "very" "crowded" "today" "there" "are" "a" "lot" "of" "people" "in" "store"
+text: "把下面的句子翻译成英文"
+sentence: "请到三号门登机。"
+answer: "Please board at gate three."
+acceptAlso: "Boarding is at gate number three, please."
+srsWords: "please" "board" "at" "gate" "three" "board" "is" "number"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我买了面包和黄油。"
-answer: "I bought bread and butter."
-acceptAlso: "I got some bread and butter."
-srsWords: "i" "buy" "bread" "and" "butter" "got" "some"
+text: "把下面的句子翻译成英文"
+sentence: "我找不到行李领取处。"
+answer: "I cannot find the baggage claim area."
+acceptAlso: "Where is the place to collect luggage?"
+srsWords: "i" "cannot" "find" "the" "baggage" "claim" "area" "where" "is" "place" "to" "collect" "luggage"
 
 ---
-lessonTitle: "Lesson 5: Coffee Shop"
-description: "Translate A2 sentences about Coffee Shop"
-icon: "🍲"
-color: "#EF4444"
----
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我想喝一杯咖啡。"
-answer: "I would like a cup of coffee."
-acceptAlso: "I want a coffee, please."
-srsWords: "i" "would" "like" "a" "cup" "of" "coffee" "want" "please"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "请给我一杯奶茶。"
-answer: "Please give me a tea with milk."
-acceptAlso: "A tea with milk, please."
-srsWords: "please" "give" "me" "a" "tea" "with" "milk"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "这家咖啡馆很安静。"
-answer: "This cafe is very quiet."
-acceptAlso: "It is quiet in this coffee shop."
-srsWords: "this" "cafe" "is" "very" "quiet" "it" "in" "coffee" "shop"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我在这里等朋友。"
-answer: "I am waiting for a friend here."
-acceptAlso: "I am meeting a friend at this cafe."
-srsWords: "i" "am" "wait" "for" "a" "friend" "here" "meeting" "at" "this" "cafe"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "有大杯的吗？"
-answer: "Do you have a large size?"
-acceptAlso: "Can I get a big one?"
-srsWords: "do" "you" "have" "a" "large" "size" "can" "i" "get" "big" "one"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "咖啡里请不要加糖。"
-answer: "No sugar in my coffee, please."
-acceptAlso: "Please do not add sugar to my coffee."
-srsWords: "no" "sugar" "in" "my" "coffee" "please" "do" "not" "add" "to"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "这里可以上网吗？"
-answer: "Is there internet here?"
-acceptAlso: "Do you have wifi in here?"
-srsWords: "is" "there" "internet" "here" "do" "you" "have" "in"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我每天都来这家店。"
-answer: "I come to this shop every day."
-acceptAlso: "I visit this coffee shop daily."
-srsWords: "i" "come" "to" "this" "shop" "every" "day" "visit" "coffee" "daily"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "这杯咖啡太烫了。"
-answer: "This coffee is too hot."
-acceptAlso: "My coffee is very hot."
-srsWords: "this" "coffee" "is" "too" "hot" "my" "very"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我要一块巧克力蛋糕。"
-answer: "I want a piece of chocolate cake."
-acceptAlso: "I would like a slice of chocolate cake."
-srsWords: "i" "want" "a" "piece" "of" "chocolate" "cake" "would" "like" "slice"
-
----
-lessonTitle: "Lesson 6: Dietary Preferences"
-description: "Translate A2 sentences about Dietary Preferences"
-icon: "🍲"
-color: "#EF4444"
+lessonTitle: "Lesson 3: 问路"
+description: "Translate A2 sentences about Asking Directions"
+icon: "🚆"
+color: "#3B82F6"
 ---
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我是素食者。"
-answer: "I am a vegetarian."
-acceptAlso: "I do not eat meat."
-srsWords: "i" "am" "a" "vegetarian" "do" "not" "eat" "meat"
+text: "把下面的句子翻译成英文"
+sentence: "请问，怎么去博物馆？"
+answer: "Excuse me, how do I get to the museum?"
+acceptAlso: "Excuse me, which way is the museum?"
+srsWords: "excuse" "me" "how" "do" "i" "get" "to" "the" "museum" "which" "way" "is"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我对花生过敏。"
-answer: "I am allergic to peanuts."
-acceptAlso: "Peanuts make me sick."
-srsWords: "i" "am" "allergic" "to" "peanut" "make" "me" "sick"
+text: "把下面的句子翻译成英文"
+sentence: "一直往前走，然后向右转。"
+answer: "Go straight ahead and then turn right."
+acceptAlso: "Walk straight on and turn right."
+srsWords: "go" "straight" "ahead" "and" "then" "turn" "right" "walk" "on"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我不吃猪肉。"
-answer: "I do not eat pork."
-acceptAlso: "I never eat pork."
-srsWords: "i" "do" "not" "eat" "pork" "never"
+text: "把下面的句子翻译成英文"
+sentence: "银行在邮局旁边。"
+answer: "The bank is next to the post office."
+acceptAlso: "The bank is beside the post office."
+srsWords: "the" "bank" "is" "next" "to" "post" "office" "beside"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "这道菜里有牛奶吗？"
-answer: "Is there milk in this dish?"
-acceptAlso: "Does this dish contain dairy?"
-srsWords: "is" "there" "milk" "in" "this" "dish" "does" "contain"
+text: "把下面的句子翻译成英文"
+sentence: "超市在路的另一边。"
+answer: "The supermarket is on the other side of the road."
+acceptAlso: "The supermarket is across the street."
+srsWords: "the" "supermarket" "is" "on" "other" "side" "of" "road" "across" "street"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "请给我一份无糖饮料。"
-answer: "Please give me a sugar-free drink."
-acceptAlso: "I would like a drink without sugar."
-srsWords: "please" "give" "me" "a" "sugar" "free" "drink" "i" "would" "like" "without"
+text: "把下面的句子翻译成英文"
+sentence: "到火车站远吗？"
+answer: "Is it far from here to the train station?"
+acceptAlso: "Is the railway station far away?"
+srsWords: "is" "it" "far" "from" "here" "to" "the" "train" "station" "railway" "away"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我尽量少吃肉。"
-answer: "I try to eat less meat."
-acceptAlso: "I am trying to cut down on meat."
-srsWords: "i" "try" "to" "eat" "less" "meat" "am" "trying" "cut" "down" "on"
+text: "把下面的句子翻译成英文"
+sentence: "步行大约需要十分钟。"
+answer: "It takes about ten minutes on foot."
+acceptAlso: "It is about a ten-minute walk."
+srsWords: "it" "take" "about" "ten" "minute" "on" "foot" "is" "a" "minute" "walk"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "这个面包是全麦的吗？"
-answer: "Is this bread brown?"
-acceptAlso: "Is this whole wheat bread?"
-srsWords: "is" "this" "bread" "brown"
+text: "把下面的句子翻译成英文"
+sentence: "在第二个红绿灯处左转。"
+answer: "Turn left at the second traffic light."
+acceptAlso: "Take the second left at the lights."
+srsWords: "turn" "left" "at" "the" "second" "traffic" "light" "take" "light"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "你有什么忌口的吗？"
-answer: "Are there any foods you cannot eat?"
-acceptAlso: "Do you have any special diet?"
-srsWords: "are" "there" "any" "food" "you" "cannot" "eat" "do" "have" "special" "diet"
+text: "把下面的句子翻译成英文"
+sentence: "你能给我看地图上的位置吗？"
+answer: "Can you show me the place on the map?"
+acceptAlso: "Could you point it out on the map?"
+srsWords: "can" "you" "show" "me" "the" "place" "on" "map" "could" "point" "it" "out"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我每天吃很多水果。"
-answer: "I eat a lot of fruit every day."
-acceptAlso: "I have plenty of fruit daily."
-srsWords: "i" "eat" "a" "lot" "of" "fruit" "every" "day" "have" "plenty" "daily"
+text: "把下面的句子翻译成英文"
+sentence: "我恐怕迷路了。"
+answer: "I am afraid I am lost."
+acceptAlso: "I think I have lost my way."
+srsWords: "i" "am" "afraid" "lost" "think" "have" "my" "way"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "医生让我少吃盐。"
-answer: "The doctor told me to eat less salt."
-acceptAlso: "My doctor said I should cut down on salt."
-srsWords: "the" "doctor" "tell" "me" "to" "eat" "less" "salt" "my" "say" "i" "should" "cut" "down" "on"
+text: "把下面的句子翻译成英文"
+sentence: "请带我去最近的地铁站。"
+answer: "Please take me to the nearest subway station."
+acceptAlso: "Can you direct me to the closest metro station?"
+srsWords: "please" "take" "me" "to" "the" "near" "subway" "station" "can" "you" "direct" "close" "metro"
 
 ---
-lessonTitle: "Lesson 7: Recipes"
-description: "Translate A2 sentences about Recipes"
-icon: "🍲"
-color: "#EF4444"
----
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "这个食谱很简单。"
-answer: "This recipe is very simple."
-acceptAlso: "This recipe is quite easy."
-srsWords: "this" "recipe" "is" "very" "simple" "quite" "easy"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我们需要两个鸡蛋。"
-answer: "We need two eggs."
-acceptAlso: "Two eggs are needed for this."
-srsWords: "we" "need" "two" "egg" "are" "need" "for" "this"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "第一步是把黄油融化。"
-answer: "The first step is to melt the butter."
-acceptAlso: "First, melt the butter."
-srsWords: "the" "first" "step" "is" "to" "melt" "butter"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "把面粉放进碗里。"
-answer: "Put the flour in the bowl."
-acceptAlso: "Add the flour to the bowl."
-srsWords: "put" "the" "flour" "in" "bowl" "add" "to"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "用小火煮十分钟。"
-answer: "Cook it on a low heat for ten minutes."
-acceptAlso: "Simmer it gently for ten minutes."
-srsWords: "cook" "it" "on" "a" "low" "heat" "for" "ten" "minute"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "搅拌到面团变光滑。"
-answer: "Stir until the dough is smooth."
-acceptAlso: "Mix it until the dough feels smooth."
-srsWords: "stir" "until" "the" "dough" "is" "smooth" "mix" "it" "feel"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "最后加一点盐。"
-answer: "Finally add a little salt."
-acceptAlso: "Add some salt at the end."
-srsWords: "finally" "add" "a" "little" "salt" "some" "at" "the" "end"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "这个蛋糕要烤四十分钟。"
-answer: "This cake needs to bake for forty minutes."
-acceptAlso: "You bake the cake for forty minutes."
-srsWords: "this" "cake" "need" "to" "bake" "for" "forty" "minute" "you" "the"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我照奶奶的方法做汤。"
-answer: "I make the soup following my grandmother's method."
-acceptAlso: "I cook soup the way my grandma does."
-srsWords: "i" "make" "the" "soup" "following" "my" "grandmother's" "method" "cook" "way" "grandma" "does"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "请把它放进冰箱一小时。"
-answer: "Please put it in the fridge for one hour."
-acceptAlso: "Leave it in the refrigerator for an hour."
-srsWords: "please" "put" "it" "in" "the" "fridge" "for" "one" "hour" "leave" "refrigerator" "an"
-
----
-lessonTitle: "Lesson 8: Breakfast"
-description: "Translate A2 sentences about Breakfast"
-icon: "🍲"
-color: "#EF4444"
+lessonTitle: "Lesson 4: 酒店入住"
+description: "Translate A2 sentences about Hotel Check-in"
+icon: "🚆"
+color: "#3B82F6"
 ---
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我早饭吃麦片和牛奶。"
-answer: "I have cereal and milk for breakfast."
-acceptAlso: "I eat cereal with milk in the morning."
-srsWords: "i" "have" "cereal" "and" "milk" "for" "breakfast" "eat" "with" "in" "the" "morning"
+text: "把下面的句子翻译成英文"
+sentence: "我订了一间双人房。"
+answer: "I have booked a double room."
+acceptAlso: "I reserved a room for two people."
+srsWords: "i" "have" "book" "a" "double" "room" "reserve" "for" "two" "people"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "他每天早上吃两片吐司。"
-answer: "He eats two pieces of toast every morning."
-acceptAlso: "He has two slices of toast each morning."
-srsWords: "he" "eat" "two" "piece" "of" "toast" "every" "morning" "has" "slice" "each"
+text: "把下面的句子翻译成英文"
+sentence: "我今晚要住两个晚上。"
+answer: "I am staying for two nights."
+acceptAlso: "I will stay two nights here."
+srsWords: "i" "am" "stay" "for" "two" "night" "will" "stay" "here"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我煎了一个鸡蛋。"
-answer: "I fried an egg."
-acceptAlso: "I cooked one egg in the pan."
-srsWords: "i" "fried" "an" "egg" "cook" "one" "in" "the" "pan"
+text: "把下面的句子翻译成英文"
+sentence: "请给我你的护照。"
+answer: "Please give me your passport."
+acceptAlso: "May I see your passport, please?"
+srsWords: "please" "give" "me" "your" "passport" "may" "i" "see"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "早饭是一天中最重要的一餐。"
-answer: "Breakfast is the most important meal of the day."
-acceptAlso: "Breakfast matters most of all meals."
-srsWords: "breakfast" "is" "the" "most" "important" "meal" "of" "day" "matter" "all" "meal"
+text: "把下面的句子翻译成英文"
+sentence: "房费包含早餐吗？"
+answer: "Is breakfast included in the price?"
+acceptAlso: "Does the room price include breakfast?"
+srsWords: "is" "breakfast" "include" "in" "the" "price" "does" "room" "include"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我没时间吃早饭。"
-answer: "I have no time for breakfast."
-acceptAlso: "I do not have time to eat breakfast."
-srsWords: "i" "have" "no" "time" "for" "breakfast" "do" "not" "to" "eat"
+text: "把下面的句子翻译成英文"
+sentence: "我的房间在五楼。"
+answer: "My room is on the fifth floor."
+acceptAlso: "I am in a room on the fifth floor."
+srsWords: "my" "room" "is" "on" "the" "fifth" "floor" "i" "am" "in" "a"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我喝一杯橙汁。"
-answer: "I drink a glass of orange juice."
-acceptAlso: "I have a glass of orange juice."
-srsWords: "i" "drink" "a" "glass" "of" "orange" "juice" "have"
+text: "把下面的句子翻译成英文"
+sentence: "电梯在走廊尽头。"
+answer: "The lift is at the end of the hall."
+acceptAlso: "The elevator is at the end of the hall."
+srsWords: "the" "lift" "is" "at" "end" "of" "hall" "elevator"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "你早饭时喝咖啡吗？"
-answer: "Do you drink coffee at breakfast?"
-acceptAlso: "Do you have coffee with your breakfast?"
-srsWords: "do" "you" "drink" "coffee" "at" "breakfast" "have" "with" "your"
+text: "把下面的句子翻译成英文"
+sentence: "我明天早上八点退房。"
+answer: "I am checking out at eight tomorrow morning."
+acceptAlso: "I will leave the hotel at eight tomorrow morning."
+srsWords: "i" "am" "check" "out" "at" "eight" "tomorrow" "morning" "will" "leave" "the" "hotel"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我妈妈做了粥。"
-answer: "My mother made soup."
-acceptAlso: "Mom cooked some rice porridge."
-srsWords: "my" "mother" "make" "soup" "mom" "cook"
+text: "把下面的句子翻译成英文"
+sentence: "房间里的无线网密码是什么？"
+answer: "What is the internet password in the room?"
+acceptAlso: "Could you tell me the room wifi password?"
+srsWords: "what" "is" "the" "internet" "password" "in" "room"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我早饭吃得很简单。"
-answer: "I eat a very simple breakfast."
-acceptAlso: "My breakfast is usually simple."
-srsWords: "i" "eat" "a" "very" "simple" "breakfast" "my" "is" "usually"
+text: "把下面的句子翻译成英文"
+sentence: "我可以把行李寄存在这里吗？"
+answer: "Can I leave my luggage here?"
+acceptAlso: "May I store my bags here?"
+srsWords: "can" "i" "leave" "my" "luggage" "here" "may" "store" "bag"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "早饭以后我刷碗。"
-answer: "I wash the dishes after breakfast."
-acceptAlso: "I do the dishes after breakfast."
-srsWords: "i" "wash" "the" "dish" "after" "breakfast" "do"
+text: "把下面的句子翻译成英文"
+sentence: "请再给我一条毛巾。"
+answer: "Please give me one more towel."
+acceptAlso: "Could I have another towel, please?"
+srsWords: "please" "give" "me" "one" "more" "towel" "could" "i" "have" "another"
 
 ---
-lessonTitle: "Lesson 9: Dinner"
-description: "Translate A2 sentences about Dinner"
-icon: "🍲"
-color: "#EF4444"
----
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我们七点吃晚饭。"
-answer: "We have dinner at seven."
-acceptAlso: "Our dinner is at seven o'clock."
-srsWords: "we" "have" "dinner" "at" "seven" "our" "is" "o'clock"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "今晚我们吃鱼。"
-answer: "We are having fish tonight."
-acceptAlso: "We will eat fish this evening."
-srsWords: "we" "are" "have" "fish" "tonight" "will" "eat" "this" "evening"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "请帮我摆桌子。"
-answer: "Please help me set the table."
-acceptAlso: "Can you help me lay the table?"
-srsWords: "please" "help" "me" "set" "the" "table" "can" "you" "lay"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "晚饭已经准备好了。"
-answer: "Dinner is ready."
-acceptAlso: "The dinner is on the table."
-srsWords: "dinner" "is" "ready" "the" "on" "table"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我请了朋友来吃晚饭。"
-answer: "I invited a friend to dinner."
-acceptAlso: "I asked a friend over for dinner."
-srsWords: "i" "invite" "a" "friend" "to" "dinner" "ask" "over" "for"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "这道菜里有很多蔬菜。"
-answer: "There are many vegetables in this dish."
-acceptAlso: "This dish has a lot of vegetables in it."
-srsWords: "there" "are" "many" "vegetable" "in" "this" "dish" "has" "a" "lot" "of" "it"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我吃得太多了。"
-answer: "I ate too much."
-acceptAlso: "I have eaten far too much."
-srsWords: "i" "eat" "too" "much" "have" "eat" "far"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "饭后我们吃水果。"
-answer: "We eat fruit after the meal."
-acceptAlso: "We have some fruit after dinner."
-srsWords: "we" "eat" "fruit" "after" "the" "meal" "have" "some" "dinner"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "今晚我不想做饭。"
-answer: "I would rather not cook tonight."
-acceptAlso: "I do not feel like cooking this evening."
-srsWords: "i" "would" "rather" "not" "cook" "tonight" "do" "feel" "like" "cooking" "this" "evening"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我们在餐厅吃了晚饭。"
-answer: "We had dinner at a restaurant."
-acceptAlso: "We ate out at a restaurant."
-srsWords: "we" "had" "dinner" "at" "a" "restaurant" "eat" "out"
-
----
-lessonTitle: "Lesson 10: Snacks"
-description: "Translate A2 sentences about Snacks"
-icon: "🍲"
-color: "#EF4444"
+lessonTitle: "Lesson 5: 出租车"
+description: "Translate A2 sentences about Taxis"
+icon: "🚆"
+color: "#3B82F6"
 ---
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我下午喜欢吃点零食。"
-answer: "I like to eat a snack in the afternoon."
-acceptAlso: "I enjoy having a snack in the afternoon."
-srsWords: "i" "like" "to" "eat" "a" "snack" "in" "the" "afternoon" "enjoy" "have"
+text: "把下面的句子翻译成英文"
+sentence: "请叫一辆出租车。"
+answer: "Please call a taxi for me."
+acceptAlso: "Could you order a taxi, please?"
+srsWords: "please" "call" "a" "taxi" "for" "me" "could" "you" "order"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "这些饼干很好吃。"
-answer: "These biscuits are very tasty."
-acceptAlso: "These cookies taste really good."
-srsWords: "these" "biscuit" "are" "very" "tasty" "cookie" "taste" "really" "good"
+text: "把下面的句子翻译成英文"
+sentence: "我要去火车站。"
+answer: "I want to go to the train station."
+acceptAlso: "Take me to the railway station, please."
+srsWords: "i" "want" "to" "go" "the" "train" "station" "take" "me" "railway" "please"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我买了一包薯片。"
-answer: "I bought a packet of crisps."
-acceptAlso: "I got a bag of potato chips."
-srsWords: "i" "buy" "a" "packet" "of" "crisp" "got" "bag" "potato" "chip"
+text: "把下面的句子翻译成英文"
+sentence: "到机场要多少钱？"
+answer: "How much does it cost to get to the airport?"
+acceptAlso: "How much is the fare to the airport?"
+srsWords: "how" "much" "does" "it" "cost" "to" "get" "the" "airport" "is" "fare"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "不要吃太多甜食。"
-answer: "Do not eat too many sweets."
-acceptAlso: "You should not have too much candy."
-srsWords: "do" "not" "eat" "too" "many" "sweet" "you" "should" "have" "much" "candy"
+text: "把下面的句子翻译成英文"
+sentence: "请在这里停车。"
+answer: "Please stop here."
+acceptAlso: "You can stop right here."
+srsWords: "please" "stop" "here" "you" "can" "right"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "这个苹果很新鲜。"
-answer: "This apple is very fresh."
-acceptAlso: "These apples taste fresh."
-srsWords: "this" "apple" "is" "very" "fresh" "these" "apple" "taste"
+text: "把下面的句子翻译成英文"
+sentence: "你能开快一点吗？"
+answer: "Can you drive a little faster?"
+acceptAlso: "Could you please hurry up?"
+srsWords: "can" "you" "drive" "a" "little" "fast" "could" "please" "hurry" "up"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我饿的时候吃坚果。"
-answer: "I eat fruit when I am hungry."
-acceptAlso: "Nuts are my snack when hungry."
-srsWords: "i" "eat" "fruit" "when" "am" "hungry"
+text: "把下面的句子翻译成英文"
+sentence: "请给我一张发票。"
+answer: "Please give me a receipt."
+acceptAlso: "I need a receipt, please."
+srsWords: "please" "give" "me" "a" "receipt" "i" "need"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "冰箱里有一些酸奶。"
-answer: "There is some milk in the fridge."
-acceptAlso: "We have yoghurt in the refrigerator."
-srsWords: "there" "is" "some" "milk" "in" "the" "fridge"
+text: "把下面的句子翻译成英文"
+sentence: "我赶时间。"
+answer: "I am in a hurry."
+acceptAlso: "I am running late."
+srsWords: "i" "am" "in" "a" "hurry" "running" "late"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "孩子们喜欢吃冰淇淋。"
-answer: "Children like eating ice cream."
-acceptAlso: "Kids love ice cream."
-srsWords: "child" "like" "eat" "ice" "cream" "kid" "love"
+text: "把下面的句子翻译成英文"
+sentence: "这个城市的出租车很干净。"
+answer: "The taxis in this city are very clean."
+acceptAlso: "Taxis here are quite clean."
+srsWords: "the" "taxi" "in" "this" "city" "are" "very" "clean" "here" "quite"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我把巧克力分给朋友。"
-answer: "I share the chocolate with my friends."
-acceptAlso: "I give some chocolate to my friends."
-srsWords: "i" "share" "the" "chocolate" "with" "my" "friend" "give" "some" "to"
+text: "把下面的句子翻译成英文"
+sentence: "司机帮我把行李放进后备箱。"
+answer: "The driver helped me put my luggage in the boot."
+acceptAlso: "The driver put my bags in the trunk for me."
+srsWords: "the" "driver" "help" "me" "put" "my" "luggage" "in" "boot" "bag" "for"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "睡前不要吃零食。"
-answer: "Do not eat snacks before bed."
-acceptAlso: "No snacks before you go to sleep."
-srsWords: "do" "not" "eat" "snack" "before" "bed" "no" "you" "go" "to" "sleep"
----
-lessonTitle: "Lesson 11: Clothing Store"
-description: "Translate A2 sentences about Clothing Store"
-icon: "🛍️"
-color: "#F59E0B"
----
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "这家服装店很大。"
-answer: "This clothing store is very big."
-acceptAlso: "The clothes shop here is huge."
-srsWords: "this" "clothing" "store" "is" "very" "big" "the" "clothes" "shop" "here" "huge"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我在找一件蓝色的外套。"
-answer: "I am looking for a blue coat."
-acceptAlso: "I want to find a blue jacket."
-srsWords: "i" "am" "look" "for" "a" "blue" "coat" "want" "to" "find" "jacket"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "这件衬衫多少钱？"
-answer: "How much is this shirt?"
-acceptAlso: "What does this shirt cost?"
-srsWords: "how" "much" "is" "this" "shirt" "what" "does" "cost"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "你们有黑色的吗？"
-answer: "Do you have it in black?"
-acceptAlso: "Is there a black one?"
-srsWords: "do" "you" "have" "it" "in" "black" "is" "there" "a" "one"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "店员帮了我很多。"
-answer: "The shop assistant helped me a lot."
-acceptAlso: "The salesperson was very helpful."
-srsWords: "the" "shop" "assistant" "help" "me" "a" "lot" "was" "very" "helpful"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "这件毛衣是羊毛做的。"
-answer: "This sweater is made of wool."
-acceptAlso: "The jumper is wool."
-srsWords: "this" "sweater" "is" "make" "of" "wool" "the" "jumper"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我买了一条新牛仔裤。"
-answer: "I bought a new pair of jeans."
-acceptAlso: "I got some new jeans."
-srsWords: "i" "buy" "a" "new" "pair" "of" "jeans" "got" "some"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "这里的选择很多。"
-answer: "There are many choices here."
-acceptAlso: "You have a lot of choice in this shop."
-srsWords: "there" "are" "many" "choice" "here" "you" "have" "a" "lot" "of" "choice" "in" "this" "shop"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "打折区在那边。"
-answer: "The sale section is over there."
-acceptAlso: "The discount area is that way."
-srsWords: "the" "sale" "section" "is" "over" "there" "discount" "area" "that" "way"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "这家店九点开门。"
-answer: "This shop opens at nine."
-acceptAlso: "The store is open from nine o'clock."
-srsWords: "this" "shop" "open" "at" "nine" "the" "store" "is" "open" "from" "o'clock"
+text: "把下面的句子翻译成英文"
+sentence: "我用现金付车费。"
+answer: "I pay the fare in cash."
+acceptAlso: "I will pay for the ride with cash."
+srsWords: "i" "pay" "the" "fare" "in" "cash" "will" "for" "ride" "with"
 
 ---
-lessonTitle: "Lesson 12: Trying on Clothes"
-description: "Translate A2 sentences about Trying on Clothes"
-icon: "🛍️"
-color: "#F59E0B"
+lessonTitle: "Lesson 6: 乘坐公交"
+description: "Translate A2 sentences about Bus Rides"
+icon: "🚆"
+color: "#3B82F6"
 ---
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "试衣间在哪里？"
-answer: "Where is the fitting room?"
-acceptAlso: "Where can I try these on?"
-srsWords: "where" "is" "the" "fitting" "room" "can" "i" "try" "these" "on"
+text: "把下面的句子翻译成英文"
+sentence: "哪路公交车去市中心？"
+answer: "Which bus goes to the city centre?"
+acceptAlso: "Which bus should I take downtown?"
+srsWords: "which" "bus" "go" "to" "the" "city" "centre" "should" "i" "take" "downtown"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "这件太小了。"
-answer: "This one is too small."
-acceptAlso: "It is too small for me."
-srsWords: "this" "one" "is" "too" "small" "it" "for" "me"
+text: "把下面的句子翻译成英文"
+sentence: "车站在超市前面。"
+answer: "The bus stop is in front of the supermarket."
+acceptAlso: "The stop is outside the supermarket."
+srsWords: "the" "bus" "stop" "is" "in" "front" "of" "supermarket" "outside"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "这条裤子太长了。"
-answer: "These trousers are too long."
-acceptAlso: "The pants are too long."
-srsWords: "these" "trousers" "are" "too" "long" "the" "pants"
+text: "把下面的句子翻译成英文"
+sentence: "我每天早上坐公交车上班。"
+answer: "I take the bus to work every morning."
+acceptAlso: "I go to work by bus every morning."
+srsWords: "i" "take" "the" "bus" "to" "work" "every" "morning" "go" "by"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "这件很合身。"
-answer: "This one fits well."
-acceptAlso: "It fits me perfectly."
-srsWords: "this" "one" "fit" "well" "it" "me" "perfectly"
+text: "把下面的句子翻译成英文"
+sentence: "这辆车每十五分钟一班。"
+answer: "This bus comes every fifteen minutes."
+acceptAlso: "There is a bus every quarter of an hour."
+srsWords: "this" "bus" "come" "every" "fifteen" "minute" "there" "is" "a" "quarter" "of" "an" "hour"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "有大一号的吗？"
-answer: "Do you have a bigger size?"
-acceptAlso: "Is there one size up?"
-srsWords: "do" "you" "have" "a" "big" "size" "is" "there" "one" "up"
+text: "把下面的句子翻译成英文"
+sentence: "上车请买票。"
+answer: "Please buy a ticket when you get on."
+acceptAlso: "Buy your ticket as you board, please."
+srsWords: "please" "buy" "a" "ticket" "when" "you" "get" "on" "your" "as" "board"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我觉得颜色不太合适。"
-answer: "I think the colour is not quite right."
-acceptAlso: "The color does not suit me."
-srsWords: "i" "think" "the" "colour" "is" "not" "quite" "right" "color" "does" "suit" "me"
+text: "把下面的句子翻译成英文"
+sentence: "我应该在第三站下车。"
+answer: "I should get off at the third stop."
+acceptAlso: "My stop is the third one."
+srsWords: "i" "should" "get" "off" "at" "the" "third" "stop" "my" "is" "one"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "请给我拿一件中号。"
-answer: "Please bring me a medium size."
-acceptAlso: "Could I have this in medium?"
-srsWords: "please" "bring" "me" "a" "medium" "size" "could" "i" "have" "this" "in"
+text: "把下面的句子翻译成英文"
+sentence: "车上没有座位了。"
+answer: "There are no seats left on the bus."
+acceptAlso: "The bus has no free seats."
+srsWords: "there" "are" "no" "seat" "left" "on" "the" "bus" "has" "free"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我在镜子里看了看。"
-answer: "I looked at myself in the mirror."
-acceptAlso: "I checked how it looked in the mirror."
-srsWords: "i" "look" "at" "myself" "in" "the" "mirror" "check" "how" "it"
+text: "把下面的句子翻译成英文"
+sentence: "请给老人让座。"
+answer: "Please give your seat to an old person."
+acceptAlso: "Let elderly people take your seat, please."
+srsWords: "please" "give" "your" "seat" "to" "an" "old" "person" "let" "elderly" "people" "take"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "这件外套很暖和。"
-answer: "This coat is very warm."
-acceptAlso: "The jacket feels really warm."
-srsWords: "this" "coat" "is" "very" "warm" "the" "jacket" "feel" "really"
+text: "把下面的句子翻译成英文"
+sentence: "下一站是人民公园。"
+answer: "The next stop is People's Park."
+acceptAlso: "We are arriving at People's Park next."
+srsWords: "the" "next" "stop" "is" "people's" "park" "we" "are" "arrive" "at"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我决定买这两件。"
-answer: "I decided to buy these two."
-acceptAlso: "I will take both of these."
-srsWords: "i" "decide" "to" "buy" "these" "two" "will" "take" "both" "of"
+text: "把下面的句子翻译成英文"
+sentence: "末班车是晚上十点。"
+answer: "The last bus is at ten in the evening."
+acceptAlso: "The final bus leaves at ten at night."
+srsWords: "the" "last" "bus" "is" "at" "ten" "in" "evening" "final" "leave" "night"
 
 ---
-lessonTitle: "Lesson 13: Prices & Payment"
-description: "Translate A2 sentences about Prices & Payment"
-icon: "🛍️"
-color: "#F59E0B"
----
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "这个多少钱？"
-answer: "How much is this?"
-acceptAlso: "What is the price of this?"
-srsWords: "how" "much" "is" "this" "what" "the" "price" "of"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "太贵了。"
-answer: "That is too expensive."
-acceptAlso: "It costs too much."
-srsWords: "that" "is" "too" "expensive" "it" "cost" "much"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "可以用信用卡付款吗？"
-answer: "Can I pay by credit card?"
-acceptAlso: "Do you take credit cards?"
-srsWords: "can" "i" "pay" "by" "credit" "card" "do" "you" "take" "card"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我只带了现金。"
-answer: "I only have cash with me."
-acceptAlso: "I am carrying cash only."
-srsWords: "i" "only" "have" "cash" "with" "me" "am" "carry"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "一共是五十元。"
-answer: "That is fifty yuan in total."
-acceptAlso: "The total comes to fifty yuan."
-srsWords: "that" "is" "fifty" "yuan" "in" "total" "the" "come" "to"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "请给我找零。"
-answer: "Please give me the change."
-acceptAlso: "I need my change, please."
-srsWords: "please" "give" "me" "the" "change" "i" "need" "my"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "这里可以扫码支付吗？"
-answer: "Can I pay by scanning a code here?"
-acceptAlso: "Do you accept mobile payment?"
-srsWords: "can" "i" "pay" "by" "scan" "a" "code" "here" "do" "you" "accept" "mobile" "payment"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我买不起这个。"
-answer: "I cannot afford this."
-acceptAlso: "This is beyond my budget."
-srsWords: "i" "cannot" "afford" "this" "is" "beyond" "my" "budget"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "打折以后便宜多了。"
-answer: "It is much cheaper after the discount."
-acceptAlso: "With the discount it costs much less."
-srsWords: "it" "is" "much" "cheap" "after" "the" "discount" "with" "cost" "less"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "请保留小票。"
-answer: "Please keep the receipt."
-acceptAlso: "Hold on to your receipt, please."
-srsWords: "please" "keep" "the" "receipt" "hold" "on" "to" "your"
-
----
-lessonTitle: "Lesson 14: Grocery Shopping"
-description: "Translate A2 sentences about Grocery Shopping"
-icon: "🛍️"
-color: "#F59E0B"
+lessonTitle: "Lesson 7: 观光"
+description: "Translate A2 sentences about Sightseeing"
+icon: "🚆"
+color: "#3B82F6"
 ---
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我去买些水果和蔬菜。"
-answer: "I am going to buy some fruit and vegetables."
-acceptAlso: "I will get fruit and vegetables."
-srsWords: "i" "am" "going" "to" "buy" "some" "fruit" "and" "vegetable" "will" "get"
+text: "把下面的句子翻译成英文"
+sentence: "我们今天去参观古城。"
+answer: "We are visiting the old town today."
+acceptAlso: "Today we will see the old city."
+srsWords: "we" "are" "visit" "the" "old" "town" "today" "will" "see" "city"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "这些西红柿很新鲜。"
-answer: "These tomatoes are very fresh."
-acceptAlso: "The tomatoes look fresh."
-srsWords: "these" "tomato" "are" "very" "fresh" "the" "look"
+text: "把下面的句子翻译成英文"
+sentence: "这张门票多少钱？"
+answer: "How much is this ticket?"
+acceptAlso: "What does one ticket cost?"
+srsWords: "how" "much" "is" "this" "ticket" "what" "does" "one" "cost"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "请给我半公斤米。"
-answer: "Please give me a bag of rice."
-acceptAlso: "Half a kilogram of rice, please."
-srsWords: "please" "give" "me" "a" "bag" "of" "rice"
+text: "把下面的句子翻译成英文"
+sentence: "我们可以在这里拍照吗？"
+answer: "Can we take photos here?"
+acceptAlso: "Is it allowed to take pictures here?"
+srsWords: "can" "we" "take" "photo" "here" "is" "it" "allow" "to" "picture"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我每周买一次菜。"
-answer: "I buy food once a week."
-acceptAlso: "I do my food shopping weekly."
-srsWords: "i" "buy" "food" "once" "a" "week" "do" "my" "shopping" "weekly"
+text: "把下面的句子翻译成英文"
+sentence: "这座塔有一百米高。"
+answer: "This tower is very tall."
+acceptAlso: "The tower is a hundred meters tall."
+srsWords: "this" "tower" "is" "very" "tall"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "苹果多少钱一公斤？"
-answer: "How much is a kilo of these apples?"
-acceptAlso: "What is the price per kilo for apples?"
-srsWords: "how" "much" "is" "a" "kilo" "of" "these" "apple" "what" "the" "price" "per" "for"
+text: "把下面的句子翻译成英文"
+sentence: "导游给我们讲了很多故事。"
+answer: "The guide told us many stories."
+acceptAlso: "Our guide shared a lot of stories with us."
+srsWords: "the" "guide" "tell" "us" "many" "story" "our" "share" "a" "lot" "of" "with"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我自己带了一个袋子。"
-answer: "I brought my own bag."
-acceptAlso: "I have my own shopping bag with me."
-srsWords: "i" "bring" "my" "own" "bag" "have" "shopping" "with" "me"
+text: "把下面的句子翻译成英文"
+sentence: "从这里看风景很美。"
+answer: "The view from here is beautiful."
+acceptAlso: "You can see a lovely view from here."
+srsWords: "the" "view" "from" "here" "is" "beautiful" "you" "can" "see" "a" "lovely"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "肉在商店的后面。"
-answer: "The meat is at the back of the shop."
-acceptAlso: "You will find meat at the back."
-srsWords: "the" "meat" "is" "at" "back" "of" "shop" "you" "will" "find"
+text: "把下面的句子翻译成英文"
+sentence: "博物馆九点开门。"
+answer: "The museum opens at nine."
+acceptAlso: "The museum is open from nine o'clock."
+srsWords: "the" "museum" "open" "at" "nine" "is" "open" "from" "o'clock"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "今天鱼很便宜。"
-answer: "The fish is very cheap today."
-acceptAlso: "Fish is on sale today."
-srsWords: "the" "fish" "is" "very" "cheap" "today" "on" "sale"
+text: "把下面的句子翻译成英文"
+sentence: "我买了一张城市地图。"
+answer: "I bought a map of the city."
+acceptAlso: "I got a city map."
+srsWords: "i" "buy" "a" "map" "of" "the" "city" "got"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "请帮我称一下。"
-answer: "Please weigh this for me."
-acceptAlso: "Could you weigh it, please?"
-srsWords: "please" "weigh" "this" "for" "me" "could" "you" "it"
+text: "把下面的句子翻译成英文"
+sentence: "我们排队等了半个小时。"
+answer: "We waited in line for half an hour."
+acceptAlso: "We queued for thirty minutes."
+srsWords: "we" "wait" "in" "line" "for" "half" "an" "hour" "queue" "thirty" "minute"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我买东西前先看价格。"
-answer: "I check the price before I buy something."
-acceptAlso: "I always look at prices first."
-srsWords: "i" "check" "the" "price" "before" "buy" "something" "always" "look" "at" "price" "first"
+text: "把下面的句子翻译成英文"
+sentence: "这是我最喜欢的地方。"
+answer: "This is my favourite place."
+acceptAlso: "This place is my favorite one."
+srsWords: "this" "is" "my" "favourite" "place" "favorite" "one"
 
 ---
-lessonTitle: "Lesson 15: Electronics"
-description: "Translate A2 sentences about Electronics"
-icon: "🛍️"
-color: "#F59E0B"
----
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我想买一台新电脑。"
-answer: "I want to buy a new computer."
-acceptAlso: "I would like to get a new computer."
-srsWords: "i" "want" "to" "buy" "a" "new" "computer" "would" "like" "get"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "这个手机的电池不太好。"
-answer: "The battery of this phone is not very good."
-acceptAlso: "This phone has a weak battery."
-srsWords: "the" "battery" "of" "this" "phone" "is" "not" "very" "good" "has" "a" "weak"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "保修期是两年。"
-answer: "The warranty is two years."
-acceptAlso: "You get a two-year guarantee."
-srsWords: "the" "warranty" "is" "two" "year" "you" "get" "a" "year" "guarantee"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "请给我看一下充电器。"
-answer: "Please show me a charger."
-acceptAlso: "Could I see a charger, please?"
-srsWords: "please" "show" "me" "a" "charger" "could" "i" "see"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "这台电视屏幕很大。"
-answer: "This television has a big screen."
-acceptAlso: "The TV screen is quite large."
-srsWords: "this" "television" "has" "a" "big" "screen" "the" "tv" "is" "quite" "large"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我的耳机坏了。"
-answer: "My headphones are broken."
-acceptAlso: "My earphones do not work."
-srsWords: "my" "headphone" "are" "broken" "earphone" "do" "not" "work"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "这个牌子很可靠。"
-answer: "This brand is very reliable."
-acceptAlso: "You can trust this brand."
-srsWords: "this" "brand" "is" "very" "reliable" "you" "can" "trust"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我把它连上了无线网络。"
-answer: "I connected it to the internet."
-acceptAlso: "I got it onto the wireless network."
-srsWords: "i" "connect" "it" "to" "the" "internet" "got" "onto" "wireless" "network"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "请帮我装好电池。"
-answer: "Please put the batteries in for me."
-acceptAlso: "Can you install the battery, please?"
-srsWords: "please" "put" "the" "battery" "in" "for" "me" "can" "you" "install" "battery"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "这台相机拍照很清楚。"
-answer: "This camera takes very clear photos."
-acceptAlso: "Pictures from this camera are clear."
-srsWords: "this" "camera" "take" "very" "clear" "photo" "picture" "from" "are"
-
----
-lessonTitle: "Lesson 16: Bargaining"
-description: "Translate A2 sentences about Bargaining"
-icon: "🛍️"
-color: "#F59E0B"
+lessonTitle: "Lesson 8: 行李"
+description: "Translate A2 sentences about Luggage"
+icon: "🚆"
+color: "#3B82F6"
 ---
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "能便宜一点吗？"
-answer: "Can you make it a little cheaper?"
-acceptAlso: "Could you lower the price a bit?"
-srsWords: "can" "you" "make" "it" "a" "little" "cheap" "could" "lower" "the" "price" "bit"
+text: "把下面的句子翻译成英文"
+sentence: "我的行李箱很重。"
+answer: "My suitcase is very heavy."
+acceptAlso: "My luggage weighs a lot."
+srsWords: "my" "suitcase" "is" "very" "heavy" "luggage" "weigh" "a" "lot"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "这是最低价了。"
-answer: "This is the lowest price."
-acceptAlso: "I cannot go lower than this."
-srsWords: "this" "is" "the" "low" "price" "i" "cannot" "go" "lower" "than"
+text: "把下面的句子翻译成英文"
+sentence: "我只有一个背包。"
+answer: "I only have a backpack."
+acceptAlso: "I have just one rucksack."
+srsWords: "i" "only" "have" "a" "backpack" "just" "one"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我买两个，能打折吗？"
-answer: "If I buy two, can I get a discount?"
-acceptAlso: "Do I get a discount for buying two?"
-srsWords: "if" "i" "buy" "two" "can" "get" "a" "discount" "do" "for" "buy"
+text: "把下面的句子翻译成英文"
+sentence: "请把行李放在秤上。"
+answer: "Please put your luggage on the scale."
+acceptAlso: "Put your bag on the scales, please."
+srsWords: "please" "put" "your" "luggage" "on" "the" "scale" "bag" "scale"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "太贵了，我不要了。"
-answer: "It is too expensive, I will not take it."
-acceptAlso: "That is too much, I will pass."
-srsWords: "it" "is" "too" "expensive" "i" "will" "not" "take" "that" "much" "pass"
+text: "把下面的句子翻译成英文"
+sentence: "我的行李超重了。"
+answer: "My luggage is overweight."
+acceptAlso: "My bags weigh too much."
+srsWords: "my" "luggage" "is" "overweight" "bag" "weigh" "too" "much"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "八十元可以吗？"
-answer: "Is eighty yuan OK?"
-acceptAlso: "Would eighty yuan be all right?"
-srsWords: "is" "eighty" "yuan" "ok" "would" "be" "all" "right"
+text: "把下面的句子翻译成英文"
+sentence: "我丢了一只手提箱。"
+answer: "I lost a suitcase."
+acceptAlso: "One of my cases is missing."
+srsWords: "i" "lost" "a" "suitcase" "one" "of" "my" "case" "is" "missing"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "别的地方更便宜。"
-answer: "It is cheaper in other shops."
-acceptAlso: "Other stores sell it for less."
-srsWords: "it" "is" "cheap" "in" "other" "shop" "store" "sell" "for" "less"
+text: "把下面的句子翻译成英文"
+sentence: "这个包里有我的相机。"
+answer: "My camera is in this bag."
+acceptAlso: "I keep my camera inside this bag."
+srsWords: "my" "camera" "is" "in" "this" "bag" "i" "keep" "inside"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我给你一个好价格。"
-answer: "I will give you a good price."
-acceptAlso: "Let me offer you a better price."
-srsWords: "i" "will" "give" "you" "a" "good" "price" "let" "me" "offer" "better"
+text: "把下面的句子翻译成英文"
+sentence: "我打包了三件衬衫。"
+answer: "I put three shirts in my bag."
+acceptAlso: "I put three shirts in my case."
+srsWords: "i" "put" "three" "shirt" "in" "my" "bag"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "好吧，成交。"
-answer: "OK, it is a deal."
-acceptAlso: "All right, we have a deal."
-srsWords: "ok" "it" "is" "a" "deal" "all" "right" "we" "have"
+text: "把下面的句子翻译成英文"
+sentence: "请帮我拿一下行李。"
+answer: "Please help me with my luggage."
+acceptAlso: "Could you carry my bags for me?"
+srsWords: "please" "help" "me" "with" "my" "luggage" "could" "you" "carry" "bag" "for"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我等打折的时候再买。"
-answer: "I buy things when they are on sale."
-acceptAlso: "I wait for sales before buying."
-srsWords: "i" "buy" "thing" "when" "they" "are" "on" "sale" "wait" "for" "sale" "before" "buy"
+text: "把下面的句子翻译成英文"
+sentence: "我把行李锁好了。"
+answer: "I locked my suitcase."
+acceptAlso: "My luggage is locked now."
+srsWords: "i" "lock" "my" "suitcase" "luggage" "is" "now"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "这件东西值这个价。"
-answer: "This item is worth the price."
-acceptAlso: "It is good value for the money."
-srsWords: "this" "item" "is" "worth" "the" "price" "it" "good" "value" "for" "money"
+text: "把下面的句子翻译成英文"
+sentence: "贵重物品请随身带。"
+answer: "Please keep your valuables with you."
+acceptAlso: "Carry your valuable things yourself, please."
+srsWords: "please" "keep" "your" "valuable" "with" "you" "carry" "valuable" "thing" "yourself"
 
 ---
-lessonTitle: "Lesson 17: Gifts"
-description: "Translate A2 sentences about Gifts"
-icon: "🛍️"
-color: "#F59E0B"
----
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我在给我妹妹挑礼物。"
-answer: "I am choosing a gift for my sister."
-acceptAlso: "I am picking a present for my sister."
-srsWords: "i" "am" "choose" "a" "gift" "for" "my" "sister" "picking" "present"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "你喜欢这个吗？"
-answer: "Do you like this one?"
-acceptAlso: "What do you think of this?"
-srsWords: "do" "you" "like" "this" "one" "what" "think" "of"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "请帮我包装一下。"
-answer: "Please wrap it for me."
-acceptAlso: "Could you gift-wrap it, please?"
-srsWords: "please" "wrap" "it" "for" "me" "could" "you" "gift"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "这是给你的生日礼物。"
-answer: "This is a birthday present for you."
-acceptAlso: "Here is your birthday gift."
-srsWords: "this" "is" "a" "birthday" "present" "for" "you" "here" "your" "gift"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我不知道该买什么。"
-answer: "I do not know what to buy."
-acceptAlso: "I have no idea what to get."
-srsWords: "i" "do" "not" "know" "what" "to" "buy" "have" "no" "idea" "get"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "这个礼物不太贵。"
-answer: "This gift is not very expensive."
-acceptAlso: "The present did not cost much."
-srsWords: "this" "gift" "is" "not" "very" "expensive" "the" "present" "did" "cost" "much"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我可以写一张卡片吗？"
-answer: "Can I write a card?"
-acceptAlso: "May I add a small card?"
-srsWords: "can" "i" "write" "a" "card" "may" "add" "small"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "别告诉他，这是个惊喜。"
-answer: "Do not tell him, it is a surprise."
-acceptAlso: "Keep it secret, it is a surprise."
-srsWords: "do" "not" "tell" "him" "it" "is" "a" "surprise" "keep" "secret"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我送了她一束花。"
-answer: "I gave her some flowers."
-acceptAlso: "She got a bouquet of flowers from me."
-srsWords: "i" "give" "her" "some" "flower"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "她很喜欢这份礼物。"
-answer: "She likes the gift very much."
-acceptAlso: "She was very happy with the present."
-srsWords: "she" "like" "the" "gift" "very" "much" "was" "happy" "with" "present"
-
----
-lessonTitle: "Lesson 18: Refunds"
-description: "Translate A2 sentences about Refunds"
-icon: "🛍️"
-color: "#F59E0B"
+lessonTitle: "Lesson 9: 车票"
+description: "Translate A2 sentences about Tickets"
+icon: "🚆"
+color: "#3B82F6"
 ---
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我可以退货吗？"
-answer: "Can I return this?"
-acceptAlso: "May I give this back?"
-srsWords: "can" "i" "return" "this" "may" "give" "back"
+text: "把下面的句子翻译成英文"
+sentence: "我想买两张往返票。"
+answer: "I want to buy two return tickets."
+acceptAlso: "I would like two round-trip tickets."
+srsWords: "i" "want" "to" "buy" "two" "return" "ticket" "would" "like" "round" "trip"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我想换一个尺码。"
-answer: "I want to change it for another size."
-acceptAlso: "I would like to exchange the size."
-srsWords: "i" "want" "to" "change" "it" "for" "another" "size" "would" "like" "exchange" "the"
+text: "把下面的句子翻译成英文"
+sentence: "一张单程票多少钱？"
+answer: "How much is a single ticket?"
+acceptAlso: "What is the price of a one-way ticket?"
+srsWords: "how" "much" "is" "a" "single" "ticket" "what" "the" "price" "of" "one" "way"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "请出示你的小票。"
-answer: "Please show your receipt."
-acceptAlso: "Can I see the receipt, please?"
-srsWords: "please" "show" "your" "receipt" "can" "i" "see" "the"
+text: "把下面的句子翻译成英文"
+sentence: "学生可以打折吗？"
+answer: "Do students get a discount?"
+acceptAlso: "Is there a student discount?"
+srsWords: "do" "student" "get" "a" "discount" "is" "there" "student"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "这个坏了，我要退款。"
-answer: "This is broken, I want a refund."
-acceptAlso: "It does not work, so I want my money back."
-srsWords: "this" "is" "broken" "i" "want" "a" "refund" "it" "does" "not" "work" "so" "my" "money" "back"
+text: "把下面的句子翻译成英文"
+sentence: "我可以在网上订票吗？"
+answer: "Can I book tickets online?"
+acceptAlso: "Is it possible to book a ticket on the internet?"
+srsWords: "can" "i" "book" "ticket" "online" "is" "it" "possible" "to" "a" "ticket" "on" "the" "internet"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "退款要等三天。"
-answer: "The refund takes three days."
-acceptAlso: "You will get your money back in three days."
-srsWords: "the" "refund" "take" "three" "day" "you" "will" "get" "your" "money" "back" "in"
+text: "把下面的句子翻译成英文"
+sentence: "这个座位已经有人了。"
+answer: "This seat is already taken."
+acceptAlso: "Someone is sitting in this seat."
+srsWords: "this" "seat" "is" "already" "take" "someone" "sit" "in"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "没有小票不能退货。"
-answer: "You cannot return it without a receipt."
-acceptAlso: "No refunds without the receipt."
-srsWords: "you" "cannot" "return" "it" "without" "a" "receipt" "no" "refund" "the"
+text: "把下面的句子翻译成英文"
+sentence: "我要换一张早一点的车票。"
+answer: "I want to change to an earlier ticket."
+acceptAlso: "I would like to exchange this for an earlier one."
+srsWords: "i" "want" "to" "change" "an" "earlier" "ticket" "would" "like" "exchange" "this" "for" "one"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我上周买了这件衣服。"
-answer: "I bought this piece of clothing last week."
-acceptAlso: "I got this last week."
-srsWords: "i" "buy" "this" "piece" "of" "clothing" "last" "week" "got"
+text: "把下面的句子翻译成英文"
+sentence: "请提前半小时取票。"
+answer: "Please collect your ticket half an hour early."
+acceptAlso: "Pick up your ticket thirty minutes before, please."
+srsWords: "please" "collect" "your" "ticket" "half" "an" "hour" "early" "pick" "up" "thirty" "minute" "before"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我可以换别的颜色吗？"
-answer: "Can I change it for another colour?"
-acceptAlso: "May I swap it for a different color?"
-srsWords: "can" "i" "change" "it" "for" "another" "colour" "may" "a" "different" "color"
+text: "把下面的句子翻译成英文"
+sentence: "这张票今天有效。"
+answer: "This ticket is valid today."
+acceptAlso: "You can use this ticket today."
+srsWords: "this" "ticket" "is" "valid" "today" "you" "can" "use"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "商店给了我一张代金券。"
-answer: "The shop gave me a gift card."
-acceptAlso: "They offered me a store coupon."
-srsWords: "the" "shop" "give" "me" "a" "gift" "card" "they" "offer" "store"
+text: "把下面的句子翻译成英文"
+sentence: "我把票忘在家里了。"
+answer: "I left my ticket at home."
+acceptAlso: "I forgot my ticket at home."
+srsWords: "i" "left" "my" "ticket" "at" "home" "forget"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "退货期限是一个月。"
-answer: "The return period is one month."
-acceptAlso: "You have a month to return items."
-srsWords: "the" "return" "period" "is" "one" "month" "you" "have" "a" "to" "item"
+text: "把下面的句子翻译成英文"
+sentence: "检票处在二楼。"
+answer: "The ticket check is on the second floor."
+acceptAlso: "Tickets are checked upstairs on the second floor."
+srsWords: "the" "ticket" "check" "is" "on" "second" "floor" "ticket" "are" "check" "upstairs"
 
 ---
-lessonTitle: "Lesson 19: Sizes & Colors"
-description: "Translate A2 sentences about Sizes & Colors"
-icon: "🛍️"
-color: "#F59E0B"
----
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "你穿什么尺码？"
-answer: "What size do you wear?"
-acceptAlso: "Which size are you?"
-srsWords: "what" "size" "do" "you" "wear" "which" "are"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我穿中号。"
-answer: "I wear a medium."
-acceptAlso: "Medium fits me."
-srsWords: "i" "wear" "a" "medium" "fit" "me"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "有红色的吗？"
-answer: "Do you have a red one?"
-acceptAlso: "Is it available in red?"
-srsWords: "do" "you" "have" "a" "red" "one" "is" "it" "available" "in"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "这个蓝色太深了。"
-answer: "This blue is too dark."
-acceptAlso: "The blue is a bit dark."
-srsWords: "this" "blue" "is" "too" "dark" "the" "a" "bit"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我想要浅一点的颜色。"
-answer: "I want a lighter colour."
-acceptAlso: "I prefer a lighter color."
-srsWords: "i" "want" "a" "lighter" "colour" "prefer" "color"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "这双鞋是三十八码。"
-answer: "These shoes are size thirty-eight."
-acceptAlso: "The shoes are a thirty-eight."
-srsWords: "these" "shoe" "are" "size" "thirty" "eight" "the" "a"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "大号已经卖完了。"
-answer: "The large size is sold out."
-acceptAlso: "Large is out of stock."
-srsWords: "the" "large" "size" "is" "sell" "out" "of" "stock"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "这条裙子和你的包很配。"
-answer: "This dress matches your bag well."
-acceptAlso: "The dress goes well with your bag."
-srsWords: "this" "dress" "match" "your" "bag" "well" "the" "go" "with"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "我不喜欢这个图案。"
-answer: "I do not like this pattern."
-acceptAlso: "This design is not for me."
-srsWords: "i" "do" "not" "like" "this" "pattern" "design" "is" "for" "me"
-
-[translation]
-text: "Translate this sentence into English"
-sentence: "黑色和白色都很百搭。"
-answer: "Black and white both go with everything."
-acceptAlso: "Both black and white match anything."
-srsWords: "black" "and" "white" "both" "go" "with" "everything" "match" "anything"
-
----
-lessonTitle: "Lesson 20: Online Shopping"
-description: "Translate A2 sentences about Online Shopping"
-icon: "🛍️"
-color: "#F59E0B"
+lessonTitle: "Lesson 10: 租车"
+description: "Translate A2 sentences about Car Rental"
+icon: "🚆"
+color: "#3B82F6"
 ---
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我网购了一件外套。"
-answer: "I bought a coat online."
-acceptAlso: "I ordered a jacket on the internet."
-srsWords: "i" "buy" "a" "coat" "online" "order" "jacket" "on" "the" "internet"
+text: "把下面的句子翻译成英文"
+sentence: "我想租一辆小汽车。"
+answer: "I want to rent a car."
+acceptAlso: "I would like to hire a car."
+srsWords: "i" "want" "to" "rent" "a" "car" "would" "like" "hire"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "送货要三天。"
-answer: "Delivery takes three days."
-acceptAlso: "It will arrive in three days."
-srsWords: "delivery" "take" "three" "day" "it" "will" "arrive" "in"
+text: "把下面的句子翻译成英文"
+sentence: "租一天要多少钱？"
+answer: "How much does it cost for one day?"
+acceptAlso: "What is the price per day?"
+srsWords: "how" "much" "does" "it" "cost" "for" "one" "day" "what" "is" "the" "price" "per"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "运费是十元。"
-answer: "The delivery cost is ten yuan."
-acceptAlso: "Shipping is ten yuan."
-srsWords: "the" "delivery" "cost" "is" "ten" "yuan" "shipping"
+text: "把下面的句子翻译成英文"
+sentence: "我需要出示驾照吗？"
+answer: "Do I need to show my driving licence?"
+acceptAlso: "Must I show a driver's license?"
+srsWords: "do" "i" "need" "to" "show" "my" "drive" "licence" "must" "a" "driver's" "license"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我可以货到付款吗？"
-answer: "Can I pay when it arrives?"
-acceptAlso: "Do you accept cash on delivery?"
-srsWords: "can" "i" "pay" "when" "it" "arrive" "do" "you" "accept" "cash" "on" "delivery"
+text: "把下面的句子翻译成英文"
+sentence: "租金包含保险吗？"
+answer: "Does the price include insurance?"
+acceptAlso: "Is insurance part of the rental price?"
+srsWords: "does" "the" "price" "include" "insurance" "is" "part" "of" "rental"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我查了一下顾客评价。"
-answer: "I checked the customer reviews."
-acceptAlso: "I read what other buyers said."
-srsWords: "i" "check" "the" "customer" "review" "read" "what" "other" "buyer" "say"
+text: "把下面的句子翻译成英文"
+sentence: "请加满油再还车。"
+answer: "Please return the car with a full tank."
+acceptAlso: "Fill the tank before you bring it back."
+srsWords: "please" "return" "the" "car" "with" "a" "full" "tank" "fill" "before" "you" "bring" "it" "back"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "这家网站经常打折。"
-answer: "This website often has sales."
-acceptAlso: "The site has discounts quite often."
-srsWords: "this" "website" "often" "has" "sale" "the" "site" "discount" "quite"
+text: "把下面的句子翻译成英文"
+sentence: "这辆车是自动挡的吗？"
+answer: "Is this car automatic?"
+acceptAlso: "Does this car have an automatic gearbox?"
+srsWords: "is" "this" "car" "automatic" "does" "have" "an"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我把东西放进购物车。"
-answer: "I put the item in the shopping cart."
-acceptAlso: "I added it to my basket."
-srsWords: "i" "put" "the" "item" "in" "shopping" "cart" "add" "it" "to" "my" "basket"
+text: "把下面的句子翻译成英文"
+sentence: "我可以在机场还车吗？"
+answer: "Can I return the car at the airport?"
+acceptAlso: "Is it possible to drop the car off at the airport?"
+srsWords: "can" "i" "return" "the" "car" "at" "airport" "is" "it" "possible" "to" "drop" "off"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "包裹今天早上到了。"
-answer: "The parcel arrived this morning."
-acceptAlso: "My package came this morning."
-srsWords: "the" "parcel" "arrive" "this" "morning" "my" "package" "come"
+text: "把下面的句子翻译成英文"
+sentence: "合同上写着还车时间。"
+answer: "The return time is written in the contract."
+acceptAlso: "The contract shows when to bring the car back."
+srsWords: "the" "return" "time" "is" "written" "in" "contract" "show" "when" "to" "bring" "car" "back"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "我要查询我的订单。"
-answer: "I want to check my order."
-acceptAlso: "I would like to track my order."
-srsWords: "i" "want" "to" "check" "my" "order" "would" "like" "track"
+text: "把下面的句子翻译成英文"
+sentence: "车子里有两个安全座椅。"
+answer: "There are two child seats in the car."
+acceptAlso: "The car comes with two safety seats."
+srsWords: "there" "are" "two" "child" "seat" "in" "the" "car" "come" "with" "safety"
 
 [translation]
-text: "Translate this sentence into English"
-sentence: "网上买东西很方便。"
-answer: "Buying things online is very convenient."
-acceptAlso: "Shopping on the internet is handy."
-srsWords: "buy" "thing" "online" "is" "very" "convenient" "shopping" "on" "the" "internet" "handy"
-
+text: "把下面的句子翻译成英文"
+sentence: "请在这里签名。"
+answer: "Please sign here."
+acceptAlso: "Sign your name here, please."
+srsWords: "please" "sign" "here" "your" "name"
