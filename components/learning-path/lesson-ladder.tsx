@@ -27,6 +27,11 @@ interface LessonLadderProps {
  *   - completed : yellow, star badge
  *   - current   : unit-colour outline + glow, play badge ("start here")
  *   - locked    : grey, lock badge (links only when clickableWhenLocked)
+ *
+ * The row already carries its own number in the round badge on the left, so
+ * the bold "Lesson N" line was a duplicate. The authored lesson title is
+ * shown on its own instead — bigger and readable — with the number badge
+ * doing the labelling.
  */
 export function LessonLadder({ lessons, color }: LessonLadderProps) {
   return (
@@ -54,6 +59,13 @@ function LessonRow({
   const label = `Lesson ${index + 1}`;
   const isCompleted = state === "completed";
   const isLocked = state === "locked";
+
+  // Authored lesson titles often carry their own label ("Lesson 1: Everyday
+  // Essentials"). The number badge already says which lesson this is, so the
+  // prefix would just repeat itself — drop it and keep the real title.
+  const displayTitle = title
+    ? title.replace(/^\s*lesson\s*\d+\s*:?\s*/i, "").trim() || title
+    : "";
 
   const badge =
     isCompleted ? (
@@ -101,10 +113,13 @@ function LessonRow({
           {index + 1}
         </span>
         <div className="min-w-0">
-          <p className="truncate text-sm font-bold text-lingo-text">{label}</p>
-          {title && (
-            <p className="truncate text-[11px] font-medium text-lingo-text-light">
-              {title}
+          {displayTitle ? (
+            <p className="truncate text-base font-bold text-lingo-text">
+              {displayTitle}
+            </p>
+          ) : (
+            <p className="truncate text-base font-bold text-lingo-text">
+              {label}
             </p>
           )}
         </div>
