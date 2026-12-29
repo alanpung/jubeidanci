@@ -180,87 +180,147 @@ describe("markTranslation", () => {
 // ---------------------------------------------------------------------------
 // Sentence-mode grader (C1 / C2)
 //
-// Advanced translation has many acceptable wordings, so the grader scores on
-// meaning coverage rather than exact words: a faithful paraphrase must pass,
-// an answer that drops most of the content must fail, and an unrelated
-// sentence must score near zero.
+// The exercise has two purposes: check the learner USED the target vocabulary
+// (`srsWords`) and check they can CONSTRUCT the sentence (grammar). The rubric
+// is three components — target words (50), meaning coverage (30), grammar (30).
 // ---------------------------------------------------------------------------
 
 describe("markTranslationSentence (C1/C2 sentence mode)", () => {
   const MODEL =
     "The study integrates quantitative, qualitative and ethnographic data through triangulation to enhance the validity of its conclusions.";
+  const TARGETS = [
+    "integrate",
+    "quantitative",
+    "qualitative",
+    "ethnographic",
+    "triangulation",
+    "enhance",
+    "validity",
+    "conclusion",
+  ];
 
   test("an exact answer scores 100 with no deductions", () => {
-    const r = markTranslationSentence(MODEL, [MODEL]);
+    const r = markTranslationSentence(MODEL, [MODEL], TARGETS);
     expect(r.score).toBe(100);
     expect(r.passed).toBe(true);
     expect(r.deductions).toEqual([]);
+    expect(r.targetWords?.every((t) => t.used)).toBe(true);
+    expect(r.grammarIssues).toEqual([]);
   });
 
-  test("a faithful paraphrase passes even when it swaps words the synonym list does not know", () => {
+  test("every target word is reported individually", () => {
+    const r = markTranslationSentence(MODEL, [MODEL], TARGETS);
+    expect(r.targetWords).toHaveLength(TARGETS.length);
+    expect(r.targetWords?.map((t) => t.word)).toEqual(TARGETS);
+  });
+
+  test("an inflected form of a target word counts as used", () => {
+    const r = markTranslationSentence(MODEL, [MODEL], TARGETS);
+    // "integrate" is satisfied by "integrates", "conclusion" by "conclusions"
+    const integrate = r.targetWords?.find((t) => t.word === "integrate");
+    const conclusion = r.targetWords?.find((t) => t.word === "conclusion");
+    expect(integrate?.used).toBe(true);
+    expect(integrate?.matched).toBe("integrates");
+    expect(conclusion?.used).toBe(true);
+  });
+
+  test("a misspelled target word is not counted as used, but is flagged as a typo", () => {
     const r = markTranslationSentence(
-      "The study combines quantitative, qualitative and ethnographic data through triangulation to improve the validity of its conclusions.",
+      "The study integrates quantitative, qualititive and ethnographic data through triangulation to enhance the validity of its conclusions.",
       [MODEL],
+      TARGETS,
     );
+    const qualitative = r.targetWords?.find((t) => t.word === "qualitative");
+    expect(qualitative?.used).toBe(false);
+    expect(qualitative?.typo).toBe("qualititive");
+    expect(r.score).toBeLessThan(100);
     expect(r.passed).toBe(true);
-    expect(r.score).toBeGreaterThanOrEqual(90);
   });
 
-  test("a heavily reworded but complete translation still passes", () => {
-    const r = markTranslationSentence(
-      "By means of triangulation, the study brings together quantitative, qualitative and ethnographic data so as to strengthen the validity of its conclusions.",
-      [MODEL],
-    );
-    expect(r.passed).toBe(true);
-    expect(r.score).toBeGreaterThanOrEqual(85);
-  });
-
-  test("a fronted adverbial (word-order change) is not treated as an error", () => {
-    const r = markTranslationSentence(
-      "Through triangulation, the study integrates quantitative, qualitative and ethnographic data to enhance the validity of its conclusions.",
-      [MODEL],
-    );
-    expect(r.passed).toBe(true);
-    expect(r.score).toBeGreaterThanOrEqual(85);
-  });
-
-  test("an answer covering only half the content fails", () => {
+  test("dropping target words costs the vocabulary component", () => {
     const r = markTranslationSentence(
       "The study integrates quantitative and qualitative data.",
       [MODEL],
+      TARGETS,
     );
     expect(r.passed).toBe(false);
-    expect(r.score).toBeLessThan(PASS_LINE);
+    expect(r.targetWords?.filter((t) => t.used).length).toBeLessThan(4);
+    const vocab = r.deductions.find((d) => d.label === "目标词汇");
+    expect(vocab).toBeDefined();
+    expect(vocab!.points).toBeGreaterThan(0);
+  });
+
+  test("correct target words but broken grammar loses grammar points", () => {
+    const r = markTranslationSentence(
+      "The study integrate quantitative, qualitative and ethnographic data through triangulation to enhance the validity of its conclusions.",
+      [MODEL],
+      TARGETS,
+    );
+    expect(r.grammarIssues?.some((g) => g.id === "subject-verb")).toBe(true);
+    expect(r.score).toBeLessThan(100);
+    // Still passes: the vocabulary and meaning are right, only agreement slipped.
+    expect(r.passed).toBe(true);
+  });
+
+  test("an article error is detected", () => {
+    const r = markTranslationSentence(
+      "The study integrates a quantitative data through triangulation.",
+      [MODEL],
+      TARGETS,
+    );
+    expect(r.grammarIssues?.some((g) => g.id === "article-plural")).toBe(true);
+  });
+
+  test("a modal + to error is detected", () => {
+    const r = markTranslationSentence(
+      "The study can to integrate quantitative data.",
+      [MODEL],
+      TARGETS,
+    );
+    expect(r.grammarIssues?.some((g) => g.id === "modal-to")).toBe(true);
+  });
+
+  test("a faithful paraphrase still passes", () => {
+    const r = markTranslationSentence(
+      "The study combines quantitative, qualitative and ethnographic data through triangulation to improve the validity of its conclusions.",
+      [MODEL],
+      TARGETS,
+    );
+    expect(r.passed).toBe(true);
+    expect(r.score).toBeGreaterThanOrEqual(75);
+  });
+
+  test("a fronted adverbial is not penalised", () => {
+    const r = markTranslationSentence(
+      "Through triangulation, the study integrates quantitative, qualitative and ethnographic data to enhance the validity of its conclusions.",
+      [MODEL],
+      TARGETS,
+    );
+    expect(r.passed).toBe(true);
+    expect(r.score).toBeGreaterThanOrEqual(90);
   });
 
   test("an unrelated sentence scores near zero", () => {
     const r = markTranslationSentence(
       "The weather in Beijing is very nice today and I like it.",
       [MODEL],
+      TARGETS,
     );
     expect(r.passed).toBe(false);
     expect(r.score).toBeLessThan(50);
+    expect(r.targetWords?.every((t) => !t.used)).toBe(true);
   });
 
   test("empty input scores 0 and fails", () => {
-    const r = markTranslationSentence("", [MODEL]);
+    const r = markTranslationSentence("", [MODEL], TARGETS);
     expect(r.score).toBe(0);
     expect(r.passed).toBe(false);
     expect(r.slots).toEqual([]);
   });
 
   test("sentence mode never emits per-word slots", () => {
-    const r = markTranslationSentence(MODEL, [MODEL]);
+    const r = markTranslationSentence(MODEL, [MODEL], TARGETS);
     expect(r.slots).toEqual([]);
-  });
-
-  test("a single typo costs only a few points", () => {
-    const r = markTranslationSentence(
-      "The study integrates quantitative, qualititive and ethnographic data through triangulation to enhance the validity of its conclusions.",
-      [MODEL],
-    );
-    expect(r.passed).toBe(true);
-    expect(r.score).toBeGreaterThanOrEqual(90);
   });
 
   test("picks the best-matching accepted answer", () => {
@@ -270,11 +330,12 @@ describe("markTranslationSentence (C1/C2 sentence mode)", () => {
         "The weather is nice today.",
         "Pluralism acknowledges irreducible conflicts between values.",
       ],
+      ["pluralism", "irreducible", "conflict", "value"],
     );
     expect(r.passed).toBe(true);
   });
 
-  test("short sentences are graded the same way", () => {
+  test("without a target list the meaning and grammar components still work", () => {
     const good = markTranslationSentence(
       "Liberty is the absence of arbitrary interference.",
       ["Liberty is absence of arbitrary interference."],
