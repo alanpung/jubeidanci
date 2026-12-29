@@ -145,8 +145,13 @@ export function LessonView({
 
   const progress = ((currentIndex) / totalExercises) * 100;
 
-  function handleResult(correct: boolean, answer: string, score?: number) {
-    recordResult(correct, answer, score);
+  function handleResult(
+    correct: boolean,
+    answer: string,
+    score?: number,
+    targetWords?: { word: string; used: boolean }[],
+  ) {
+    recordResult(correct, answer, score, targetWords);
   }
 
   function handleContinue() {
@@ -182,6 +187,7 @@ export function LessonView({
           correct: r.correct,
           userAnswer: r.userAnswer,
           score: r.score,
+          targetWords: r.targetWords,
         })),
         mistakeCount,
       })
@@ -266,7 +272,12 @@ function ExerciseRenderer({
   level,
 }: {
   exercise: Exercise;
-  onResult: (correct: boolean, answer: string, score?: number) => void;
+  onResult: (
+    correct: boolean,
+    answer: string,
+    score?: number,
+    targetWords?: { word: string; used: boolean }[],
+  ) => void;
   onContinue: () => void;
   onPrev?: () => void;
   canGoPrev?: boolean;
@@ -392,7 +403,12 @@ function SkipInvalid({
   onResult,
   onContinue,
 }: {
-  onResult: (correct: boolean, answer: string, score?: number) => void;
+  onResult: (
+    correct: boolean,
+    answer: string,
+    score?: number,
+    targetWords?: { word: string; used: boolean }[],
+  ) => void;
   onContinue: () => void;
 }) {
   useEffect(() => {
