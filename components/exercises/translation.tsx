@@ -209,10 +209,8 @@ export function Translation({
   const { play, stop, prefetch } = useAudio();
 
   // Sentence mode 提示: the target vocabulary is stored in English while the
-  // prompt is Chinese, so pressing 提示 looks each target word up once to get
-  // its Chinese gloss, then highlights the matching words in the sentence.
-  // Fetching happens on demand (not on mount) because most learners never
-  // press 提示 and each lookup can hit the dictionary or an AI provider.
+  // prompt is Chinese, so pressing 提示 gets all Chinese dictionary glosses
+  // in one local lookup, then highlights matching words in the sentence.
   useEffect(() => {
     if (!sentenceMode || !showHints) return;
     if (hintGlosses !== null || targetWords.length === 0) return;
@@ -220,28 +218,14 @@ export function Translation({
     setHintLoading(true);
     (async () => {
       try {
-        const results = await Promise.all(
-          targetWords.map(async (word) => {
-            try {
-              const res = await fetch(
-                `/api/word/lookup?word=${encodeURIComponent(word)}&language=en`,
-              );
-              if (!res.ok) return { word, gloss: "" };
-              const json = (await res.json()) as {
-                translation?: string;
-                definitionZh?: string | null;
-              };
-              // Prefer the Chinese definition; fall back to `translation`,
-              // which for an English word is the Chinese gloss in this app.
-              const gloss = (json.definitionZh || json.translation || "").trim();
-              return { word, gloss };
-            } catch {
-              return { word, gloss: "" };
-            }
-          }),
-        );
-        if (!cancelled) setHintGlosses(results.filter((r) => r.gloss));
-      } catch {
+        const params = new URLSearchParams();
+        for (const word of targetWords) params.append("word", word);
+        const res = await fetch(`/api/translation-hints?${params.toString()}`);
+        if (!res.ok) throw new Error(`Dictionary hint lookup failed (${res.status})`);
+        const json = (await res.json()) as { glosses?: HintGloss[] };
+        if (!cancelled) setHintGlosses(json.glosses ?? []);
+      } catch (error) {
+        console.error("Failed to load dictionary translation hints", error);
         if (!cancelled) setHintGlosses([]);
       } finally {
         if (!cancelled) setHintLoading(false);
@@ -268,7 +252,7 @@ export function Translation({
     }
 
     let cancelled = false;
-    setSentenceHighlights(buildHighlightedRuns(exercise.sentence, []));
+    setSentenceHighlights(buildHighlightedRuns(exercise.sentence, spans));
     setHintLoading(true);
     (async () => {
       try {

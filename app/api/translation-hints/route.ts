@@ -2,7 +2,9 @@ import { generateObject } from "ai";
 import { NextRequest, NextResponse } from "next/server";
 import { z } from "zod";
 import { getModel } from "@/lib/ai/models";
+import { getBundledWords } from "@/lib/words";
 
+const wordsSchema = z.array(z.string().min(1).max(120)).min(1).max(40);
 const requestSchema = z.object({
   sentence: z.string().min(1).max(500),
   answer: z.string().min(1).max(2000),
@@ -17,6 +19,23 @@ const responseSchema = z.object({
     }),
   ),
 });
+
+export async function GET(request: NextRequest) {
+  const parsed = wordsSchema.safeParse(request.nextUrl.searchParams.getAll("word"));
+  if (!parsed.success) {
+    return NextResponse.json({ error: "Invalid translation hint words" }, { status: 400 });
+  }
+
+  const words = await getBundledWords("en");
+  const dictionary = new Map(
+    words.map((entry) => [entry.word.toLowerCase(), entry.definition_zh ?? ""]),
+  );
+  const glosses = parsed.data.flatMap((word) => {
+    const gloss = dictionary.get(word.toLowerCase())?.trim();
+    return gloss ? [{ word, gloss }] : [];
+  });
+  return NextResponse.json({ glosses });
+}
 
 export async function POST(request: NextRequest) {
   let body: unknown;
