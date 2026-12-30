@@ -20,6 +20,8 @@ import { detectTextLanguage } from "@/lib/language-detector";
 import {
   buildHighlightedRuns,
   findKeywordSpans,
+  mergeKeywordSpans,
+  needsContextualHints,
   type HighlightedRun,
   type HintGloss,
 } from "@/lib/keyword-hints";
@@ -260,7 +262,7 @@ export function Translation({
     }
     if (!hintGlosses) return;
     const spans = findKeywordSpans(exercise.sentence, hintGlosses);
-    if (spans.length > 0 || targetWords.length === 0) {
+    if (!needsContextualHints(spans, targetWords.length)) {
       setSentenceHighlights(buildHighlightedRuns(exercise.sentence, spans));
       return;
     }
@@ -291,7 +293,12 @@ export function Translation({
           gloss: phrase,
         }));
         const contextualSpans = findKeywordSpans(exercise.sentence, contextualGlosses);
-        setSentenceHighlights(buildHighlightedRuns(exercise.sentence, contextualSpans));
+        setSentenceHighlights(
+          buildHighlightedRuns(
+            exercise.sentence,
+            mergeKeywordSpans(spans, contextualSpans),
+          ),
+        );
       } catch (error) {
         if (!cancelled) {
           console.error("Failed to load contextual translation hints", error);

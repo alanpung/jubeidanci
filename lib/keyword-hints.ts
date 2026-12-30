@@ -127,6 +127,30 @@ export function findKeywordSpans(sentence: string, glosses: HintGloss[]): Array<
   return spans;
 }
 
+/** Combine dictionary and contextual matches without producing overlapping runs. */
+export function mergeKeywordSpans(
+  ...groups: Array<Array<[number, number]>>
+): Array<[number, number]> {
+  const sorted = groups.flat().sort((a, b) => a[0] - b[0] || a[1] - b[1]);
+  const merged: Array<[number, number]> = [];
+  for (const [start, end] of sorted) {
+    const previous = merged[merged.length - 1];
+    if (previous && start < previous[1]) {
+      previous[1] = Math.max(previous[1], end);
+    } else {
+      merged.push([start, end]);
+    }
+  }
+  return merged;
+}
+
+export function needsContextualHints(
+  spans: Array<[number, number]>,
+  targetWordCount: number,
+): boolean {
+  return spans.length < targetWordCount;
+}
+
 /** Turn spans into render-ready runs (alternating plain / highlighted text). */
 export function buildHighlightedRuns(
   sentence: string,

@@ -3,6 +3,8 @@ import {
   buildGlossFragments,
   buildHighlightedRuns,
   findKeywordSpans,
+  mergeKeywordSpans,
+  needsContextualHints,
   type HintGloss,
 } from "./keyword-hints";
 
@@ -60,6 +62,19 @@ describe("findKeywordSpans", () => {
     expect(
       findKeywordSpans("完全无关的句子。", [{ word: "x", gloss: "三角测量" }]),
     ).toEqual([]);
+  });
+
+  test("combines dictionary matches with contextual matches", () => {
+    expect(mergeKeywordSpans([[10, 12], [0, 2]], [[1, 4], [6, 8]])).toEqual([
+      [0, 4],
+      [6, 8],
+      [10, 12],
+    ]);
+  });
+
+  test("requests contextual matches when dictionary coverage is partial", () => {
+    expect(needsContextualHints([[0, 2], [4, 6]], 9)).toBe(true);
+    expect(needsContextualHints([[0, 2], [4, 6]], 2)).toBe(false);
   });
 });
 
