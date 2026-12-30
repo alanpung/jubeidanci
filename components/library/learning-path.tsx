@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { useSearchParams } from "next/navigation";
+import { useRouter, useSearchParams } from "next/navigation";
 import type { Course } from "@/lib/content/types";
 import { UnitCard } from "@/components/learning-path/unit-card";
 import {
@@ -21,6 +21,10 @@ interface LearningPathProps {
   userId?: string;
   /** Site owner — may edit public content other owners cannot touch. */
   isAdmin?: boolean;
+  /** Type page ancestor, e.g. "Translation". */
+  libraryCategory?: string;
+  /** Selected unit when this path is rendered at a unit URL. */
+  initialSelectedUnitId?: string | null;
 }
 
 function isLessonCompleted(
@@ -50,10 +54,13 @@ export function LearningPath({
   completions,
   userId,
   isAdmin = false,
+  libraryCategory,
+  initialSelectedUnitId,
 }: LearningPathProps) {
+  const router = useRouter();
   const searchParams = useSearchParams();
   const [selectedUnitId, setSelectedUnitId] = useState<string | null>(
-    searchParams.get("unit")
+    initialSelectedUnitId ?? searchParams.get("unit")
   );
 
   // Owner-only editing. A public course is locked for everyone but the site
@@ -67,9 +74,17 @@ export function LearningPath({
   // Directory bar that stays put as you flip between the unit list, a unit and
   // a lesson: Library / <course> / Unit n / Lesson n. Clicking the course name
   // goes back to the full unit list.
+  const courseBasePath = libraryCategory
+    ? `/library/${encodeURIComponent(libraryCategory)}/${encodeURIComponent(course.id)}`
+    : null;
   const crumbBase = [
     { label: "Library", href: "/library" },
-    { label: course.title, onClick: () => setSelectedUnitId(null) },
+    ...(libraryCategory
+      ? [{ label: libraryCategory, href: `/library/${encodeURIComponent(libraryCategory)}` }]
+      : []),
+    courseBasePath
+      ? { label: course.title, href: courseBasePath }
+      : { label: course.title, onClick: () => setSelectedUnitId(null) },
   ];
 
   // Unit selector view
@@ -128,7 +143,13 @@ export function LearningPath({
               completedLessons={completedLessons}
               srsWordCount={unit.srsWordCount}
               language={course.targetLanguage}
-              onClick={() => setSelectedUnitId(unit.id)}
+              onClick={() => {
+                if (courseBasePath) {
+                  router.push(`${courseBasePath}/${encodeURIComponent(`Unit ${unitIndex + 1}`)}`);
+                } else {
+                  setSelectedUnitId(unit.id);
+                }
+              }}
               action={canManageUnit ? <UnitOwnerControls unitId={unit.id} /> : undefined}
             />
           );
@@ -201,7 +222,9 @@ export function LearningPath({
                 : isCurrent || !isLocked
                   ? "current"
                   : "locked",
-              href: `/lesson/${course.id}/${unit.id}/${lessonIndex}`,
+              href: courseBasePath
+                ? `${courseBasePath}/${encodeURIComponent(`Unit ${unitIndex + 1}`)}/${encodeURIComponent(`Lesson ${lessonIndex + 1}`)}`
+                : `/lesson/${course.id}/${unit.id}/${lessonIndex}`,
               title: lesson.title,
             };
           })}

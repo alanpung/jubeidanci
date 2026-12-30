@@ -10,7 +10,10 @@ import { removeCourseFromLibrary } from "@/lib/actions/library";
 import { CreateCourseForm } from "@/components/library/create-course-form";
 import { CourseManager } from "@/components/library/course-manager";
 import { CopyLinkButton } from "@/components/ui/copy-link-button";
-import { CourseLevelIcon } from "@/components/library/course-level-icon";
+import {
+  CourseLevelIcon,
+  resolveCourseQuestionType,
+} from "@/components/library/course-level-icon";
 import { DeckShelf, DeckStack, groupByLevel } from "@/components/library/library-deck";
 import { X } from "lucide-react";
 
@@ -23,6 +26,11 @@ interface MyCoursesProps {
     course: CourseManagementInfo;
     availableUnits: AvailableUnitForCourse[];
   } | null;
+}
+
+function getCourseLibraryPath(course: { id: string; title: string }): string {
+  const category = resolveCourseQuestionType(course.title, course.id)?.label ?? "Other";
+  return `/library/${encodeURIComponent(category)}/${encodeURIComponent(course.id)}`;
 }
 
 export function MyCourses({ courses, isAdmin }: MyCoursesProps) {
@@ -218,7 +226,7 @@ function OwnedCourseCard({
 
   return (
     <div className="relative min-w-0 overflow-hidden rounded-xl border-2 border-lingo-border bg-white shadow-[0_2px_0_0] shadow-lingo-border hover:border-lingo-blue transition-all">
-      <Link href={`/library/${course.id}`} className="block">
+      <Link href={getCourseLibraryPath(course)} className="block">
         <div className="flex min-w-0 items-center gap-3 p-4">
           <CourseLevelIcon
             level={course.level}
@@ -232,7 +240,7 @@ function OwnedCourseCard({
             <div className="flex items-center justify-between gap-2 mb-1">
               <div className="flex items-center gap-1.5 flex-wrap min-w-0">
                 {isPublic && (
-                  <CopyLinkButton path={`/library/${course.id}`} size="xs" />
+                  <CopyLinkButton path={getCourseLibraryPath(course)} size="xs" />
                 )}
                 {course.isOwner ? (
                   <span
@@ -405,7 +413,7 @@ function OwnedCourseCard({
               href={
                 course.firstUnitId
                   ? `/library/edit-course/${course.id}`
-                  : `/library/${course.id}`
+                  : getCourseLibraryPath(course)
               }
               className="inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-bold text-lingo-blue hover:bg-lingo-blue/10 transition-colors"
             >

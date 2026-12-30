@@ -35,6 +35,10 @@ interface LessonViewProps {
   targetLanguage: string;
   /** Course name for the breadcrumb; omitted for standalone units. */
   courseTitle?: string | null;
+  /** Type page in the nested library path, e.g. "Translation". */
+  libraryCategory?: string;
+  /** 1-based position of this unit in the course. */
+  unitNumber?: number;
   /** CEFR level (e.g. "C1") — C1/C2 switch translation to sentence mode. */
   level?: string | null;
 }
@@ -50,6 +54,8 @@ export function LessonView({
   unitTitle,
   targetLanguage,
   courseTitle,
+  libraryCategory,
+  unitNumber,
   level,
 }: LessonViewProps) {
   const router = useRouter();
@@ -61,16 +67,25 @@ export function LessonView({
     perfectScore: boolean;
   } | null>(null);
 
+  const nestedCourseHref =
+    libraryCategory && courseId
+      ? `/library/${encodeURIComponent(libraryCategory)}/${encodeURIComponent(courseId)}`
+      : null;
+  const resolvedUnitNumber =
+    unitNumber ??
+    Number(unitTitle.match(/unit\s*(\d+)/i)?.[1] ?? 1);
+  const nestedUnitHref = nestedCourseHref
+    ? `${nestedCourseHref}/${encodeURIComponent(`Unit ${resolvedUnitNumber}`)}`
+    : null;
+
   const [backUrl, setBackUrl] = useState<string>(() => {
+    if (nestedUnitHref) return nestedUnitHref;
     if (courseId) return `/library/${courseId}?unit=${unitId}`;
     return `/unit/${unitId}`;
   });
 
-  // Authored unit titles normally start with their own label ("Unit 3: Food
-  // & Dining"), so reuse it instead of inventing a second "Unit N:".
-  const unitLabel = /unit\s*\d+/i.test(unitTitle)
-    ? (unitTitle.match(/unit\s*\d+/i)?.[0] ?? "Unit").replace(/\s+/g, " ")
-    : "Unit";
+  // Use the unit's course position as the stable breadcrumb label.
+  const unitLabel = `Unit ${resolvedUnitNumber}`;
 
   const lessonLabel = `Lesson ${lessonIndex + 1}`;
 
@@ -84,15 +99,21 @@ export function LessonView({
   // no separate back button is needed anywhere.
   const crumbs = [
     { label: "Library", href: "/library" },
+    ...(libraryCategory
+      ? [{
+          label: libraryCategory,
+          href: `/library/${encodeURIComponent(libraryCategory)}`,
+        }]
+      : []),
     ...(courseId
       ? [
           {
             // Back to the course's unit list, not the current unit — the crumb
             // after it already points at the unit itself.
             label: courseTitle ?? "Course",
-            href: `/library/${courseId}`,
+            href: nestedCourseHref ?? `/library/${courseId}`,
           },
-          { label: unitLabel, href: backUrl },
+          { label: unitLabel, href: nestedUnitHref ?? backUrl },
         ]
       : [{ label: unitLabel, href: `/unit/${unitId}` }]),
     { label: lessonLabel },
@@ -102,9 +123,11 @@ export function LessonView({
   const nextIndex = lessonIndex + 1;
   const hasNextLesson =
     typeof totalLessons === "number" && nextIndex < totalLessons;
-  const nextUrl = courseId
-    ? `/lesson/${courseId}/${unitId}/${nextIndex}`
-    : `/unit/${unitId}/lesson/${nextIndex}`;
+  const nextUrl = nestedUnitHref
+    ? `${nestedUnitHref}/${encodeURIComponent(`Lesson ${nextIndex + 1}`)}`
+    : courseId
+      ? `/lesson/${courseId}/${unitId}/${nextIndex}`
+      : `/unit/${unitId}/lesson/${nextIndex}`;
 
   // Warm the next lesson so the button is instant.
   useEffect(() => {
@@ -112,22 +135,24 @@ export function LessonView({
   }, [hasNextLesson, nextUrl, router]);
 
   useEffect(() => {
-    if (typeof window !== "undefined" && courseId) {
+    if (typeof window !== "undefined" && courseId && !libraryCategory) {
       if (document.referrer.includes("/units/")) {
         setBackUrl(`/units/${courseId}?unit=${unitId}`);
       }
     }
-  }, [courseId, unitId]);
+  }, [courseId, unitId, libraryCategory]);
 
   // Pre-fetch return URLs immediately so navigation on completion is instant
   useEffect(() => {
-    if (courseId) {
+    if (nestedUnitHref) {
+      router.prefetch(nestedUnitHref);
+    } else if (courseId) {
       router.prefetch(`/units/${courseId}?unit=${unitId}`);
       router.prefetch(`/library/${courseId}?unit=${unitId}`);
     } else {
       router.prefetch(`/unit/${unitId}`);
     }
-  }, [courseId, unitId, router]);
+  }, [courseId, unitId, nestedUnitHref, router]);
 
   const {
     currentIndex,

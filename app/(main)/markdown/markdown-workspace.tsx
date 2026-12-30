@@ -240,7 +240,9 @@ export function MarkdownWorkspace() {
           </span>
           {selected && (
             <Link
-              href={`/library/${selected.id}`}
+              href={`/library/${
+                QUESTION_TYPE_LEGEND.find((type) => type.id === selected.questionTypeId)?.label ?? "Other"
+              }/${selected.id}`}
               className="ml-auto rounded-lg border-2 border-lingo-border bg-white px-3 py-1 font-bold text-lingo-text transition-colors hover:border-lingo-blue hover:bg-lingo-blue/5"
             >
               View course →

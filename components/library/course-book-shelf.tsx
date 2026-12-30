@@ -116,6 +116,9 @@ export function CourseBookShelf({
     u.visibility === "public" ||
     (u.createdBy != null && vipOwnerIds.includes(u.createdBy));
 
+  const typeLabelOf = (c: CourseListItem) =>
+    resolveCourseQuestionType(c.title, c.id)?.label ?? "Other";
+
   // The owner's own deletions leave the folder right away; everyone else only
   // ever sees what is still in the catalog.
   const visibleCourses = courses.filter((c) => !removedCourseIds.has(c.id));
@@ -133,7 +136,7 @@ export function CourseBookShelf({
     isOwner: !!c.isOwner || isAdmin,
     canOpen: canOpenCourse(c),
     visibility: c.visibility ?? null,
-    href: `/library/${c.id}`,
+    href: `/library/${encodeURIComponent(typeLabelOf(c))}/${encodeURIComponent(c.id)}`,
     onDeleteForever: () => destroyCourse(c),
   }));
 
@@ -152,9 +155,6 @@ export function CourseBookShelf({
     href: `/unit/${u.id}`,
     onDeleteForever: () => destroyUnit(u.id, u.title),
   }));
-
-  const typeLabelOf = (c: CourseListItem) =>
-    resolveCourseQuestionType(c.title, c.id)?.label ?? "Other";
 
   // The window deliberately lists *every* entry of this folder. In "By Type"
   // mode, the Grammar folder also gathers standalone (course-less) units —

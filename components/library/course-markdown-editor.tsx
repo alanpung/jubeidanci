@@ -5,6 +5,7 @@ import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { updateUnitMarkdown } from "@/lib/actions/units";
 import { getLessonLineRanges, lessonIndexAtChar } from "@/lib/content/lesson-lines";
+import { resolveCourseQuestionType } from "@/components/library/course-level-icon";
 
 interface UnitEntry {
   id: string;
@@ -37,6 +38,10 @@ export function CourseMarkdownEditor({
   levelColor,
   levelLabel,
 }: CourseMarkdownEditorProps) {
+  const courseCategory =
+    resolveCourseQuestionType(courseTitle, courseId)?.label ?? "Other";
+  const courseLibraryPath =
+    `/library/${encodeURIComponent(courseCategory)}/${encodeURIComponent(courseId)}`;
   const [activeUnitId, setActiveUnitId] = useState(units[0]?.id ?? "");
   const activeUnit = units.find((u) => u.id === activeUnitId) ?? units[0];
 
@@ -107,7 +112,7 @@ export function CourseMarkdownEditor({
         <div className="flex items-center gap-3 min-w-0">
           {!hideBackLink && (
             <Link
-              href={`/library/${courseId}`}
+              href={courseLibraryPath}
               className="shrink-0 text-sm font-bold text-lingo-text-light hover:text-lingo-text transition-colors"
             >
               &larr; Back
@@ -222,7 +227,7 @@ export function CourseMarkdownEditor({
             Save Unit
           </Button>
           {!hideBackLink && (
-            <Link href={`/library/${courseId}`}>
+            <Link href={courseLibraryPath}>
               <Button variant="outline" disabled={saving}>
                 Done
               </Button>

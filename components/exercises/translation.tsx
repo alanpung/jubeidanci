@@ -17,14 +17,6 @@ import {
 import { ExerciseShell } from "./exercise-shell";
 import { HoverableText } from "@/components/word/hoverable-text";
 import { detectTextLanguage } from "@/lib/language-detector";
-import {
-  buildHighlightedRuns,
-  findKeywordSpans,
-  mergeKeywordSpans,
-  needsContextualHints,
-  type HighlightedRun,
-  type HintGloss,
-} from "@/lib/keyword-hints";
 import { BUILTIN_WORD_DICT } from "./translation-word-dict";
 import {
   POS_BADGE_STYLES,
@@ -136,20 +128,8 @@ export function Translation({
   }, [exercise.srsWords]);
   const [analysis, setAnalysis] = useState<SentenceAnalysisData | null>(null);
   const [submitted, setSubmitted] = useState(false);
-  // Pre-submit hint toggle: reveals the Chinese gloss under every word box so
-  // the learner can check a word's meaning while still typing the answer.
-  // In sentence mode (C1/C2) the same button highlights the Chinese keywords
-  // in the prompt instead — see `sentenceHighlights` below.
+  // Pre-submit hint toggle for per-word boxes (A1–B2).
   const [showHints, setShowHints] = useState(false);
-  // Sentence mode: Chinese glosses for the target vocabulary, fetched lazily
-  // the first time the learner presses 提示. Keyed by the target word so the
-  // list stays stable while the request is in flight.
-  const [hintGlosses, setHintGlosses] = useState<HintGloss[] | null>(null);
-  // Sentence mode: the sentence split into plain / highlighted runs.
-  const [sentenceHighlights, setSentenceHighlights] = useState<HighlightedRun[] | null>(null);
-  // Sentence mode: true while the target-word glosses are being looked up,
-  // so the button can show a spinner instead of appearing to do nothing.
-  const [hintLoading, setHintLoading] = useState(false);
   // One entry per answer word; the user fills in each box.
   const [userInputs, setUserInputs] = useState<string[]>([]);
   // Sentence mode (C1/C2): the whole translation typed in one box.
@@ -178,10 +158,6 @@ export function Translation({
     );
     setSentenceInput("");
     setMarking(null);
-    // A new exercise has new target words, so the cached glosses (and the
-    // spans derived from them) no longer apply.
-    setHintGlosses(null);
-    setSentenceHighlights(null);
   }, [exercise.sentence, exercise.answer]);
 
   useEffect(() => {
@@ -207,103 +183,6 @@ export function Translation({
 
   const { status } = useExercise();
   const { play, stop, prefetch } = useAudio();
-
-  // Sentence mode 提示: the target vocabulary is stored in English while the
-  // prompt is Chinese, so pressing 提示 gets all Chinese dictionary glosses
-  // in one local lookup, then highlights matching words in the sentence.
-  useEffect(() => {
-    if (!sentenceMode || !showHints) return;
-    if (hintGlosses !== null || targetWords.length === 0) return;
-    let cancelled = false;
-    setHintLoading(true);
-    (async () => {
-      try {
-        const params = new URLSearchParams();
-        for (const word of targetWords) params.append("word", word);
-        const res = await fetch(`/api/translation-hints?${params.toString()}`);
-        if (!res.ok) throw new Error(`Dictionary hint lookup failed (${res.status})`);
-        const json = (await res.json()) as { glosses?: HintGloss[] };
-        if (!cancelled) setHintGlosses(json.glosses ?? []);
-      } catch (error) {
-        console.error("Failed to load dictionary translation hints", error);
-        if (!cancelled) setHintGlosses([]);
-      } finally {
-        if (!cancelled) setHintLoading(false);
-      }
-    })();
-    return () => {
-      cancelled = true;
-    };
-  }, [sentenceMode, showHints, hintGlosses, targetWords]);
-
-  // Recompute the highlighted runs whenever the sentence, the glosses or the
-  // toggle change. Kept as derived state rather than a render-time split so
-  // the plain sentence path stays a single cheap `<HoverableText>`.
-  useEffect(() => {
-    if (!sentenceMode || !showHints) {
-      setSentenceHighlights(null);
-      return;
-    }
-    if (!hintGlosses) return;
-    const spans = findKeywordSpans(exercise.sentence, hintGlosses);
-    if (!needsContextualHints(spans, targetWords.length)) {
-      setSentenceHighlights(buildHighlightedRuns(exercise.sentence, spans));
-      return;
-    }
-
-    let cancelled = false;
-    setSentenceHighlights(buildHighlightedRuns(exercise.sentence, spans));
-    setHintLoading(true);
-    (async () => {
-      try {
-        const res = await fetch("/api/translation-hints", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            sentence: exercise.sentence,
-            answer: exercise.answer,
-            targetWords,
-          }),
-        });
-        if (!res.ok) {
-          throw new Error(`Contextual hint lookup failed (${res.status})`);
-        }
-        const json = (await res.json()) as {
-          matches?: Array<{ word: string; phrase: string }>;
-        };
-        if (cancelled) return;
-        const contextualGlosses = (json.matches ?? []).map(({ word, phrase }) => ({
-          word,
-          gloss: phrase,
-        }));
-        const contextualSpans = findKeywordSpans(exercise.sentence, contextualGlosses);
-        setSentenceHighlights(
-          buildHighlightedRuns(
-            exercise.sentence,
-            mergeKeywordSpans(spans, contextualSpans),
-          ),
-        );
-      } catch (error) {
-        if (!cancelled) {
-          console.error("Failed to load contextual translation hints", error);
-          setSentenceHighlights(buildHighlightedRuns(exercise.sentence, spans));
-        }
-      } finally {
-        if (!cancelled) setHintLoading(false);
-      }
-    })();
-
-    return () => {
-      cancelled = true;
-    };
-  }, [
-    sentenceMode,
-    showHints,
-    hintGlosses,
-    exercise.sentence,
-    exercise.answer,
-    targetWords,
-  ]);
 
   const sentenceLang = useMemo(
     () => detectTextLanguage(exercise.sentence, { targetLanguage: language }),
@@ -586,31 +465,7 @@ export function Translation({
                 : "text-2xl sm:text-3xl md:text-4xl"
             }`}
           >
-            {sentenceMode && showHints && sentenceHighlights ? (
-              sentenceHighlights.map((run, i) =>
-                run.hit ? (
-                  <mark
-                    key={i}
-                    className="rounded-md bg-amber-200/80 px-0.5 text-amber-950 underline decoration-amber-500/60 decoration-2 underline-offset-4"
-                  >
-                    <HoverableText
-                      text={run.text}
-                      language={sentenceLang}
-                      as="span"
-                    />
-                  </mark>
-                ) : (
-                  <HoverableText
-                    key={i}
-                    text={run.text}
-                    language={sentenceLang}
-                    as="span"
-                  />
-                ),
-              )
-            ) : (
-              <HoverableText text={exercise.sentence} language={sentenceLang} />
-            )}
+            <HoverableText text={exercise.sentence} language={sentenceLang} />
           </h1>
         </div>
 
@@ -656,30 +511,26 @@ export function Translation({
               <Volume2 className="h-4 w-4" />
               English
             </button>
-            {/* Hint toggle. In A1–B2 it reveals the Chinese gloss under every
-                word box; in sentence mode (C1/C2) there are no boxes, so it
-                highlights the Chinese keywords in the prompt instead. */}
-            <button
-              type="button"
-              onClick={(e) => {
-                e.stopPropagation();
-                setShowHints((v) => !v);
-              }}
-              aria-pressed={showHints}
-              aria-label={showHints ? "隐藏提示" : "显示提示"}
-              title={showHints ? "隐藏提示" : "显示提示"}
-              className={`inline-flex h-10 items-center gap-1.5 rounded-full px-3.5 text-xs font-bold shadow-sm border-b-2 transition-all active:border-b-0 active:mt-0.5 ${
-                showHints
-                  ? "bg-amber-400 text-amber-900 border-amber-500 hover:bg-amber-400/90"
-                  : "bg-white text-amber-500 border-2 border-amber-300 hover:bg-amber-50"
-              }`}
-            >
-              <Lightbulb
-                className={`h-4 w-4 ${hintLoading ? "animate-pulse" : ""}`}
-                fill={showHints ? "currentColor" : "none"}
-              />
-              提示
-            </button>
+            {!sentenceMode && (
+              <button
+                type="button"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  setShowHints((v) => !v);
+                }}
+                aria-pressed={showHints}
+                aria-label={showHints ? "隐藏提示" : "显示提示"}
+                title={showHints ? "隐藏提示" : "显示提示"}
+                className={`inline-flex h-10 items-center gap-1.5 rounded-full px-3.5 text-xs font-bold shadow-sm border-b-2 transition-all active:border-b-0 active:mt-0.5 ${
+                  showHints
+                    ? "bg-amber-400 text-amber-900 border-amber-500 hover:bg-amber-400/90"
+                    : "bg-white text-amber-500 border-2 border-amber-300 hover:bg-amber-50"
+                }`}
+              >
+                <Lightbulb className="h-4 w-4" fill={showHints ? "currentColor" : "none"} />
+                提示
+              </button>
+            )}
           </div>
 
           <button

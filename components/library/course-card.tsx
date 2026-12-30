@@ -2,7 +2,11 @@ import Link from "next/link";
 import type { CourseListItem } from "@/lib/content/types";
 import { getLanguageName } from "@/lib/languages";
 import { CourseLibraryButton } from "@/components/course/course-library-button";
-import { CourseLevelIcon, getCourseLevelStyle } from "@/components/library/course-level-icon";
+import {
+  CourseLevelIcon,
+  getCourseLevelStyle,
+  resolveCourseQuestionType,
+} from "@/components/library/course-level-icon";
 
 interface CourseCardProps {
   course: CourseListItem;
@@ -10,10 +14,11 @@ interface CourseCardProps {
 
 export function CourseCard({ course }: CourseCardProps) {
   const levelStyle = getCourseLevelStyle(course.level);
+  const category = resolveCourseQuestionType(course.title, course.id)?.label ?? "Other";
 
   return (
     <Link
-      href={`/library/${course.id}`}
+      href={`/library/${encodeURIComponent(category)}/${encodeURIComponent(course.id)}`}
       className="block rounded-2xl border-2 border-lingo-border bg-lingo-card p-5 transition-transform hover:scale-[1.02] active:scale-[0.98]"
     >
       <div className="flex items-start justify-between gap-3">
