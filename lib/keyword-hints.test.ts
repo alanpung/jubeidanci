@@ -34,6 +34,19 @@ describe("findKeywordSpans", () => {
     expect(spans).toEqual([[5, 10]]);
   });
 
+  test("keeps an exact target gloss even when it is a common Chinese word", () => {
+    const sentence = "这篇论文的核心论点建立在对现有文献批判性重构的基础之上，而非简单的综述。";
+    const spans = findKeywordSpans(sentence, [
+      { word: "existing", gloss: "a. 存在的, 目前的, 现存的, 现有的" },
+      { word: "simple", gloss: "a. 简单的, 普通的, 朴素的" },
+    ]);
+
+    expect(spans.map(([start, end]) => sentence.slice(start, end))).toEqual([
+      "现有",
+      "简单的",
+    ]);
+  });
+
   test("merges overlapping candidates instead of double-highlighting", () => {
     const spans = findKeywordSpans("三角测量法很有效。", [
       { word: "a", gloss: "三角测量法" },
