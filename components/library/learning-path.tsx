@@ -11,6 +11,7 @@ import {
 import { getUnitColor } from "@/lib/colors";
 import { Breadcrumb } from "@/components/ui/breadcrumb";
 import { UnitOwnerControls } from "@/components/library/unit-owner-controls";
+import { getCategoryHref, getCourseHref } from "@/lib/library/category";
 
 interface LearningPathProps {
   course: Course;
@@ -75,12 +76,12 @@ export function LearningPath({
   // a lesson: Library / <course> / Unit n / Lesson n. Clicking the course name
   // goes back to the full unit list.
   const courseBasePath = libraryCategory
-    ? `/library/${encodeURIComponent(libraryCategory)}/${encodeURIComponent(course.id)}`
+    ? getCourseHref(course, libraryCategory)
     : null;
   const crumbBase = [
     { label: "Library", href: "/library" },
     ...(libraryCategory
-      ? [{ label: libraryCategory, href: `/library/${encodeURIComponent(libraryCategory)}` }]
+      ? [{ label: libraryCategory, href: getCategoryHref(libraryCategory) }]
       : []),
     courseBasePath
       ? { label: course.title, href: courseBasePath }

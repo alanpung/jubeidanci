@@ -4,7 +4,7 @@ import { getSession } from "@/lib/auth-server";
 import { isAdminEmail } from "@/lib/ai/models";
 import { getUserProgress } from "@/lib/actions/progress";
 import { getCourseWithContent } from "@/lib/db/queries/courses";
-import { resolveCourseQuestionType } from "@/components/library/course-level-icon";
+import { findCategoryLabel } from "@/lib/library/category";
 
 interface PageProps {
   params: Promise<{ category: string; courseId: string }>;
@@ -12,16 +12,11 @@ interface PageProps {
 
 export default async function LibraryCoursePage({ params }: PageProps) {
   const { category, courseId } = await params;
+  const categoryLabel = findCategoryLabel(category);
   const session = await getSession();
   const userId = session?.user?.id;
   const course = await getCourseWithContent(courseId, userId);
-  if (
-    !course ||
-    resolveCourseQuestionType(course.title, course.id)?.label.toLowerCase() !==
-      category.toLowerCase()
-  ) {
-    notFound();
-  }
+  if (!categoryLabel || !course) notFound();
 
   const progress = await getUserProgress(course.id);
   return (
@@ -32,7 +27,7 @@ export default async function LibraryCoursePage({ params }: PageProps) {
         completions={progress.completions}
         userId={userId}
         isAdmin={isAdminEmail(session?.user?.email)}
-        libraryCategory={category}
+        libraryCategory={categoryLabel}
       />
     </div>
   );

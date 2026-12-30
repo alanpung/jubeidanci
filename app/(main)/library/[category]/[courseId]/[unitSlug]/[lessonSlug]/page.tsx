@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import { getSession } from "@/lib/auth-server";
 import { getCourseWithContent } from "@/lib/db/queries/courses";
-import { resolveCourseQuestionType } from "@/components/library/course-level-icon";
+import { findCategoryLabel } from "@/lib/library/category";
 import { LessonView } from "@/app/(main)/lesson/[courseId]/[unitId]/[lessonIndex]/lesson-view";
 
 interface PageProps {
@@ -15,21 +15,25 @@ interface PageProps {
 
 export default async function LibraryLessonPage({ params }: PageProps) {
   const { category, courseId, unitSlug, lessonSlug } = await params;
-  const unitMatch = unitSlug.match(/^unit[-\s]?(\d+)$/i);
-  const lessonMatch = lessonSlug.match(/^lesson[-\s]?(\d+)$/i);
-  if (!unitMatch || !lessonMatch) notFound();
+  const categoryLabel = findCategoryLabel(category);
+  // Next can hand the raw, percent-encoded segment through (e.g. "Unit%201"),
+  // so decode before matching — "Unit 1" and "unit-1" must both resolve.
+  const decode = (segment: string) => {
+    try {
+      return decodeURIComponent(segment);
+    } catch {
+      return segment;
+    }
+  };
+  const unitMatch = decode(unitSlug).match(/^unit[-\s]?(\d+)$/i);
+  const lessonMatch = decode(lessonSlug).match(/^lesson[-\s]?(\d+)$/i);
+  if (!categoryLabel || !unitMatch || !lessonMatch) notFound();
 
   const unitNumber = Number(unitMatch[1]);
   const lessonIndex = Number(lessonMatch[1]) - 1;
   const session = await getSession();
   const course = await getCourseWithContent(courseId, session?.user?.id);
-  if (
-    !course ||
-    resolveCourseQuestionType(course.title, course.id)?.label.toLowerCase() !==
-      category.toLowerCase()
-  ) {
-    notFound();
-  }
+  if (!course) notFound();
 
   const unit = course.units[unitNumber - 1];
   const lesson = unit?.lessons[lessonIndex];
@@ -41,7 +45,7 @@ export default async function LibraryLessonPage({ params }: PageProps) {
       courseTitle={course.title}
       unitId={unit.id}
       unitNumber={unitNumber}
-      libraryCategory={category}
+      libraryCategory={categoryLabel}
       lessonIndex={lessonIndex}
       totalLessons={unit.lessons.length}
       nextLessonTitle={unit.lessons[lessonIndex + 1]?.title ?? null}

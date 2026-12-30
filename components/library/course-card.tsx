@@ -8,6 +8,8 @@ import {
   resolveCourseQuestionType,
 } from "@/components/library/course-level-icon";
 
+import { getCourseHref } from "@/lib/library/category";
+
 interface CourseCardProps {
   course: CourseListItem;
 }
@@ -18,7 +20,7 @@ export function CourseCard({ course }: CourseCardProps) {
 
   return (
     <Link
-      href={`/library/${encodeURIComponent(category)}/${encodeURIComponent(course.id)}`}
+      href={getCourseHref(course, category)}
       className="block rounded-2xl border-2 border-lingo-border bg-lingo-card p-5 transition-transform hover:scale-[1.02] active:scale-[0.98]"
     >
       <div className="flex items-start justify-between gap-3">

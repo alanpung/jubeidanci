@@ -1,198 +1,88 @@
 "use client";
 
-import type { ComponentType, ReactNode } from "react";
+import type { ComponentType } from "react";
+import Link from "next/link";
 import {
   CourseCover,
-  LEVEL_LABELS,
   QUESTION_TYPE_LEGEND,
   resolveCourseQuestionType,
 } from "@/components/library/course-level-icon";
 import { LIBRARY_TYPE_ORDER } from "@/lib/content/question-types";
+import { getCategoryHref } from "@/lib/library/category";
 
-/** One folder tile. A type folder carries a `typeId` (the exercise type that
- *  decides its colour + symbol); a level folder carries its CEFR code, which
- *  is both the key and the glyph drawn inside the cover. */
+/** One folder tile: a type folder carrying the exercise `typeId` that decides
+ *  its colour + symbol. */
 interface FolderItem {
   key: string;
   label: string;
-  typeId?: string;
-  Icon?: ComponentType<{ className?: string }>;
-  isType: boolean;
+  typeId: string;
+  Icon: ComponentType<{ className?: string }>;
 }
 
 /**
  * The "Library" section of /library.
  *
- * Students choose how to browse with the two-button toggle:
- *   - "By Type"   → eight exercise-type folders (Flashcards, Translation, …)  [DEFAULT]
- *   - "By Level"  → six CEFR folders (A1–C2)
+ * One folder per exercise type (Flashcards, Translation, …) — no "By Level"
+ * toggle any more. Tapping a folder is a real link: it goes straight to
+ * `/library/<type>`, which lists every course of that type. Picking a course
+ * there opens the course page; nothing is opened in a pop-up window.
  *
- * Tapping a folder does NOT navigate — it opens the browser window
- * (`TypeBrowserWindow` in course-book-shelf) listing every course of that
- * level/type, where a +/× toggle adds to / removes from My Books. Grammar is
- * just another type folder here — no special hard-wired folder.
+ * Grammar is just another type folder here — no special hard-wired folder
+ * (standalone units live on the Grammar page as well).
  */
-
-// The folder grid reads the SAME shared order the landing page teaches, so
-// the two surfaces can never drift apart. "Matching pairs" has no folder of
-// its own, so it is not part of the sequence.
-const FOLDER_ORDER = LIBRARY_TYPE_ORDER;
-
-const LEVEL_ORDER = ["A1", "A2", "B1", "B2", "C1", "C2"];
-
-export type GroupBy = "level" | "type";
-
-interface LibraryFoldersProps {
-  /** Current grouping mode. */
-  groupBy: GroupBy;
-  /** Switch grouping mode (resets the open folder). */
-  onGroupBy: (g: GroupBy) => void;
-  /** Label (level or type) of the open folder, if any. */
-  activeKey: string | null;
-  /** Open/close the folder with this key. */
-  onOpenKey: (key: string | null) => void;
-  /** The browser window, rendered inside the Library section. */
-  children?: ReactNode;
+export function LibraryFolders({
+  showTitle = true,
+  title = "Library",
+}: {
   /** Show the section heading. */
   showTitle?: boolean;
   /** Heading text. Defaults to "Library". */
   title?: string;
-  /** Large desktop viewport: the browser window drops BELOW the folder grid.
-   *  Small/mobile viewport: it overlays (replaces) the folders. Driven by the
-   *  actual viewport width, not by who is viewing. */
-  isLargeViewport?: boolean;
-}
-
-export function LibraryFolders({
-  groupBy,
-  onGroupBy,
-  activeKey,
-  onOpenKey,
-  children,
-  showTitle = true,
-  title = "Library",
-  isLargeViewport = false,
-}: LibraryFoldersProps) {
-  const typeFolders: FolderItem[] = FOLDER_ORDER.map((id) => {
+}) {
+  // The folder grid reads the SAME shared order the landing page teaches, so
+  // the two surfaces can never drift apart. "Matching pairs" has no folder of
+  // its own, so it is not part of the sequence.
+  const folders: FolderItem[] = LIBRARY_TYPE_ORDER.map((id) => {
     const found = QUESTION_TYPE_LEGEND.find((f) => f.id === id);
     const visual = resolveCourseQuestionType(undefined, undefined, id);
     const label = found?.label ?? visual?.label ?? id;
     const Icon = found?.Icon ?? visual?.Icon;
-    return { key: label, label, typeId: id, Icon, isType: true };
-  }).filter((f) => f.Icon);
+    return { key: id, label, typeId: id, Icon };
+  }).filter((f): f is FolderItem => Boolean(f.Icon));
 
-  const levelFolders: FolderItem[] = LEVEL_ORDER.map((lvl) => ({
-    key: lvl,
-    label: lvl,
-    isType: false,
-  }));
-
-  const folders = groupBy === "type" ? typeFolders : levelFolders;
-
-  // Every folder — CEFR level or exercise type — uses the *same* 2-up / 4-up
-  // grid as the course covers, so a folder tile is exactly as wide as the book
-  // cover you tap inside it. 6 levels pad to two rows of three on phones and
-  // one row of four + a pair on desktop; 9 types fill three tidy rows.
+  // Every folder uses the *same* 2-up / 4-up grid as the course covers, so a
+  // folder tile is exactly as wide as the book cover you tap inside it.
   const gridClass = "grid grid-cols-2 gap-2.5 min-[480px]:grid-cols-4";
 
   return (
     <section className={showTitle ? "mt-8" : "mt-2"}>
-      {/* The grouping toggle sits on the LEFT and the section title follows
-          it. When the title is hidden (owner) the toggle simply leads the
-          row. */}
-      <div className="mb-4 flex flex-wrap items-center gap-2">
-        {/* Two-button grouping toggle. Default = By Type. */}
-        <div className="flex shrink-0 rounded-xl border-2 border-lingo-border bg-white p-0.5 text-xs font-bold">
-          {(["level", "type"] as GroupBy[]).map((g) => {
-            const active = groupBy === g;
-            return (
-              <button
-                key={g}
-                type="button"
-                onClick={() => onGroupBy(g)}
-                aria-pressed={active}
-                className={`rounded-lg px-2.5 py-1 transition-colors ${
-                  active
-                    ? "bg-lingo-green text-white shadow-[0_2px_0_0] shadow-green-700"
-                    : "text-lingo-text-light hover:text-lingo-text"
-                }`}
-              >
-                {g === "level" ? "By Level" : "By Type"}
-              </button>
-            );
-          })}
-        </div>
+      {showTitle && (
+        <h2 className="mb-4 text-base font-bold text-lingo-text">{title}</h2>
+      )}
 
-        {showTitle && (
-          <h2 className="text-base font-bold text-lingo-text">{title}</h2>
-        )}
+      <div className={gridClass}>
+        {folders.map((f) => (
+          <Link
+            key={f.key}
+            href={getCategoryHref(f.label)}
+            aria-label={f.label}
+            title={f.label}
+            className="group flex flex-col items-center gap-1.5 transition-transform hover:-translate-y-0.5 active:translate-y-0"
+          >
+            {/* The cover IS the link — the whole tile is the colour, so there
+                is no white card and no white padding around it. The symbol
+                sits left, the name to its right, inside the cover. */}
+            <span className="block w-full transition-transform group-hover:scale-[1.04]">
+              <CourseCover
+                level={null}
+                questionType={f.typeId}
+                name={f.label}
+                showLevel={false}
+              />
+            </span>
+          </Link>
+        ))}
       </div>
-
-      {/* The folder grid — reused for both grouping modes and for the
-          owner's always-visible grid. Drawn as one block so it can be
-          swapped for the browser window below. */}
-      {(() => {
-        const folderGrid = (
-          <div className={gridClass}>
-            {folders.map((f) => {
-              const isActive = activeKey === f.key;
-              return (
-                <button
-                  key={f.key}
-                  type="button"
-                  onClick={() => onOpenKey(activeKey === f.key ? null : f.key)}
-                  aria-expanded={isActive}
-                  aria-label={f.label}
-                  className={`group flex flex-col items-center gap-1.5 transition-transform active:translate-y-0 ${
-                    isActive ? "" : "hover:-translate-y-0.5"
-                  }`}
-                >
-                  {/* The cover IS the button — the whole tile is the colour, so
-                      there is no white card and no white padding around it. The
-                      symbol sits left, the name to its right, inside the cover. */}
-                  <span
-                    className={`block w-full transition-transform ${
-                      isActive ? "scale-[1.04]" : "group-hover:scale-[1.04]"
-                    }`}
-                  >
-                    <CourseCover
-                      level={f.isType ? null : f.label}
-                      questionType={f.isType ? f.typeId : null}
-                      levelAsSymbol={!f.isType}
-                      name={f.isType ? f.label : LEVEL_LABELS[f.label]}
-                      showLevel={false}
-                      className={
-                        isActive
-                          ? "ring-2 ring-lingo-green ring-offset-2 ring-offset-lingo-bg"
-                          : ""
-                      }
-                    />
-                  </span>
-                </button>
-              );
-            })}
-
-          </div>
-        );
-
-        // Large desktop: the window drops BELOW the folders in normal flow, so
-        // the reader still sees which folder is open underneath it.
-        if (isLargeViewport) {
-          return (
-            <>
-              {folderGrid}
-              {activeKey && children ? (
-                <div className="mt-4">{children}</div>
-              ) : null}
-            </>
-          );
-        }
-
-        // Small / mobile viewport: opening a folder REPLACES the grid with the
-        // browser window — overlaying the folders. No overlay element, no inner
-        // scrollbar — the window grows into the page.
-        return activeKey ? <div>{children}</div> : folderGrid;
-      })()}
     </section>
   );
 }

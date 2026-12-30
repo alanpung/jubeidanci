@@ -5,7 +5,7 @@ import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { updateUnitMarkdown } from "@/lib/actions/units";
 import { getLessonLineRanges, lessonIndexAtChar } from "@/lib/content/lesson-lines";
-import { resolveCourseQuestionType } from "@/components/library/course-level-icon";
+import { getCourseHref } from "@/lib/library/category";
 
 interface UnitEntry {
   id: string;
@@ -38,10 +38,7 @@ export function CourseMarkdownEditor({
   levelColor,
   levelLabel,
 }: CourseMarkdownEditorProps) {
-  const courseCategory =
-    resolveCourseQuestionType(courseTitle, courseId)?.label ?? "Other";
-  const courseLibraryPath =
-    `/library/${encodeURIComponent(courseCategory)}/${encodeURIComponent(courseId)}`;
+  const courseLibraryPath = getCourseHref({ id: courseId, title: courseTitle });
   const [activeUnitId, setActiveUnitId] = useState(units[0]?.id ?? "");
   const activeUnit = units.find((u) => u.id === activeUnitId) ?? units[0];
 

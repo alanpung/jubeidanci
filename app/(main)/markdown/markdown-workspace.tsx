@@ -12,6 +12,7 @@ import {
   getCourseLevelStyle,
 } from "@/components/library/course-level-icon";
 import { CourseMarkdownEditor } from "@/components/library/course-markdown-editor";
+import { getCourseHref } from "@/lib/library/category";
 
 /** CEFR levels, in canonical order — the two filters are always these. */
 const LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"];
@@ -240,9 +241,10 @@ export function MarkdownWorkspace() {
           </span>
           {selected && (
             <Link
-              href={`/library/${
-                QUESTION_TYPE_LEGEND.find((type) => type.id === selected.questionTypeId)?.label ?? "Other"
-              }/${selected.id}`}
+              href={getCourseHref({
+                id: selected.id,
+                title: selected.title,
+              })}
               className="ml-auto rounded-lg border-2 border-lingo-border bg-white px-3 py-1 font-bold text-lingo-text transition-colors hover:border-lingo-blue hover:bg-lingo-blue/5"
             >
               View course →

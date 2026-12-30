@@ -20,6 +20,7 @@ import { FlashcardReview } from "@/components/exercises/flashcard-review";
 import { HoverableText } from "@/components/word/hoverable-text";
 import { LessonCompleteModal } from "@/components/gamification/lesson-complete-modal";
 import { completeLesson } from "@/lib/actions/lesson";
+import { getCategoryHref, getCourseHref } from "@/lib/library/category";
 
 interface LessonViewProps {
   courseId?: string | null;
@@ -69,8 +70,11 @@ export function LessonView({
 
   const nestedCourseHref =
     libraryCategory && courseId
-      ? `/library/${encodeURIComponent(libraryCategory)}/${encodeURIComponent(courseId)}`
+      ? getCourseHref({ id: courseId, title: courseTitle }, libraryCategory)
       : null;
+  const legacyCourseHref = courseId
+    ? getCourseHref({ id: courseId, title: courseTitle })
+    : null;
   const resolvedUnitNumber =
     unitNumber ??
     Number(unitTitle.match(/unit\s*(\d+)/i)?.[1] ?? 1);
@@ -78,8 +82,13 @@ export function LessonView({
     ? `${nestedCourseHref}/${encodeURIComponent(`Unit ${resolvedUnitNumber}`)}`
     : null;
 
+  const legacyUnitHref = legacyCourseHref
+    ? `${legacyCourseHref}/${encodeURIComponent(`Unit ${resolvedUnitNumber}`)}`
+    : null;
+
   const [backUrl, setBackUrl] = useState<string>(() => {
     if (nestedUnitHref) return nestedUnitHref;
+    if (legacyUnitHref) return legacyUnitHref;
     if (courseId) return `/library/${courseId}?unit=${unitId}`;
     return `/unit/${unitId}`;
   });
@@ -102,7 +111,7 @@ export function LessonView({
     ...(libraryCategory
       ? [{
           label: libraryCategory,
-          href: `/library/${encodeURIComponent(libraryCategory)}`,
+          href: getCategoryHref(libraryCategory),
         }]
       : []),
     ...(courseId
@@ -111,9 +120,9 @@ export function LessonView({
             // Back to the course's unit list, not the current unit — the crumb
             // after it already points at the unit itself.
             label: courseTitle ?? "Course",
-            href: nestedCourseHref ?? `/library/${courseId}`,
+            href: nestedCourseHref ?? legacyCourseHref ?? `/library/${courseId}`,
           },
-          { label: unitLabel, href: nestedUnitHref ?? backUrl },
+          { label: unitLabel, href: nestedUnitHref ?? legacyUnitHref ?? backUrl },
         ]
       : [{ label: unitLabel, href: `/unit/${unitId}` }]),
     { label: lessonLabel },
@@ -125,9 +134,11 @@ export function LessonView({
     typeof totalLessons === "number" && nextIndex < totalLessons;
   const nextUrl = nestedUnitHref
     ? `${nestedUnitHref}/${encodeURIComponent(`Lesson ${nextIndex + 1}`)}`
-    : courseId
-      ? `/lesson/${courseId}/${unitId}/${nextIndex}`
-      : `/unit/${unitId}/lesson/${nextIndex}`;
+    : legacyUnitHref
+      ? `${legacyUnitHref}/${encodeURIComponent(`Lesson ${nextIndex + 1}`)}`
+      : courseId
+        ? `/lesson/${courseId}/${unitId}/${nextIndex}`
+        : `/unit/${unitId}/lesson/${nextIndex}`;
 
   // Warm the next lesson so the button is instant.
   useEffect(() => {
@@ -146,13 +157,15 @@ export function LessonView({
   useEffect(() => {
     if (nestedUnitHref) {
       router.prefetch(nestedUnitHref);
+    } else if (legacyUnitHref) {
+      router.prefetch(legacyUnitHref);
     } else if (courseId) {
       router.prefetch(`/units/${courseId}?unit=${unitId}`);
       router.prefetch(`/library/${courseId}?unit=${unitId}`);
     } else {
       router.prefetch(`/unit/${unitId}`);
     }
-  }, [courseId, unitId, nestedUnitHref, router]);
+  }, [courseId, unitId, nestedUnitHref, legacyUnitHref, router]);
 
   const {
     currentIndex,

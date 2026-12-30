@@ -10,10 +10,8 @@ import { removeCourseFromLibrary } from "@/lib/actions/library";
 import { CreateCourseForm } from "@/components/library/create-course-form";
 import { CourseManager } from "@/components/library/course-manager";
 import { CopyLinkButton } from "@/components/ui/copy-link-button";
-import {
-  CourseLevelIcon,
-  resolveCourseQuestionType,
-} from "@/components/library/course-level-icon";
+import { CourseLevelIcon, resolveCourseQuestionType } from "@/components/library/course-level-icon";
+import { getCourseHref } from "@/lib/library/category";
 import { DeckShelf, DeckStack, groupByLevel } from "@/components/library/library-deck";
 import { X } from "lucide-react";
 
@@ -29,8 +27,7 @@ interface MyCoursesProps {
 }
 
 function getCourseLibraryPath(course: { id: string; title: string }): string {
-  const category = resolveCourseQuestionType(course.title, course.id)?.label ?? "Other";
-  return `/library/${encodeURIComponent(category)}/${encodeURIComponent(course.id)}`;
+  return getCourseHref(course);
 }
 
 export function MyCourses({ courses, isAdmin }: MyCoursesProps) {

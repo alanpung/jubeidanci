@@ -8,6 +8,7 @@ import { PublicUnitPath } from "./public-unit-path";
 import { Breadcrumb } from "@/components/ui/breadcrumb";
 import { getLanguageName } from "@/lib/languages";
 import { getSession } from "@/lib/auth-server";
+import { getCourseHref } from "@/lib/library/category";
 
 interface PageProps {
   params: Promise<{ unitId: string }>;
@@ -72,7 +73,7 @@ export default async function StandaloneUnitPage({ params }: PageProps) {
 
   // If unit belongs to a course, redirect there
   if (unit.courseId) {
-    redirect(`/library/${unit.courseId}?unit=${unitId}`);
+    redirect(`${getCourseHref({ id: unit.courseId })}?unit=${unitId}`);
   }
 
   // Access rule: a unit is reachable if it is public, owned by the viewer, or
