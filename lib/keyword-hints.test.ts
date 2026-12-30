@@ -1,0 +1,70 @@
+import { describe, expect, test } from "bun:test";
+import {
+  buildGlossFragments,
+  buildHighlightedRuns,
+  findKeywordSpans,
+  type HintGloss,
+} from "./keyword-hints";
+
+describe("buildGlossFragments", () => {
+  test("drops dictionary POS prefixes and 的/地 suffixes", () => {
+    const frags = buildGlossFragments([
+      { word: "triangulation", gloss: "n. 三角测量" },
+      { word: "empirical", gloss: "a. 经验的" },
+    ]);
+    expect(frags).toContain("三角测量");
+    expect(frags).toContain("经验");
+    expect(frags.some((f) => f.includes("n."))).toBe(false);
+  });
+
+  test("longest fragments come first", () => {
+    const frags = buildGlossFragments([
+      { word: "x", gloss: "三角测量法" },
+      { word: "y", gloss: "三角" },
+    ]);
+    expect(frags.indexOf("三角测量法")).toBeLessThan(frags.indexOf("三角"));
+  });
+});
+
+describe("findKeywordSpans", () => {
+  test("finds a keyword in the Chinese sentence", () => {
+    const spans = findKeywordSpans("该研究通过三角测量法整合了数据。", [
+      { word: "triangulation", gloss: "三角测量法" },
+    ]);
+    expect(spans).toEqual([[5, 10]]);
+  });
+
+  test("merges overlapping candidates instead of double-highlighting", () => {
+    const spans = findKeywordSpans("三角测量法很有效。", [
+      { word: "a", gloss: "三角测量法" },
+      { word: "b", gloss: "三角" },
+    ]);
+    // "三角测量法" wins; "三角" must not be highlighted a second time.
+    expect(spans).toEqual([[0, 5]]);
+  });
+
+  test("returns nothing when no gloss occurs", () => {
+    expect(
+      findKeywordSpans("完全无关的句子。", [{ word: "x", gloss: "三角测量" }]),
+    ).toEqual([]);
+  });
+});
+
+describe("buildHighlightedRuns", () => {
+  test("splits the sentence around the span", () => {
+    const sentence = "该研究通过三角测量法整合了数据。";
+    const runs = buildHighlightedRuns(sentence, [[5, 10]]);
+    expect(runs).toEqual([
+      { text: "该研究通过", hit: false },
+      { text: "三角测量法", hit: true },
+      { text: "整合了数据。", hit: false },
+    ]);
+    expect(runs.map((r) => r.text).join("")).toBe(sentence);
+  });
+
+  test("no spans yields one plain run", () => {
+    expect(buildHighlightedRuns("句子。", [])).toEqual([
+      { text: "句子。", hit: false },
+    ]);
+  });
+});

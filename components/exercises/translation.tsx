@@ -17,6 +17,12 @@ import {
 import { ExerciseShell } from "./exercise-shell";
 import { HoverableText } from "@/components/word/hoverable-text";
 import { detectTextLanguage } from "@/lib/language-detector";
+import {
+  buildHighlightedRuns,
+  findKeywordSpans,
+  type HighlightedRun,
+  type HintGloss,
+} from "@/lib/keyword-hints";
 import { BUILTIN_WORD_DICT } from "./translation-word-dict";
 import {
   POS_BADGE_STYLES,
@@ -130,7 +136,18 @@ export function Translation({
   const [submitted, setSubmitted] = useState(false);
   // Pre-submit hint toggle: reveals the Chinese gloss under every word box so
   // the learner can check a word's meaning while still typing the answer.
+  // In sentence mode (C1/C2) the same button highlights the Chinese keywords
+  // in the prompt instead — see `sentenceHighlights` below.
   const [showHints, setShowHints] = useState(false);
+  // Sentence mode: Chinese glosses for the target vocabulary, fetched lazily
+  // the first time the learner presses 提示. Keyed by the target word so the
+  // list stays stable while the request is in flight.
+  const [hintGlosses, setHintGlosses] = useState<HintGloss[] | null>(null);
+  // Sentence mode: the sentence split into plain / highlighted runs.
+  const [sentenceHighlights, setSentenceHighlights] = useState<HighlightedRun[] | null>(null);
+  // Sentence mode: true while the target-word glosses are being looked up,
+  // so the button can show a spinner instead of appearing to do nothing.
+  const [hintLoading, setHintLoading] = useState(false);
   // One entry per answer word; the user fills in each box.
   const [userInputs, setUserInputs] = useState<string[]>([]);
   // Sentence mode (C1/C2): the whole translation typed in one box.
@@ -159,6 +176,10 @@ export function Translation({
     );
     setSentenceInput("");
     setMarking(null);
+    // A new exercise has new target words, so the cached glosses (and the
+    // spans derived from them) no longer apply.
+    setHintGlosses(null);
+    setSentenceHighlights(null);
   }, [exercise.sentence, exercise.answer]);
 
   useEffect(() => {
@@ -184,6 +205,63 @@ export function Translation({
 
   const { status } = useExercise();
   const { play, stop, prefetch } = useAudio();
+
+  // Sentence mode 提示: the target vocabulary is stored in English while the
+  // prompt is Chinese, so pressing 提示 looks each target word up once to get
+  // its Chinese gloss, then highlights the matching words in the sentence.
+  // Fetching happens on demand (not on mount) because most learners never
+  // press 提示 and each lookup can hit the dictionary or an AI provider.
+  useEffect(() => {
+    if (!sentenceMode || !showHints) return;
+    if (hintGlosses !== null || targetWords.length === 0) return;
+    let cancelled = false;
+    setHintLoading(true);
+    (async () => {
+      try {
+        const results = await Promise.all(
+          targetWords.map(async (word) => {
+            try {
+              const res = await fetch(
+                `/api/word/lookup?word=${encodeURIComponent(word)}&language=en`,
+              );
+              if (!res.ok) return { word, gloss: "" };
+              const json = (await res.json()) as {
+                translation?: string;
+                definitionZh?: string | null;
+              };
+              // Prefer the Chinese definition; fall back to `translation`,
+              // which for an English word is the Chinese gloss in this app.
+              const gloss = (json.definitionZh || json.translation || "").trim();
+              return { word, gloss };
+            } catch {
+              return { word, gloss: "" };
+            }
+          }),
+        );
+        if (!cancelled) setHintGlosses(results.filter((r) => r.gloss));
+      } catch {
+        if (!cancelled) setHintGlosses([]);
+      } finally {
+        if (!cancelled) setHintLoading(false);
+      }
+    })();
+    return () => {
+      cancelled = true;
+    };
+  }, [sentenceMode, showHints, hintGlosses, targetWords]);
+
+  // Recompute the highlighted runs whenever the sentence, the glosses or the
+  // toggle change. Kept as derived state rather than a render-time split so
+  // the plain sentence path stays a single cheap `<HoverableText>`.
+  useEffect(() => {
+    if (!sentenceMode || !showHints) {
+      setSentenceHighlights(null);
+      return;
+    }
+    if (!hintGlosses) return;
+    const spans = findKeywordSpans(exercise.sentence, hintGlosses);
+    setSentenceHighlights(buildHighlightedRuns(exercise.sentence, spans));
+  }, [sentenceMode, showHints, hintGlosses, exercise.sentence]);
 
   const sentenceLang = useMemo(
     () => detectTextLanguage(exercise.sentence, { targetLanguage: language }),
@@ -466,7 +544,31 @@ export function Translation({
                 : "text-2xl sm:text-3xl md:text-4xl"
             }`}
           >
-            <HoverableText text={exercise.sentence} language={sentenceLang} />
+            {sentenceMode && showHints && sentenceHighlights ? (
+              sentenceHighlights.map((run, i) =>
+                run.hit ? (
+                  <mark
+                    key={i}
+                    className="rounded-md bg-amber-200/80 px-0.5 text-amber-950 underline decoration-amber-500/60 decoration-2 underline-offset-4"
+                  >
+                    <HoverableText
+                      text={run.text}
+                      language={sentenceLang}
+                      as="span"
+                    />
+                  </mark>
+                ) : (
+                  <HoverableText
+                    key={i}
+                    text={run.text}
+                    language={sentenceLang}
+                    as="span"
+                  />
+                ),
+              )
+            ) : (
+              <HoverableText text={exercise.sentence} language={sentenceLang} />
+            )}
           </h1>
         </div>
 
@@ -512,31 +614,30 @@ export function Translation({
               <Volume2 className="h-4 w-4" />
               English
             </button>
-            {/* Hint toggle — hidden in sentence mode (C1/C2): the whole point
-                of that mode is to translate without word-level scaffolding. */}
-            {!sentenceMode && (
-              <button
-                type="button"
-                onClick={(e) => {
-                  e.stopPropagation();
-                  setShowHints((v) => !v);
-                }}
-                aria-pressed={showHints}
-                aria-label={showHints ? "隐藏提示" : "显示提示"}
-                title={showHints ? "隐藏提示" : "显示提示"}
-                className={`inline-flex h-10 items-center gap-1.5 rounded-full px-3.5 text-xs font-bold shadow-sm border-b-2 transition-all active:border-b-0 active:mt-0.5 ${
-                  showHints
-                    ? "bg-amber-400 text-amber-900 border-amber-500 hover:bg-amber-400/90"
-                    : "bg-white text-amber-500 border-2 border-amber-300 hover:bg-amber-50"
-                }`}
-              >
-                <Lightbulb
-                  className="h-4 w-4"
-                  fill={showHints ? "currentColor" : "none"}
-                />
-                提示
-              </button>
-            )}
+            {/* Hint toggle. In A1–B2 it reveals the Chinese gloss under every
+                word box; in sentence mode (C1/C2) there are no boxes, so it
+                highlights the Chinese keywords in the prompt instead. */}
+            <button
+              type="button"
+              onClick={(e) => {
+                e.stopPropagation();
+                setShowHints((v) => !v);
+              }}
+              aria-pressed={showHints}
+              aria-label={showHints ? "隐藏提示" : "显示提示"}
+              title={showHints ? "隐藏提示" : "显示提示"}
+              className={`inline-flex h-10 items-center gap-1.5 rounded-full px-3.5 text-xs font-bold shadow-sm border-b-2 transition-all active:border-b-0 active:mt-0.5 ${
+                showHints
+                  ? "bg-amber-400 text-amber-900 border-amber-500 hover:bg-amber-400/90"
+                  : "bg-white text-amber-500 border-2 border-amber-300 hover:bg-amber-50"
+              }`}
+            >
+              <Lightbulb
+                className={`h-4 w-4 ${hintLoading ? "animate-pulse" : ""}`}
+                fill={showHints ? "currentColor" : "none"}
+              />
+              提示
+            </button>
           </div>
 
           <button
