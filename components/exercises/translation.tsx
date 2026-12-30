@@ -260,8 +260,59 @@ export function Translation({
     }
     if (!hintGlosses) return;
     const spans = findKeywordSpans(exercise.sentence, hintGlosses);
-    setSentenceHighlights(buildHighlightedRuns(exercise.sentence, spans));
-  }, [sentenceMode, showHints, hintGlosses, exercise.sentence]);
+    if (spans.length > 0 || targetWords.length === 0) {
+      setSentenceHighlights(buildHighlightedRuns(exercise.sentence, spans));
+      return;
+    }
+
+    let cancelled = false;
+    setSentenceHighlights(buildHighlightedRuns(exercise.sentence, []));
+    setHintLoading(true);
+    (async () => {
+      try {
+        const res = await fetch("/api/translation-hints", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            sentence: exercise.sentence,
+            answer: exercise.answer,
+            targetWords,
+          }),
+        });
+        if (!res.ok) {
+          throw new Error(`Contextual hint lookup failed (${res.status})`);
+        }
+        const json = (await res.json()) as {
+          matches?: Array<{ word: string; phrase: string }>;
+        };
+        if (cancelled) return;
+        const contextualGlosses = (json.matches ?? []).map(({ word, phrase }) => ({
+          word,
+          gloss: phrase,
+        }));
+        const contextualSpans = findKeywordSpans(exercise.sentence, contextualGlosses);
+        setSentenceHighlights(buildHighlightedRuns(exercise.sentence, contextualSpans));
+      } catch (error) {
+        if (!cancelled) {
+          console.error("Failed to load contextual translation hints", error);
+          setSentenceHighlights(buildHighlightedRuns(exercise.sentence, spans));
+        }
+      } finally {
+        if (!cancelled) setHintLoading(false);
+      }
+    })();
+
+    return () => {
+      cancelled = true;
+    };
+  }, [
+    sentenceMode,
+    showHints,
+    hintGlosses,
+    exercise.sentence,
+    exercise.answer,
+    targetWords,
+  ]);
 
   const sentenceLang = useMemo(
     () => detectTextLanguage(exercise.sentence, { targetLanguage: language }),
