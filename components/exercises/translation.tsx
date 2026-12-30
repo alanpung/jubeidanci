@@ -140,7 +140,16 @@ export function Translation({
   const promptRef = useRef<HTMLDivElement>(null);
   // Refs to each per-word box so Space can move focus to the next one.
   const inputRefs = useRef<(HTMLInputElement | null)[]>([]);
-  const sentenceInputRef = useRef<HTMLInputElement>(null);
+  const sentenceInputRef = useRef<HTMLTextAreaElement>(null);
+  // Auto-grow: the sentence-mode box is a textarea that grows to fit its
+  // content, so a long translation wraps onto a second line instead of
+  // scrolling horizontally out of view.
+  useLayoutEffect(() => {
+    const el = sentenceInputRef.current;
+    if (!el) return;
+    el.style.height = "auto";
+    el.style.height = `${el.scrollHeight}px`;
+  }, [sentenceInput]);
 
   useEffect(() => {
     setSubmitted(false);
@@ -604,13 +613,15 @@ export function Translation({
               isKeyboardOpen ? "mb-2" : "mb-4"
             }`}
           >
-            <input
+            <textarea
               ref={sentenceInputRef}
-              type="text"
               value={sentenceInput}
               disabled={submitted}
-              onChange={(e) => setSentenceInput(e.target.value)}
+              rows={1}
+              onChange={(e) => setSentenceInput(e.target.value.replace(/\n/g, " "))}
               onKeyDown={(e) => {
+                // Enter checks the answer; Shift+Enter is ignored so the
+                // answer stays a single paragraph (wrapping is automatic).
                 if (e.key === "Enter") {
                   e.preventDefault();
                   if (!submitted) handleSubmit();
@@ -632,7 +643,7 @@ export function Translation({
               autoCorrect="off"
               autoCapitalize="sentences"
               spellCheck={false}
-              className={`w-full rounded-2xl border-2 bg-white px-4 py-3.5 text-base sm:text-xl font-semibold text-lingo-text shadow-sm outline-none transition-all placeholder:text-lingo-text-light/50 disabled:opacity-80 ${
+              className={`w-full resize-none overflow-hidden rounded-2xl border-2 bg-white px-4 py-3.5 text-base sm:text-xl font-semibold leading-relaxed text-lingo-text shadow-sm outline-none transition-all placeholder:text-lingo-text-light/50 disabled:opacity-80 ${
                 submitted
                   ? marking && marking.passed
                     ? "border-emerald-400 bg-emerald-50"
